@@ -49,7 +49,7 @@ References:
 - Node 22+ service, no npm dependencies. `api/chat.js` is a Vercel adapter;
   `server/start.cjs` is a localhost development entry point.
 - The API reads only allowlisted public SFF data paths, refreshed from the fixed
-  public Pages origin with a five-minute in-process cache. Network failure retains
+  public repository’s main branch with a five-minute in-process cache. Network failure retains
   the last data or the bundled public snapshot, preserving its original timestamps.
 - Shared retrieval selects evidence for the chosen marina, with all 141 catalogue
   entries available. No phone storage, private catch records, photographs or GPS is read.
