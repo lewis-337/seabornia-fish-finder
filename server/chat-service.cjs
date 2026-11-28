@@ -28,7 +28,7 @@ async function readPublicJSON(name, fetcher = fetch) {
   if (previous && Date.now() - previous.at < 300000) return previous.value;
   const controller = new AbortController(), timer = setTimeout(() => controller.abort(), 8000);
   try {
-    const result = await fetcher("https://lewis-337.github.io/seabornia-fish-finder/data/" + name + ".json", { signal: controller.signal, redirect: "error" });
+    const result = await fetcher("https://raw.githubusercontent.com/lewis-337/seabornia-fish-finder/main/data/" + name + ".json", { signal: controller.signal, redirect: "error" });
     if (!result.ok) throw Error("Public data unavailable");
     const text = await result.text(); if (text.length > 6000000) throw Error("Public data too large");
     const value = JSON.parse(text); publicCache.set(name, { value, at: Date.now() }); return value;

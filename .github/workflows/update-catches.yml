@@ -26,7 +26,7 @@ on:
       - 'QA-v*.md'
       - 'MARINA-AUDIT.md'
   schedule:
-    - cron: '17 */6 * * *'
+    - cron: '17 0,6,12,18 * * *'
 permissions:
   contents: write
   pages: write
@@ -38,9 +38,6 @@ jobs:
   refresh-and-deploy:
     runs-on: ubuntu-latest
     timeout-minutes: 15
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -106,9 +103,16 @@ jobs:
       - name: Package website
         run: python scripts/build_site.py
       - name: Upload browser assets
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v5
         with:
           path: dist
+  deploy:
+    needs: refresh-and-deploy
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
       - name: Publish HTTPS site
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5

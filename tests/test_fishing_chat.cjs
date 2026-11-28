@@ -59,7 +59,7 @@ test("public refresh stays on fixed allowlisted data paths and failure preserves
   assert.equal(called, false);
   const original = require("../data/fishing-research.json");
   const data = await Service.readPublicJSON("fishing-research", async url => {
-    assert.equal(url, "https://lewis-337.github.io/seabornia-fish-finder/data/fishing-research.json");
+    assert.equal(url, "https://raw.githubusercontent.com/lewis-337/seabornia-fish-finder/main/data/fishing-research.json");
     return new Response("upstream failed", { status: 503 });
   });
   assert.equal(data.checkedAt, original.checkedAt);

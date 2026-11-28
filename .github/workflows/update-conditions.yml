@@ -2,7 +2,7 @@ name: Hourly regional sea conditions
 on:
   workflow_dispatch:
   schedule:
-    - cron: '7 * * * *'
+    - cron: '27 * * * *'
 permissions:
   contents: write
   pages: write
@@ -14,9 +14,6 @@ jobs:
   collect-and-deploy:
     runs-on: ubuntu-latest
     timeout-minutes: 12
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -45,9 +42,16 @@ jobs:
       - uses: actions/configure-pages@v5
       - name: Package website
         run: python scripts/build_site.py
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: dist
+  deploy:
+    needs: collect-and-deploy
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
       - name: Publish HTTPS site
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5

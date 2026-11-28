@@ -105,6 +105,14 @@ self.addEventListener("fetch", (event) => {
       clearTimeout(timer);
     }
     if (!response.ok) throw new Error("HTTP " + response.status);
+    // A temporary feed outage must not overwrite a newer saved collection.
+    if (response.headers.get("X-Seabornia-Cache") === "offline") {
+      const saved = await fromCache();
+      if (!saved) return response;
+      const fallback = new Response(saved.body, { headers: saved.headers });
+      fallback.headers.set("X-Seabornia-Cache", "offline");
+      return fallback;
+    }
     const cache = await caches.open(VERSION);
     await cache.put(key, response.clone());
     return response;
