@@ -353,6 +353,7 @@ async function upgrade(engine, legacyRef = "58cd2ec") {
           "/app.js",
           "/styles.css",
           "/app-v8.js",
+          "/app-v11.js",
           "/styles-v8.css",
           "/fishing-chat-ui-v11.js",
           "/app-v7.js",
@@ -396,7 +397,7 @@ async function upgrade(engine, legacyRef = "58cd2ec") {
     await test(
       engine +
         ": existing " +
-        (legacyRef === "6e36101" ? "v10.1" : legacyRef === "71b6039" ? "v10" : legacyRef === "51fafb6" ? "v9" : legacyRef === "58cd2ec"
+        (legacyRef === "94ca839" ? "v11.2" : legacyRef === "6e36101" ? "v10.1" : legacyRef === "71b6039" ? "v10" : legacyRef === "51fafb6" ? "v9" : legacyRef === "58cd2ec"
           ? "v4"
           : legacyRef === "296bdef"
             ? "v5"
@@ -411,7 +412,7 @@ async function upgrade(engine, legacyRef = "58cd2ec") {
                     : legacyRef === "c20b09c8"
                       ? "v7"
                       : "v6") +
-        " worker upgrades to v11 without losing saved data",
+        " worker upgrades to v11.3 without losing saved data",
       async () => {
         await p.goto(origin);
         await p.evaluate(() => navigator.serviceWorker.register("./sw.js"));
