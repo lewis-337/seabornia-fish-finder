@@ -1,4 +1,4 @@
-const VERSION = "seabornia-v11.2";
+const VERSION = "seabornia-v11.3";
 const PREFIX = "seabornia-";
 const SHELL = [
   "./",
@@ -10,7 +10,7 @@ const SHELL = [
   "./data/fishing-knowledge-v11.json",
   "./data/chat-config-v11.json",
   "./data/fishing-research.json",
-  "./app-v11.js",
+  "./app-v11.3.js",
   "./map-gestures.js",
   "./basemap-v10.js",
   "./vendor/leaflet-1.9.4/leaflet.js",

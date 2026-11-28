@@ -3,7 +3,7 @@ const assert = require("node:assert/strict");
 const vm = require("node:vm");
 const fs = require("node:fs");
 
-function worker({ offline = false, stalled = false, foreign = new Map() } = {}) {
+function worker({ offline = false, stalled = false, packagedFallback = false, foreign = new Map() } = {}) {
   const handlers = {},
     saved = new Map(),
     deleted = [],
@@ -71,6 +71,7 @@ function worker({ offline = false, stalled = false, foreign = new Map() } = {}) 
       if (stalled) return new Promise((_resolve, reject) => {
         options.signal.addEventListener("abort", () => reject(Error("network timeout")), { once: true });
       });
+      if (packagedFallback) return new Response("release copy", { headers: { "X-Seabornia-Cache": "offline" } });
       return new Response("fresh");
     },
   };
@@ -112,6 +113,20 @@ test("a stalled network falls back to cached public JSON", async () => {
   assert.deepEqual(await response.json(), { saved: true });
 });
 
+test("a packaged fallback preserves the last collected copy and its offline label", async () => {
+  const app = worker({ packagedFallback: true });
+  const path = "data/latest.json";
+  const savedKey = "https://example.com/fishing/" + path;
+  const firstVisit = await app.request(path);
+  assert.equal(firstVisit.headers.get("X-Seabornia-Cache"), "offline");
+  assert.equal(await firstVisit.text(), "release copy");
+  app.saved.set(savedKey, new Response("newer collection"));
+  const returning = await app.request(path);
+  assert.equal(returning.headers.get("X-Seabornia-Cache"), "offline");
+  assert.equal(await returning.text(), "newer collection");
+  assert.equal(await app.saved.get(savedKey).clone().text(), "newer collection");
+});
+
 test("activation preserves other apps caches on the same origin", async () => {
   const app = worker();
   let done;
@@ -146,7 +161,7 @@ test("install caches the new modules, data and licensed catalogue images", async
     "shared representative photos must not break cache.addAll with duplicate keys",
   );
   for (const asset of [
-    "./app-v11.js",
+    "./app-v11.3.js",
     "./styles-v10.css",
     "./chat-v11.css",
     "./fishing-chat-core-v11.js",

@@ -20,7 +20,7 @@ module.exports = async function publicFeed(req, res) {
       signal: AbortSignal.timeout(6000),
       redirect: "error",
     });
-    if (!upstream.ok || !/^(application\/json|text\/plain)\b/i.test(upstream.headers.get("content-type") || "")) {
+    if (!upstream.ok || !/^(application\/(?:json|octet-stream)|text\/plain)\b/i.test(upstream.headers.get("content-type") || "")) {
       throw new Error("Public feed unavailable");
     }
   } catch {

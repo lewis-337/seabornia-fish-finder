@@ -462,7 +462,7 @@ async function upgrade(engine, legacyRef = "58cd2ec") {
         await p.waitForFunction(async () => {
           const keys = await caches.keys();
           return (
-            keys.includes("seabornia-v11.2") && !keys.includes("seabornia-v11") && !keys.includes("seabornia-v10.1") && !keys.includes("seabornia-v10") && !keys.includes("seabornia-v9") &&
+            keys.includes("seabornia-v11.3") && !keys.includes("seabornia-v11.2") && !keys.includes("seabornia-v11") && !keys.includes("seabornia-v10.1") && !keys.includes("seabornia-v10") && !keys.includes("seabornia-v9") &&
             !keys.includes("seabornia-v8.3") &&
             !keys.includes("seabornia-v8.2") &&
             !keys.includes("seabornia-v8.0") &&

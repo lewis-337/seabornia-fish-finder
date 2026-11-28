@@ -1205,9 +1205,9 @@
     $("reportFish").innerHTML = '<option value="">すべての魚種</option>' + fishNames.map(n=>`<option>${esc(n)}</option>`).join("");
     $("reportFish").value = state.reportFish || "";
     $("reportKind").value = state.reportKind || "all";
-    const list = reports().filter(
+    const datedReports = reports().filter((r) => r.date <= today);
+    const list = datedReports.filter(
       (r) =>
-        r.date <= today &&
         (!state.reportArea || r.area_id === state.reportArea.id) &&
         (!state.reportFish || r.fish === state.reportFish || SeaborniaDiscovery.speciesIn(r.fish,db.species).includes(db.species.find(f=>f.name===state.reportFish)?.id)) &&
         (state.reportKind === "rental" ? r.evidence_kind === "rental-report" : state.reportKind === "reference" ? r.evidence_kind !== "rental-report" : true),
@@ -1241,7 +1241,7 @@
     $("monthReports").hidden = !monthlyMode;
     $("monthHint").parentElement.hidden = !monthlyMode;
     $("latestSummary").innerHTML =
-      `<div><small>${monthlyMode ? state.year + "年" + state.month + "月" : state.range === Infinity ? "登録済み" : "直近" + state.range + "日"}の記録</small><b>${monthlyMode ? monthly.length : range.length}<span> 件</span></b><small>公開情報の履歴です</small></div><div><small>収集の最終成功</small><strong>${esc(localTime(db.last_success))}</strong><small>履歴基準 ${esc(marinaId === M.HOME ? db.verified_as_of || "未確認" : db.last_success ? localTime(db.last_success) : "未取得")}</small></div>`;
+      `<div><small>${monthlyMode ? state.year + "年" + state.month + "月" : state.range === Infinity ? "登録済み" : "直近" + state.range + "日"}の記録</small><b>${monthlyMode ? monthly.length : range.length}<span> 件</span></b><small>公開情報の履歴です</small></div><div><small>収集の最終成功</small><strong>${esc(localTime(db.last_success))}</strong><small>最新の釣行日 ${esc(datedReports[0]?.date || "未確認")}</small></div>`;
     if (db.last_checked) $("latestSummary").insertAdjacentHTML("beforeend", `<p class="micro">公開元の確認 ${esc(localTime(db.last_checked))} · 新しい内容がなければ収集成功日時は進めません。</p>`);
     if (marinaId !== M.HOME && (db.source_status || []).some((s) => !s.ok))
       $("latestSummary").insertAdjacentHTML(
