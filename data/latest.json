@@ -194,6 +194,74 @@
   ],
   "reports": [
     {
+      "id": "auto_mitsu_1fef9dc5f0ab58",
+      "date": "2026-11-29",
+      "date_label": "2026-11-29",
+      "fish": "アマダイ",
+      "size": "20~36cm",
+      "amount": "2~6匹",
+      "depth": "非公開",
+      "method": "原文参照",
+      "detail": "諸磯港発の公開釣果。実際に釣れたGPS地点は非公開です。原文の釣果と照合してください。",
+      "source": "https://www.mitsuzimaru.com/catch/",
+      "source_name": "光二丸（諸磯港）公式",
+      "area_id": null,
+      "location_note": "航行場所は非公開",
+      "kind": "current",
+      "auto": true
+    },
+    {
+      "id": "auto_mitsu_339e114c7e4f8a",
+      "date": "2026-11-29",
+      "date_label": "2026-11-29",
+      "fish": "カイワリ",
+      "size": "27cm",
+      "amount": "",
+      "depth": "非公開",
+      "method": "原文参照",
+      "detail": "諸磯港発の公開釣果。実際に釣れたGPS地点は非公開です。原文の釣果と照合してください。",
+      "source": "https://www.mitsuzimaru.com/catch/",
+      "source_name": "光二丸（諸磯港）公式",
+      "area_id": null,
+      "location_note": "航行場所は非公開",
+      "kind": "current",
+      "auto": true
+    },
+    {
+      "id": "auto_mitsu_0d653b5ec457e3",
+      "date": "2026-11-29",
+      "date_label": "2026-11-29",
+      "fish": "ホウボウ",
+      "size": "",
+      "amount": "",
+      "depth": "非公開",
+      "method": "原文参照",
+      "detail": "諸磯港発の公開釣果。実際に釣れたGPS地点は非公開です。原文の釣果と照合してください。",
+      "source": "https://www.mitsuzimaru.com/catch/",
+      "source_name": "光二丸（諸磯港）公式",
+      "area_id": null,
+      "location_note": "航行場所は非公開",
+      "kind": "current",
+      "auto": true
+    },
+    {
+      "id": "auto_mitsu_91c9d6943c344c",
+      "date": "2026-11-29",
+      "date_label": "2026-11-29",
+      "fish": "カサゴ",
+      "size": "",
+      "amount": "",
+      "depth": "非公開",
+      "method": "原文参照",
+      "detail": "諸磯港発の公開釣果。実際に釣れたGPS地点は非公開です。原文の釣果と照合してください。",
+      "source": "https://www.mitsuzimaru.com/catch/",
+      "source_name": "光二丸（諸磯港）公式",
+      "area_id": null,
+      "location_note": "航行場所は非公開",
+      "kind": "current",
+      "auto": true
+    },
+    {
       "id": "auto_mitsu_331b4ddd6ebb3d",
       "date": "2026-11-28",
       "date_label": "2026-11-28",
@@ -5909,13 +5977,13 @@
     }
   ],
   "verified_as_of": "2026-10-22",
-  "last_collected": "2026-11-29T07:31:34+00:00",
-  "last_success": "2026-11-29T07:31:34+00:00",
+  "last_collected": "2026-11-29T20:35:26+00:00",
+  "last_success": "2026-11-29T20:35:26+00:00",
   "source_status": [
     {
       "name": "光二丸",
       "result": "ok",
-      "count": 31
+      "count": 34
     },
     {
       "name": "深田家",
