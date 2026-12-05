@@ -194,6 +194,57 @@
   ],
   "reports": [
     {
+      "id": "auto_87a16327353c48",
+      "date": "2026-12-05",
+      "date_label": "2026/12/05",
+      "fish": "シロアマダイ",
+      "size": "40～45cm",
+      "amount": "0～1匹",
+      "depth": "非公開",
+      "method": "釣法詳細は出典で確認",
+      "detail": "船宿の公開釣果ページから抽出。出船港と実際の釣り場は異なり、GPS地点は未公開です。詳細は出典で確認してください。",
+      "source": "https://www.chowari.jp/ship/00872/catch/",
+      "source_name": "孝漁丸（長井港 / 相模湾側）",
+      "area_id": null,
+      "location_note": "非公開。出船港と釣り場は異なります。",
+      "kind": "current",
+      "auto": true
+    },
+    {
+      "id": "auto_02126911760077",
+      "date": "2026-12-05",
+      "date_label": "2026/12/05",
+      "fish": "カワハギ",
+      "size": "",
+      "amount": "",
+      "depth": "非公開",
+      "method": "釣法詳細は出典で確認",
+      "detail": "船宿の公開釣果ページから抽出。出船港と実際の釣り場は異なり、GPS地点は未公開です。詳細は出典で確認してください。",
+      "source": "https://www.chowari.jp/ship/01219/catch/",
+      "source_name": "金重丸（金田漁港 / 東京湾側）",
+      "area_id": null,
+      "location_note": "非公開。出船港と釣り場は異なります。",
+      "kind": "current",
+      "auto": true
+    },
+    {
+      "id": "auto_6ad32293e64c14",
+      "date": "2026-12-05",
+      "date_label": "2026/12/05",
+      "fish": "ウマズラハギ",
+      "size": "",
+      "amount": "",
+      "depth": "非公開",
+      "method": "釣法詳細は出典で確認",
+      "detail": "船宿の公開釣果ページから抽出。出船港と実際の釣り場は異なり、GPS地点は未公開です。詳細は出典で確認してください。",
+      "source": "https://www.chowari.jp/ship/01219/catch/",
+      "source_name": "金重丸（金田漁港 / 東京湾側）",
+      "area_id": null,
+      "location_note": "非公開。出船港と釣り場は異なります。",
+      "kind": "current",
+      "auto": true
+    },
+    {
       "id": "auto_11e380eb7aa09d",
       "date": "2026-12-04",
       "date_label": "2026/12/04",
@@ -6385,8 +6436,8 @@
     }
   ],
   "verified_as_of": "2026-10-22",
-  "last_collected": "2026-12-04T20:53:35+00:00",
-  "last_success": "2026-12-04T20:53:35+00:00",
+  "last_collected": "2026-12-05T07:52:07+00:00",
+  "last_success": "2026-12-05T07:52:07+00:00",
   "source_status": [
     {
       "name": "光二丸",
@@ -6401,7 +6452,7 @@
     {
       "name": "孝漁丸",
       "result": "ok",
-      "count": 6
+      "count": 5
     },
     {
       "name": "二宮丸",
