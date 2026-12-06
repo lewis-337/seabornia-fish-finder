@@ -21,7 +21,7 @@ Round 1: 48 Python tests, 76 Node tests and 16 new Chromium/WebKit regression gr
 
 Final checks before publication:
 
-- 52 Python tests, 83 Node tests.
+- 61 Python tests (including 9 public Reader fallback cases), 83 Node tests.
 - 20 v12 Chromium/WebKit groups: old saved dates, restart, cross-marina clear, another tab, quota failure, reset/private-record preservation, stale response, offline/recovery, phone sizes and midnight.
 - 6 genuine installed-v11.3 upgrade/offline/recovery groups, both engines. Network outage is simulated by rejecting the test HTTP server connections; WebKit's expected network/access-control errors are counted separately from unexpected runtime errors.
 - 27 existing core groups: maps, gestures, fish/photos, filters, private point/catch drafts, save/export/import and malformed import, GPS fixtures, 200% type, focus and layout.
@@ -44,3 +44,13 @@ See `FISHING-SOURCE-AUDIT-v12.md` and `data/fishing-source-audit-v12.json`: all 
 No private browser records were used in isolated QA. Synthetic records were confined to disposable contexts. Provider/service keys stay server-side; the owner deployment guard requires whole-project Vercel Authentication. No new subscription, paid API or hosting tier was added.
 
 Physical iPhone GPS accuracy, native pickers, Home Screen and background behavior remain device-specific. Browser tests are not a claim to have operated the phone. Return reminders remain foreground-only. GitHub schedule registration and individual runs are verifiable, but execution every exact clock hour is not guaranteed.
+
+## Protected production acceptance
+
+- Source/frontend release eb0d3a9; protected owner deployment dpl_DYGEoEFNQZiqCcYVbKuuyAa91xjV is Ready on both existing aliases. Vercel Authentication remains All Deployments. Signed-out root, gateway and config return 401 with JSON acceptance headers.
+- The signed-in stable owner URL serves all six v12 runtime modules. All 24 active marinas and 67 public catch/forecast/tide feed files returned valid JSON, HTTP200, collector headers and no offline fallback at the hosted check.
+- Actual owner-session AI request returned200, completed web search and cited JMA. The browser sent no bearer credential; payload keys were question, marinaId, web and history. No private catches/points/photos were transmitted.
+- Catch workflow47588507347 and hourly workflow47588909139 succeeded. The owner forecast advanced from09:17 to09:39 after collection without another frontend deployment. The first manually queued hourly run47588503998 was superseded by the catch run under the shared workflow concurrency group; a separate sequential hourly run was then completed.
+- The cloud catch run exposed three source-page failures (16/19 pages) despite local19/19. Added one bounded, unauthenticated HTML Reader fallback for direct403/429/connection failures. Keep original citations, request fresh raw HTML and validate selectors before counting success. Never route around an explicit authentication/robots denial. Real fallback samples parsed D-marina88 and Masahiro62 rows; their direct failures in that sample were deliberately injected and are not a new cloud-success claim. A fresh cloud run verifies this last collector change.
+
+Detailed synthetic/public QA and the protected receipt are stored in the vault project QA directory for December6. Physical-phone acceptance and unverified social history remain explicitly separate.

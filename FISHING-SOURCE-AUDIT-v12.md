@@ -90,3 +90,9 @@
 - [J14-0020](https://x.com/Dmarina2): Latest visible post Feb 3 2019 links to the already collected Naturum blog. Outside current 24-month window; no new catch imported.
 
 The earlier dedicated-backend limitation does not mean browser reading is unavailable. Successful browser checks are recorded separately from scheduled collection and from exact dated catches.
+
+## Cloud transport recovery
+
+The first post-release GitHub collection returned16/19 pages: both Naturum pages hadHTTPError and one Masahiro page hadURLError. Local direct collection had19/19. The collector now permits one25-second anonymous Reader HTML fallback after direct403/429 or connection errors, and records the route plus safe error types/status numbers. Original publisher citations and parser/date validation remain unchanged. Authentication and explicit robots denial do not use this fallback.
+
+The [Reader primary documentation](https://github.com/jina-ai/reader#using-request-headers) specifies x-respond-with:html, x-respond-timing:html and x-cache-tolerance:0. No key, cookies, purchase or subscription was added. Real Reader samples parsed D-marina88 rows and Masahiro62 rows after deliberately injected direct failures. Cloud verification is recorded separately in QA-v12.md.

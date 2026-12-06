@@ -7,10 +7,12 @@ declare its parser, marina association and evidence class before collection.
 import concurrent.futures
 import hashlib
 import json
+import re
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from urllib.parse import urljoin
 from urllib.request import Request, urlopen
+from urllib.error import HTTPError, URLError
 
 from bs4 import BeautifulSoup
 
@@ -114,15 +116,93 @@ def deduplicate_aggregates(reports, names, free_sources):
         fish_name(r['fish']) in covers.get((r.get('source_id'),r.get('event_id')),set()))]
 
 
-def fetch(url):
-    with urlopen(Request(url, headers={'User-Agent': 'SeaborniaFishFinder/10 (public fishing facts; personal app)'}), timeout=25) as r:
-        raw = r.read(3_000_001)
-        if len(raw) > 3_000_000:
-            raise ValueError('source too large')
+class FetchedHTML(str):
+    """A string-compatible source result with non-secret transport diagnostics."""
+    def __new__(cls, value, fetch_route='direct', direct_error=None):
+        result = super().__new__(cls, value)
+        result.fetchRoute = fetch_route
+        result.directError = direct_error
+        return result
+
+
+class PublicSourceFetchError(RuntimeError):
+    def __init__(self, direct_error, reader_error):
+        super().__init__('Public source reader fallback failed')
+        self.fetchRoute = 'reader'
+        self.directError = direct_error
+        self.readerError = safe_fetch_error(reader_error)
+
+
+def safe_fetch_error(error):
+    diagnostic = {'type': type(error).__name__}
+    if isinstance(error, HTTPError):
+        diagnostic['httpStatus'] = error.code
+    elif isinstance(error, URLError):
+        diagnostic['reasonType'] = type(error.reason).__name__
+    return diagnostic
+
+
+def fetch_diagnostics(value):
+    result = {'fetchRoute': getattr(value, 'fetchRoute', 'direct')}
+    for name in ['directError', 'readerError']:
+        diagnostic = getattr(value, name, None)
+        if diagnostic:
+            result[name] = diagnostic
+    return result
+
+
+def robots_denied(error):
+    # Do not route around an explicit publisher/reader robots denial. Inspect
+    # only a bounded error body; never copy its text into public diagnostics.
+    message = str(getattr(error, 'reason', ''))
+    if isinstance(error, HTTPError):
+        try:
+            message += ' ' + error.read(4096).decode('utf-8', 'replace')
+        except Exception:
+            pass
+    denial = r'denied|disallow|forbid|block|拒否|禁止'
+    return bool(re.search(r'robots?(?:\.txt)?[^<>\n]{0,100}(?:' + denial + r')|(?:' + denial + r')[^<>\n]{0,100}robots?(?:\.txt)?', message, re.I))
+
+
+def read_source(request):
+    with urlopen(request, timeout=25) as response:
+        raw = response.read(3_000_001)
+    if len(raw) > 3_000_000:
+        raise ValueError('source too large')
+    return raw
+
+
+def decode_source(raw):
     # cp932 includes the boat numerals in legacy Japanese marina tables.
     if b'shift_jis' in raw[:2500].lower() or b'shift-jis' in raw[:2500].lower():
         return raw.decode('cp932', 'replace')
     return str(BeautifulSoup(raw, 'html.parser'))
+
+
+def fetch(url):
+    headers = {'User-Agent': 'SeaborniaFishFinder/12 (public fishing facts; personal app)'}
+    try:
+        return FetchedHTML(decode_source(read_source(Request(url, headers=headers))))
+    except HTTPError as error:
+        if error.code not in [403, 429] or robots_denied(error):
+            raise
+        direct_error = safe_fetch_error(error)
+    except URLError as error:
+        if robots_denied(error):
+            raise
+        direct_error = safe_fetch_error(error)
+    # Only public configured source URLs reach this collector. No cookies,
+    # Authorization headers or API keys are forwarded. One request, no retry.
+    # Options documented at https://github.com/jina-ai/reader#using-request-headers
+    reader_headers = dict(headers, **{'X-Respond-With': 'html', 'X-Respond-Timing': 'html',
+                                     'X-Cache-Tolerance': '0'})
+    try:
+        raw = read_source(Request('https://r.jina.ai/' + url, headers=reader_headers))
+        if b'<html' not in raw[:4096].lower():
+            raise ValueError('Reader did not return source HTML')
+        return FetchedHTML(decode_source(raw), 'reader', direct_error)
+    except Exception as error:
+        raise PublicSourceFetchError(direct_error, error) from error
 
 
 def pages(config):
@@ -186,6 +266,7 @@ def refresh(root=ROOT, fetcher=fetch, now=None):
         config = dict(source, fishNames=names)
         rows, statuses = [], []
         for url in pages(config):
+            html = None
             try:
                 html = fetcher(url)
                 validate_source(html, config['adapter'])
@@ -194,9 +275,12 @@ def refresh(root=ROOT, fetcher=fetch, now=None):
                 rows += parsed
                 statuses.append(dict(source=url, name=source.get('name', source['id']), source_id=source['id'], ok=True, checkedAt=stamp,
                                      records=len(parsed), newestCatch=max((r['date'] for r in parsed), default=None),
-                                     contentHash=hashlib.sha256(html.encode()).hexdigest()))
+                                     contentHash=hashlib.sha256(html.encode()).hexdigest(), **fetch_diagnostics(html)))
             except Exception as e:
-                statuses.append(dict(source=url, name=source.get('name', source['id']), source_id=source['id'], ok=False, checkedAt=stamp, error=type(e).__name__))
+                diagnostic = fetch_diagnostics(html if html is not None else e)
+                if html is None and diagnostic['fetchRoute'] == 'direct':
+                    diagnostic['directError'] = safe_fetch_error(e)
+                statuses.append(dict(source=url, name=source.get('name', source['id']), source_id=source['id'], ok=False, checkedAt=stamp, error=type(e).__name__, **diagnostic))
         return source, rows, statuses
 
     with concurrent.futures.ThreadPoolExecutor(max_workers=3) as ex:
