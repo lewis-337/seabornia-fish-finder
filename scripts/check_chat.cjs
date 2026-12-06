@@ -31,7 +31,7 @@ async function run(engine) {
     await check("six navigation targets, honest unconnected state and sourced 大潮 answer", async () => {
       assert.equal(await page.locator(".mobileNav [data-tab]").count(), 6); await nav("chat");
       await page.waitForFunction(() => !document.querySelector("#chatSend").disabled);
-      assert.equal(await page.locator("#chatModeAI").isDisabled(), true); assert.match(await page.locator("#chatAvailability").innerText(), /準備中/);
+      assert.equal(await page.locator("#chatModeAI").evaluate(option => option.disabled), true); assert.match(await page.locator("#chatAvailability").innerText(), /準備中/);
       await page.screenshot({ path: path.join(out, engine + "-chat-start.png") });
       await ask("大潮とは？"); assert.match(await page.locator(".chatAssistant").innerText(), /満潮と干潮の潮位差/);
       await page.locator(".chatSources summary").click(); assert.match(await page.locator(".chatSources a").first().getAttribute("href"), /data.jma.go.jp/);
@@ -137,6 +137,6 @@ async function run(engine) {
     });
     await fs.writeFile(path.join(out, engine + "-runtime-errors.json"), JSON.stringify(errors, null, 2));
     assert.deepEqual(errors, []);
-  } finally { await context.close(); await browser.close(); }
+  } finally { await context.unrouteAll({ behavior: "ignoreErrors" }); await context.close(); await browser.close(); }
 }
 (async () => { await fs.mkdir(out, { recursive: true }); try { for (const engine of ["chromium", "webkit"]) await run(engine); } finally { await fs.writeFile(path.join(out, "chat-results.json"), JSON.stringify(results, null, 2)); } })().catch(error => { console.error(error); process.exitCode = 1; });

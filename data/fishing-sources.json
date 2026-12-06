@@ -33,7 +33,8 @@
       ],
       "adapter": "naturum",
       "pages": 2,
-      "sharedKind": "other-rental-report"
+      "sharedKind": "other-rental-report",
+      "paging": "naturum"
     },
     {
       "id": "iwataya",
@@ -123,6 +124,33 @@
       ],
       "adapter": "yado-feed",
       "kind": "nearby-report"
+    },
+    {
+      "id": "masahiro",
+      "name": "福浦港・雅裕丸公式",
+      "url": "https://masahiromaru.com/catch/",
+      "marinaIds": [
+        "J14-0190"
+      ],
+      "adapter": "masahiro-list",
+      "kind": "nearby-report"
+    },
+    {
+      "id": "sannory-nakagusuku",
+      "name": "沖縄・サンノリー2 中城釣果",
+      "url": "https://sannory2.com/category/%e4%b8%ad%e5%9f%8e/",
+      "marinaIds": [
+        "J47-0020",
+        "J47-0030"
+      ],
+      "adapter": "sannory-list",
+      "kind": "nearby-report",
+      "reviewedRecordIds": {
+        "https://sannory2.com/2026/07/09/%e9%87%a3%e6%9e%9c%e6%83%85%e5%a0%b1%e3%80%80%e3%82%bf%e3%83%9e%e3%83%b3-34/": "sannory-nakagusuku-2026-07-07",
+        "https://sannory2.com/2026/06/10/%e9%87%a3%e6%9e%9c%e6%83%85%e5%a0%b1%e3%80%80%e3%82%bf%e3%83%9e%e3%83%b3-27/": "sannory-nakagusuku-2026-06-08",
+        "https://sannory2.com/2026/06/06/854/": "sannory-nakagusuku-2026-06-04",
+        "https://sannory2.com/2025/06/15/%e9%87%a3%e6%9e%9c%e6%83%85%e5%a0%b1%e3%80%80%e3%82%bf%e3%83%9e%e3%83%b3-7/": "sannory-nakagusuku-2025-06-15"
+      }
     }
   ]
 }

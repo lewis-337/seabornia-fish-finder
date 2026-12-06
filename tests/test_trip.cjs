@@ -1,6 +1,6 @@
 const test = require("node:test");
 const assert = require("node:assert/strict");
-const T = require("../trip-conditions.js");
+const T = require("../trip-conditions-v12.js");
 const date = "2026-10-22",
   at = (t) => T.epoch(date, t);
 const event = (d, t, kind, cm) => ({ at: T.epoch(d, t), kind, cm });

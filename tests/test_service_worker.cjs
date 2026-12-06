@@ -3,7 +3,13 @@ const assert = require("node:assert/strict");
 const vm = require("node:vm");
 const fs = require("node:fs");
 
-function worker({ offline = false, stalled = false, packagedFallback = false, foreign = new Map() } = {}) {
+function publicStub(name) {
+  if (/data\/latest\.json/.test(name)) return {schema_version:2,areas:[],reports:[],tag:"fresh"};
+  if (/data\/conditions\.json|data\/marinas\/.*-conditions\.json/.test(name)) return {schema_version:1,areas:{}};
+  if (/data\/tides\.json|data\/tide-stations\//.test(name)) return {schema_version:1,days:{}};
+  return null;
+}
+function worker({ offline = false, stalled = false, packagedFallback = false, foreign = new Map(), network = null } = {}) {
   const handlers = {},
     saved = new Map(),
     deleted = [],
@@ -32,7 +38,7 @@ function worker({ offline = false, stalled = false, packagedFallback = false, fo
                     unknown: { ok: true, local: "images/fish/1.jpg" },
                   },
                 })
-              : "shell",
+              : publicStub(name) ? JSON.stringify(publicStub(name)) : "shell",
           ),
         );
       }
@@ -43,6 +49,7 @@ function worker({ offline = false, stalled = false, packagedFallback = false, fo
   const context = {
     URL,
     Response,
+    Headers,
     AbortController,
     setTimeout: stalled ? (callback) => { queueMicrotask(callback); return 0; } : setTimeout,
     clearTimeout: stalled ? () => {} : clearTimeout,
@@ -67,14 +74,16 @@ function worker({ offline = false, stalled = false, packagedFallback = false, fo
       delete: async (key) => deleted.push(key),
     },
     fetch: async (_request, options) => {
+      if (network) return network(_request, options);
       if (offline) throw Error("offline");
       if (stalled) return new Promise((_resolve, reject) => {
         options.signal.addEventListener("abort", () => reject(Error("network timeout")), { once: true });
       });
       if (packagedFallback) return new Response("release copy", { headers: { "X-Seabornia-Cache": "offline" } });
-      return new Response("fresh");
+      return new Response(publicStub(_request.url) ? JSON.stringify(publicStub(_request.url)) : "fresh");
     },
   };
+  context.importScripts = (name) => vm.runInNewContext(fs.readFileSync(name.replace(/^\.\//, ""), "utf8"), context);
   vm.runInNewContext(fs.readFileSync("sw.js", "utf8"), context);
   const request = async (path, mode = "cors") => {
     let response;
@@ -100,7 +109,7 @@ test("offline refresh finds JSON cached under a different timestamp", async () =
     live.saved.get("https://example.com/fishing/data/latest.json"),
   );
   assert.equal(
-    await (await offline.request("data/latest.json?ts=2")).text(),
+    (await (await offline.request("data/latest.json?ts=2")).json()).tag,
     "fresh",
   );
 });
@@ -161,8 +170,8 @@ test("install caches the new modules, data and licensed catalogue images", async
     "shared representative photos must not break cache.addAll with duplicate keys",
   );
   for (const asset of [
-    "./app-v11.3.js",
-    "./styles-v10.css",
+    "./app-v12.js",
+    "./styles-v12.css",
     "./chat-v11.css",
     "./fishing-chat-core-v11.js",
     "./fishing-chat-ui-v11.2.js",
@@ -171,11 +180,13 @@ test("install caches the new modules, data and licensed catalogue images", async
     "./map-gestures.js",
     "./basemap-v10.js",
     "./vendor/leaflet-1.9.4/leaflet.js",
-    "./trip-conditions-v8.js",
-    "./trip-ui-v8.js",
+    "./trip-conditions-v12.js",
+    "./trip-ui-v12.js",
+    "./trip-state-v12.js",
+    "./public-data-v12.js",
     "./fish-areas-v10.js",
     "./marina-core-v10.js",
-    "./marina-discovery-v10.1.js",
+    "./marina-discovery-v12.js",
     "./data/marinas.json",
     "./data/area_depths.json",
     "./data/fish_areas.json",
@@ -224,4 +235,26 @@ test("current worker never reads a retired worker cache", async () => {
   ]);
   const app = worker({ foreign });
   assert.equal(await (await app.request("app-v6.js")).text(), "fresh");
+});
+test('old successful catch and tide responses do not roll persisted offline data back', async()=>{
+  const newest={schema_version:2,last_success:'2026-12-06T12:00:00Z',reports:[{id:'new'}],areas:[]};
+  const stale={...newest,last_success:'2026-12-06T10:00:00Z',reports:[{id:'old'}]};
+  const w=worker({network:async()=>new Response(JSON.stringify(stale))});
+  const key='https://example.com/fishing/data/latest.json';w.saved.set(key,new Response(JSON.stringify(newest)));
+  assert.equal((await (await w.request('data/latest.json')).json()).reports[0].id,'new');assert.equal((await w.saved.get(key).clone().json()).reports[0].id,'new');
+  const currentTides={schema_version:1,checkedAt:'2026-12-06T12:00:00Z',days:{'2026-12-06':{fetchedAt:'2026-12-06T12:00:00Z',name:'keep'}}};
+  const t=worker({network:async()=>new Response(JSON.stringify({schema_version:1,checkedAt:'2026-12-06T10:00:00Z',days:{}}))});const tk='https://example.com/fishing/data/tides.json';t.saved.set(tk,new Response(JSON.stringify(currentTides)));
+  assert.equal((await (await t.request('data/tides.json')).json()).days['2026-12-06'].name,'keep');
+});
+test('concurrent delayed feed responses are merged and saved in one per-URL queue',async()=>{
+  let first;let n=0;const w=worker({network:async()=>{const at=++n;if(at===1)await new Promise(r=>first=r);return new Response(JSON.stringify({schema_version:2,last_success:`2026-12-06T${at===1?'10':'12'}:00:00Z`,reports:[{id:at===1?'old':'new'}],areas:[]}));}});
+  const delayed=w.request('data/latest.json?ts=1');await Promise.resolve();const fresh=await w.request('data/latest.json?ts=2');assert.equal((await fresh.json()).reports[0].id,'new');first();await delayed;assert.equal((await w.saved.get('https://example.com/fishing/data/latest.json').clone().json()).reports[0].id,'new');
+});
+test('valid JSON error objects cannot replace healthy forecast, catch or tide cache entries', async()=>{
+ for (const [name,good] of [['conditions',{schema_version:1,areas:{marina:{weather:{fetchedAt:'2026-12-06',hours:[]}}}}],['latest',{schema_version:2,areas:[],reports:[{id:'keep'}]}],['tides',{schema_version:1,days:{day:{name:'keep'}}}]]) {
+  for (const bad of [{},{error:'temporarily unavailable'}]) {
+   const app=worker({network:async()=>new Response(JSON.stringify(bad))});const key=`https://example.com/fishing/data/${name}.json`;app.saved.set(key,new Response(JSON.stringify(good)));
+   const r=await app.request(`data/${name}.json`);assert.equal(r.headers.get('X-Seabornia-Cache'),'offline');assert.deepEqual(await r.json(),good);assert.deepEqual(await app.saved.get(key).clone().json(),good);
+  }
+ }
 });

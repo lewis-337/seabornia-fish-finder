@@ -13,7 +13,7 @@ const { chromium } = require(process.env.SEABORNIA_PLAYWRIGHT || "playwright"),
   await fs.mkdir(out, { recursive: true });
   async function scan(name) {
     await p.addScriptTag({
-      path: "/tmp/seabornia-qa-tools/node_modules/axe-core/axe.min.js",
+      path: process.env.SEABORNIA_AXE || "/tmp/seabornia-qa-tools/node_modules/axe-core/axe.min.js",
     });
     const r = await p.evaluate(() =>
       axe.run(document, {

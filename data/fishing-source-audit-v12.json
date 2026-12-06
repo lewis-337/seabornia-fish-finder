@@ -1,0 +1,4307 @@
+{
+  "schema_version": 1,
+  "checkedAt": "2026-12-06T09:13:19+09:00",
+  "previousInventoryDate": "2026-10-24",
+  "scope": "All 24 prior base inventories reviewed, 191 distinct historical URLs; current targeted fetches only",
+  "marinas": [
+    {
+      "marinaId": "J08-0040",
+      "name": "大洗マリーナ",
+      "scheduledSourceIds": [],
+      "legacyHomeShipCollector": false,
+      "inventorySourceCount": 32,
+      "socialSourceCount": 2,
+      "sourceUrls": [
+        "https://sea-style-m.yamaha-motor.co.jp/jp/marina/detail/marinacd/J08-0040",
+        "https://yumenoshima-marina.com/archives/5719",
+        "https://oarai-marina.com/fishing",
+        "https://oarai-marina.com/",
+        "https://ameblo.jp/oaraimarina/",
+        "https://ameblo.jp/oaraimarina/entry-12932270743.html",
+        "https://www.instagram.com/oarai_marina/",
+        "https://twitter.com/Oaraimarina",
+        "https://oarai-marina.com/fishing/1419",
+        "https://oarai-marina.com/fishing/1416",
+        "https://oarai-marina.com/fishing/1270",
+        "https://oarai-marina.com/fishing/1176",
+        "https://oarai-marina.com/fishing/1062",
+        "https://oarai-marina.com/fishing/965",
+        "https://oarai-marina.com/fishing/952",
+        "https://oarai-marina.com/fishing/947",
+        "https://oarai-marina.com/fishing/941",
+        "https://oarai-marina.com/fishing/939",
+        "https://oarai-marina.com/fishing/921",
+        "https://oarai-marina.com/fishing/916",
+        "https://oarai-marina.com/fishing/911",
+        "https://oarai-marina.com/fishing/907",
+        "https://oarai-marina.com/fishing/893",
+        "https://oarai-marina.com/fishing/895",
+        "https://oarai-marina.com/fishing/861",
+        "https://oarai-marina.com/fishing/857",
+        "https://oarai-marina.com/fishing/843",
+        "https://oarai-marina.com/fishing/835",
+        "https://oarai-marina.com/fishing/797",
+        "https://oarai-marina.com/fishing/801",
+        "https://oarai-marina.com/fishing/794",
+        "https://oarai-marina.com/fishing/789"
+      ],
+      "previousGaps": [
+        "公開されない釣果GPS・艇別の当日航行許可は不明。",
+        "SNSの全投稿は取得できず、ログイン制限・未確認の履歴があります。",
+        "釣行年月日まで照合できた新規釣果はありません。案内・日付不明の実釣資料を区別して掲載。"
+      ]
+    },
+    {
+      "marinaId": "J12-0045",
+      "name": "浦安マリーナ(富士ボーティング)",
+      "scheduledSourceIds": [
+        "iwataya"
+      ],
+      "legacyHomeShipCollector": false,
+      "inventorySourceCount": 4,
+      "socialSourceCount": 1,
+      "sourceUrls": [
+        "https://sea-style-m.yamaha-motor.co.jp/jp/marina/detail/marinacd/J12-0045",
+        "https://suharaya.com/",
+        "https://iwataya-funayado.jp/tsuribune_blog/",
+        "https://www.instagram.com/iwataya_urayasu/"
+      ],
+      "previousGaps": [
+        "公開されない釣果GPS・艇別の当日航行許可は不明。",
+        "SNSの全投稿は取得できず、ログイン制限・未確認の履歴があります。"
+      ]
+    },
+    {
+      "marinaId": "J12-0060",
+      "name": "セントラル",
+      "scheduledSourceIds": [
+        "central"
+      ],
+      "legacyHomeShipCollector": false,
+      "inventorySourceCount": 3,
+      "socialSourceCount": 0,
+      "sourceUrls": [
+        "https://sea-style-m.yamaha-motor.co.jp/jp/marina/detail/marinacd/J12-0060",
+        "https://central-boat.co.jp/rentalboat-fishing",
+        "https://central-boat.co.jp/archives/category/tyouka"
+      ],
+      "previousGaps": [
+        "公開されない釣果GPS・艇別の当日航行許可は不明。",
+        "SNSの全投稿は取得できず、ログイン制限・未確認の履歴があります。",
+        "同名施設・港の混同を修正し、出港地の住所を照合した再検索を実施。"
+      ]
+    },
+    {
+      "marinaId": "J13-0010",
+      "name": "ニューポート江戸川",
+      "scheduledSourceIds": [
+        "newport",
+        "iwataya"
+      ],
+      "legacyHomeShipCollector": false,
+      "inventorySourceCount": 11,
+      "socialSourceCount": 2,
+      "sourceUrls": [
+        "https://suharaya.com/",
+        "https://iwataya-funayado.jp/tsuribune_blog/",
+        "https://sea-style-m.yamaha-motor.co.jp/jp/marina/detail/marinacd/J13-0010",
+        "https://www.newportmarine.co.jp/shop/edogawa/",
+        "https://www.newportmarine.co.jp/archives/7682",
+        "https://www.kazi-online.com/articles/sts_edogawa/",
+        "https://www.newportmarine.co.jp/marineclub/fishing/page/71",
+        "https://www.newportmarine.co.jp/marineclub/fishing/page/60",
+        "https://www.newportmarine.co.jp/marineclub/fishing/",
+        "https://www.facebook.com/newportmarineclub",
+        "https://www.instagram.com/newportmarineclub/"
+      ],
+      "previousGaps": [
+        "公開されない釣果GPS・艇別の当日航行許可は不明。",
+        "SNSの全投稿は取得できず、ログイン制限・未確認の履歴があります。"
+      ]
+    },
+    {
+      "marinaId": "J13-0020",
+      "name": "勝どきマリーナ",
+      "scheduledSourceIds": [
+        "iwataya"
+      ],
+      "legacyHomeShipCollector": false,
+      "inventorySourceCount": 5,
+      "socialSourceCount": 0,
+      "sourceUrls": [
+        "https://iwataya-funayado.jp/tsuribune_blog/",
+        "https://sea-style-m.yamaha-motor.co.jp/jp/marina/detail/marinacd/J13-0020",
+        "https://kachidoki-marina.com/fishing-results-202608/",
+        "https://kachidoki-marina.com/choinori-fishing/",
+        "https://kachidoki-marina.com/fishing-results-202607/"
+      ],
+      "previousGaps": [
+        "公開されない釣果GPS・艇別の当日航行許可は不明。",
+        "SNSの全投稿は取得できず、ログイン制限・未確認の履歴があります。"
+      ]
+    },
+    {
+      "marinaId": "J13-0030",
+      "name": "東京夢の島マリーナ",
+      "scheduledSourceIds": [
+        "iwataya"
+      ],
+      "legacyHomeShipCollector": false,
+      "inventorySourceCount": 6,
+      "socialSourceCount": 0,
+      "sourceUrls": [
+        "https://yumenoshima-marina.com/archives/5719",
+        "https://iwataya-funayado.jp/tsuribune_blog/",
+        "https://sea-style-m.yamaha-motor.co.jp/jp/marina/detail/marinacd/J13-0030",
+        "https://yumenoshima-marina.com/archives/6530",
+        "https://yumenoshima-marina.com/",
+        "https://yumenoshima-marina.com/archives/7413"
+      ],
+      "previousGaps": [
+        "公開されない釣果GPS・艇別の当日航行許可は不明。",
+        "SNSの全投稿は取得できず、ログイン制限・未確認の履歴があります。"
+      ]
+    },
+    {
+      "marinaId": "J14-0010",
+      "name": "MARINA BLEU 横浜",
+      "scheduledSourceIds": [
+        "dmarina"
+      ],
+      "legacyHomeShipCollector": false,
+      "inventorySourceCount": 10,
+      "socialSourceCount": 3,
+      "sourceUrls": [
+        "https://sea-style-m.yamaha-motor.co.jp/jp/marina/detail/marinacd/J14-0010",
+        "https://kmcy.com/rental/",
+        "https://bleulane.jp/category/%e9%87%a3%e6%9e%9c/",
+        "https://bleulane.jp/2026/03/23/1000%ef%bd%9e%e3%80%8c%e3%82%b5%e3%83%af%e3%83%a9%e4%be%bf%e3%80%8d/",
+        "https://bleulane.jp/%e6%97%ac%e3%81%ae%e9%87%a3%e3%82%8a%e7%89%a9/",
+        "https://www.inkyoya.com/fishing.html",
+        "https://darumamarine.naturum.ne.jp/",
+        "https://www.instagram.com/bleulanecap.sato/",
+        "https://www.youtube.com/@dennoupanda",
+        "https://www.youtube.com/watch"
+      ],
+      "previousGaps": [
+        "公開されない釣果GPS・艇別の当日航行許可は不明。",
+        "SNSの全投稿は取得できず、ログイン制限・未確認の履歴があります。"
+      ]
+    },
+    {
+      "marinaId": "J14-0020",
+      "name": "D-marina",
+      "scheduledSourceIds": [
+        "dmarina"
+      ],
+      "legacyHomeShipCollector": false,
+      "inventorySourceCount": 6,
+      "socialSourceCount": 3,
+      "sourceUrls": [
+        "https://darumamarine.naturum.ne.jp/",
+        "https://sea-style-m.yamaha-motor.co.jp/jp/marina/detail/marinacd/J14-0020",
+        "https://darumamarine.naturum.ne.jp/e3674223.html",
+        "https://twitter.com/Dmarina2",
+        "https://www.facebook.com/darumamarine/",
+        "https://www.youtube.com/channel/UCMNsXODRFtVSA54BFMnA0Jg"
+      ],
+      "previousGaps": [
+        "公開されない釣果GPS・艇別の当日航行許可は不明。",
+        "SNSの全投稿は取得できず、ログイン制限・未確認の履歴があります。"
+      ]
+    },
+    {
+      "marinaId": "J14-0040",
+      "name": "横浜ベイサイドマリーナ",
+      "scheduledSourceIds": [
+        "dmarina"
+      ],
+      "legacyHomeShipCollector": false,
+      "inventorySourceCount": 11,
+      "socialSourceCount": 4,
+      "sourceUrls": [
+        "https://darumamarine.naturum.ne.jp/",
+        "https://sea-style-m.yamaha-motor.co.jp/jp/marina/detail/marinacd/J14-0040",
+        "https://arakawaya.jp/",
+        "https://www.koshibamaru.yokohama/",
+        "https://www.ybmarina.com/play/",
+        "https://www.ybmarina.com/",
+        "https://www.ybmarina.com/owner/taikoubou/2026/011275.html",
+        "https://www.instagram.com/koshibamaru/",
+        "https://x.com/koshfish",
+        "https://www.facebook.com/koshibamaru",
+        "https://www.instagram.com/koshibamaru"
+      ],
+      "previousGaps": [
+        "公開されない釣果GPS・艇別の当日航行許可は不明。",
+        "SNSの全投稿は取得できず、ログイン制限・未確認の履歴があります。"
+      ]
+    },
+    {
+      "marinaId": "J14-0130",
+      "name": "湘南サニーサイドマリーナ浦賀",
+      "scheduledSourceIds": [
+        "uraga",
+        "minosuke"
+      ],
+      "legacyHomeShipCollector": false,
+      "inventorySourceCount": 16,
+      "socialSourceCount": 8,
+      "sourceUrls": [
+        "https://sea-style-m.yamaha-motor.co.jp/jp/marina/detail/marinacd/J14-0130",
+        "https://www.ssm-uraga.jp/fishing",
+        "https://www.ssm-uraga.jp/",
+        "https://www.ssm-uraga.jp/blog",
+        "https://www.ssm-uraga.jp/blog/tai-rubber_slj-training",
+        "https://www.minosukemaru.com/search/ChokaDetail/369745/",
+        "https://www.minosukemaru.com/search/ChokaDetail/356087/",
+        "https://www.minosukemaru.com/",
+        "https://www.instagram.com/sunnysidemarina_uraga_official/",
+        "https://www.facebook.com/sunnysidemarina.uraga/",
+        "https://twitter.com/sunnnysideuraga",
+        "https://www.instagram.com/sunnysidemarina_official/",
+        "https://www.facebook.com/湘南サニーサイドマリーナ-176793559013901/",
+        "https://twitter.com/SSM7810",
+        "https://www.youtube.com/channel/UCxmo6RuWtljvb5J_zTI22gQ",
+        "https://www.facebook.com/profile.php"
+      ],
+      "previousGaps": [
+        "公開されない釣果GPS・艇別の当日航行許可は不明。",
+        "SNSの全投稿は取得できず、ログイン制限・未確認の履歴があります。"
+      ]
+    },
+    {
+      "marinaId": "J14-0140",
+      "name": "湘南サニーサイドマリーナ",
+      "scheduledSourceIds": [
+        "sunnyside"
+      ],
+      "legacyHomeShipCollector": false,
+      "inventorySourceCount": 18,
+      "socialSourceCount": 10,
+      "sourceUrls": [
+        "https://www.instagram.com/sunnysidemarina_uraga_official/",
+        "https://www.facebook.com/sunnysidemarina.uraga/",
+        "https://twitter.com/sunnnysideuraga",
+        "https://www.instagram.com/sunnysidemarina_official/",
+        "https://www.facebook.com/湘南サニーサイドマリーナ-176793559013901/",
+        "https://twitter.com/SSM7810",
+        "https://www.youtube.com/channel/UCxmo6RuWtljvb5J_zTI22gQ",
+        "https://www.facebook.com/profile.php",
+        "https://sea-style-m.yamaha-motor.co.jp/jp/marina/detail/marinacd/J14-0140",
+        "https://www.sunnyside.co.jp/fishing/",
+        "https://www.sunnyside.co.jp/2026/02/2997/",
+        "https://sas-sagamiya.com/catch/51614/",
+        "https://www.sunnyside.co.jp/2025/06/7963/",
+        "https://www.sunnyside.co.jp/category/rental/",
+        "https://www.sunnyside.co.jp/2025/03/2949/",
+        "https://www.sunnyside.co.jp/sea-plan/beginner-fishing2024/",
+        "https://www.facebook.com/SAS.Sagamiya/",
+        "https://www.instagram.com/fishing_sagamiya"
+      ],
+      "previousGaps": [
+        "公開されない釣果GPS・艇別の当日航行許可は不明。",
+        "SNSの全投稿は取得できず、ログイン制限・未確認の履歴があります。",
+        "構造化釣果テーブルは2026-04-25以降。以前の公開記事は日付・本文を確認できた参考資料のみで、2024〜2025年の連続した釣行記録は未取得。"
+      ]
+    },
+    {
+      "marinaId": "J14-0170",
+      "name": "リビエラシーボニアマリーナ",
+      "scheduledSourceIds": [],
+      "legacyHomeShipCollector": true,
+      "inventorySourceCount": 3,
+      "socialSourceCount": 0,
+      "sourceUrls": [
+        "https://sea-style-m.yamaha-motor.co.jp/jp/marina/detail/marinacd/J14-0170",
+        "https://www.mitsuzimaru.com/catch/index_172.html",
+        "https://www.marujyumaru.jp/"
+      ],
+      "previousGaps": [
+        "公開されない釣果GPS・艇別の当日航行許可は不明。",
+        "SNSの全投稿は取得できず、ログイン制限・未確認の履歴があります。",
+        "釣行年月日まで照合できた新規釣果はありません。案内・日付不明の実釣資料を区別して掲載。"
+      ]
+    },
+    {
+      "marinaId": "J14-0200",
+      "name": "三崎港「うらり」",
+      "scheduledSourceIds": [],
+      "legacyHomeShipCollector": false,
+      "inventorySourceCount": 8,
+      "socialSourceCount": 4,
+      "sourceUrls": [
+        "https://www.facebook.com/profile.php",
+        "https://sea-style-m.yamaha-motor.co.jp/jp/marina/detail/marinacd/J14-0200",
+        "https://www.mitsuzimaru.com/catch/index_144.html",
+        "https://eian.jp/",
+        "https://misaki-marinecenter.subaru-kougyou.jp/archives/category/fishing",
+        "https://www.instagram.com/p/DZjrKVHD2YG/",
+        "https://x.com/yokkatu_eian",
+        "https://www.youtube.com/@yokkatu1"
+      ],
+      "previousGaps": [
+        "公開されない釣果GPS・艇別の当日航行許可は不明。",
+        "SNSの全投稿は取得できず、ログイン制限・未確認の履歴があります。"
+      ]
+    },
+    {
+      "marinaId": "J14-0100",
+      "name": "小坪マリーナ",
+      "scheduledSourceIds": [
+        "taromaru"
+      ],
+      "legacyHomeShipCollector": false,
+      "inventorySourceCount": 14,
+      "socialSourceCount": 8,
+      "sourceUrls": [
+        "https://sea-style-m.yamaha-motor.co.jp/jp/marina/detail/marinacd/J14-0100",
+        "https://kotubomarina.co.jp/?distinations=facebook-%E9%87%A3%E6%9E%9C%E6%83%85%E5%A0%B1",
+        "https://kotubomarina.co.jp/?distinations=rental-boat",
+        "https://www.kotsubo-taromaru.net/",
+        "https://www.tsubakimaru.net/",
+        "https://www.kotsubo-taromaru.net/category/Choka/",
+        "https://www.instagram.com/kotubomarina/",
+        "https://www.instagram.com/p/DeBjci4H7bq/",
+        "https://www.instagram.com/p/DeBiiPhn4Mq/",
+        "https://www.instagram.com/p/DbuPdM2EnQZ/",
+        "https://www.instagram.com/p/DbsNS1tSXsT/",
+        "https://www.facebook.com/kotubomarina/",
+        "https://www.facebook.com/kenichi.satou1",
+        "https://www.instagram.com/ken1103/"
+      ],
+      "previousGaps": [
+        "公開されない釣果GPS・艇別の当日航行許可は不明。",
+        "SNSの全投稿は取得できず、ログイン制限・未確認の履歴があります。"
+      ]
+    },
+    {
+      "marinaId": "J14-0110",
+      "name": "葉山港",
+      "scheduledSourceIds": [
+        "hidekichi"
+      ],
+      "legacyHomeShipCollector": false,
+      "inventorySourceCount": 5,
+      "socialSourceCount": 1,
+      "sourceUrls": [
+        "https://www.facebook.com/profile.php",
+        "https://sea-style-m.yamaha-motor.co.jp/jp/marina/detail/marinacd/J14-0110",
+        "https://www.hidekichimaru.com/",
+        "https://www.hayama-port.jp/",
+        "https://www.hidekichimaru.com/category/Choka/"
+      ],
+      "previousGaps": [
+        "公開されない釣果GPS・艇別の当日航行許可は不明。",
+        "SNSの全投稿は取得できず、ログイン制限・未確認の履歴があります。"
+      ]
+    },
+    {
+      "marinaId": "J14-0120",
+      "name": "葉山マリーナ",
+      "scheduledSourceIds": [
+        "hidekichi"
+      ],
+      "legacyHomeShipCollector": false,
+      "inventorySourceCount": 15,
+      "socialSourceCount": 10,
+      "sourceUrls": [
+        "https://www.facebook.com/profile.php",
+        "https://www.hidekichimaru.com/",
+        "https://www.hayama-port.jp/",
+        "https://www.hidekichimaru.com/category/Choka/",
+        "https://sea-style-m.yamaha-motor.co.jp/jp/marina/detail/marinacd/J14-0120",
+        "https://hayamamarina.com/",
+        "https://www.instagram.com/hayamamarina_official/",
+        "https://www.youtube.com/channel/UC71Fi6iGafU028Xwdwo60jQ",
+        "https://facebook.com/HAYAMAMARINA.1964",
+        "https://www.instagram.com/p/DUm_nxbEmKH/",
+        "https://www.instagram.com/p/DUh3pp8Ei0I/",
+        "https://www.instagram.com/p/DUhlU24kod0/",
+        "https://www.instagram.com/p/DUhKDysknvi/",
+        "https://www.instagram.com/p/DUebfZhkpVO/",
+        "https://www.instagram.com/p/DUeayeyEjF1/"
+      ],
+      "previousGaps": [
+        "公開されない釣果GPS・艇別の当日航行許可は不明。",
+        "SNSの全投稿は取得できず、ログイン制限・未確認の履歴があります。"
+      ]
+    },
+    {
+      "marinaId": "J14-0080",
+      "name": "湘南ライセンス　江の島会場",
+      "scheduledSourceIds": [
+        "koutarou"
+      ],
+      "legacyHomeShipCollector": false,
+      "inventorySourceCount": 13,
+      "socialSourceCount": 8,
+      "sourceUrls": [
+        "https://www.instagram.com/sunnysidemarina_uraga_official/",
+        "https://www.facebook.com/sunnysidemarina.uraga/",
+        "https://twitter.com/sunnnysideuraga",
+        "https://www.instagram.com/sunnysidemarina_official/",
+        "https://www.facebook.com/湘南サニーサイドマリーナ-176793559013901/",
+        "https://twitter.com/SSM7810",
+        "https://www.youtube.com/channel/UCxmo6RuWtljvb5J_zTI22gQ",
+        "https://www.facebook.com/profile.php",
+        "https://www.sunnyside.co.jp/2025/03/2949/",
+        "https://sea-style-m.yamaha-motor.co.jp/jp/marina/detail/marinacd/J14-0080",
+        "https://www.koutaroumaru.com/",
+        "https://www.sunnyside.co.jp/category/rental/page/7/",
+        "https://www.koutaroumaru.com/category/Choka/"
+      ],
+      "previousGaps": [
+        "公開されない釣果GPS・艇別の当日航行許可は不明。",
+        "SNSの全投稿は取得できず、ログイン制限・未確認の履歴があります。"
+      ]
+    },
+    {
+      "marinaId": "J14-0050",
+      "name": "湘南マリーナ",
+      "scheduledSourceIds": [
+        "katakura"
+      ],
+      "legacyHomeShipCollector": false,
+      "inventorySourceCount": 15,
+      "socialSourceCount": 8,
+      "sourceUrls": [
+        "https://www.instagram.com/sunnysidemarina_uraga_official/",
+        "https://www.facebook.com/sunnysidemarina.uraga/",
+        "https://twitter.com/sunnnysideuraga",
+        "https://www.instagram.com/sunnysidemarina_official/",
+        "https://www.facebook.com/湘南サニーサイドマリーナ-176793559013901/",
+        "https://twitter.com/SSM7810",
+        "https://www.youtube.com/channel/UCxmo6RuWtljvb5J_zTI22gQ",
+        "https://www.facebook.com/profile.php",
+        "https://www.sunnyside.co.jp/fishing/",
+        "https://www.sunnyside.co.jp/2026/02/2997/",
+        "https://sea-style-m.yamaha-motor.co.jp/jp/marina/detail/marinacd/J14-0050",
+        "https://www.sunnyside.co.jp/2025/02/2947/",
+        "https://www.sunnyside.co.jp/tag/%E9%87%A3%E3%82%8A/",
+        "https://katakuraboat.net/index1.htm",
+        "https://www.shonanmarina.jp/"
+      ],
+      "previousGaps": [
+        "公開されない釣果GPS・艇別の当日航行許可は不明。",
+        "SNSの全投稿は取得できず、ログイン制限・未確認の履歴があります。"
+      ]
+    },
+    {
+      "marinaId": "J14-0045",
+      "name": "コグレマリンサービス",
+      "scheduledSourceIds": [
+        "katakura"
+      ],
+      "legacyHomeShipCollector": false,
+      "inventorySourceCount": 14,
+      "socialSourceCount": 6,
+      "sourceUrls": [
+        "https://katakuraboat.net/index1.htm",
+        "https://sea-style-m.yamaha-motor.co.jp/jp/marina/detail/marinacd/J14-0045",
+        "https://kogurems.com/service/rental/rental2/",
+        "https://tsurinews.jp/330919/",
+        "https://kogurems.com/",
+        "https://kogurems.com/2025/01/",
+        "https://kogurems.com/tsurinews%e3%81%95%e3%82%93%e3%81%ab%e5%8f%96%e6%9d%90%e3%81%97%e3%81%a6%e3%81%84%e3%81%9f%e3%81%a0%e3%81%8d%e3%81%be%e3%81%97%e3%81%9f%ef%bc%81/",
+        "https://www.youtube.com/channel/UCAlP8xi8OGExcSZcMv-InXQ",
+        "https://www.facebook.com/tsurinewsjp/",
+        "https://www.instagram.com/tsurinewsjp/",
+        "https://twitter.com/tsurinewsjp",
+        "https://www.instagram.com/koguremarin/",
+        "https://www.facebook.com/people/%E3%82%B3%E3%82%B0%E3%83%AC-%E3%83%9E%E3%83%AA%E3%83%B3/100033054421974/",
+        "https://tsurinews.jp/330919/2/"
+      ],
+      "previousGaps": [
+        "公開されない釣果GPS・艇別の当日航行許可は不明。",
+        "SNSの全投稿は取得できず、ログイン制限・未確認の履歴があります。"
+      ]
+    },
+    {
+      "marinaId": "J14-0060",
+      "name": "片倉ボートマリーナ",
+      "scheduledSourceIds": [
+        "katakura"
+      ],
+      "legacyHomeShipCollector": false,
+      "inventorySourceCount": 3,
+      "socialSourceCount": 0,
+      "sourceUrls": [
+        "https://katakuraboat.net/index1.htm",
+        "https://sea-style-m.yamaha-motor.co.jp/jp/marina/detail/marinacd/J14-0060",
+        "https://katakuraboat.net/"
+      ],
+      "previousGaps": [
+        "公開されない釣果GPS・艇別の当日航行許可は不明。",
+        "SNSの全投稿は取得できず、ログイン制限・未確認の履歴があります。",
+        "同名施設・港の混同を修正し、出港地の住所を照合した再検索を実施。",
+        "公開表で採用できた釣行日は2025-04-29以降。古い年度リンクは2019年以前が中心で、2024-10〜2025年初頭の連続した記録は確認できず。"
+      ]
+    },
+    {
+      "marinaId": "J14-0190",
+      "name": "真鶴ベイマリーナ",
+      "scheduledSourceIds": [
+        "masahiro"
+      ],
+      "legacyHomeShipCollector": false,
+      "inventorySourceCount": 5,
+      "socialSourceCount": 0,
+      "sourceUrls": [
+        "https://sea-style-m.yamaha-motor.co.jp/jp/marina/detail/marinacd/J14-0190",
+        "https://turidoco.com/home/blog/380",
+        "https://www.fishing-v.jp/premium/318.html",
+        "https://masahiromaru.com/",
+        "https://masahiromaru.com/catch/"
+      ],
+      "previousGaps": [
+        "公開されない釣果GPS・艇別の当日航行許可は不明。",
+        "SNSの全投稿は取得できず、ログイン制限・未確認の履歴があります。",
+        "釣行年月日まで照合できた新規釣果はありません。案内・日付不明の実釣資料を区別して掲載。"
+      ]
+    },
+    {
+      "marinaId": "J47-0010",
+      "name": "マリンランド「北谷フィッシャリーナ店」",
+      "scheduledSourceIds": [],
+      "legacyHomeShipCollector": false,
+      "inventorySourceCount": 9,
+      "socialSourceCount": 0,
+      "sourceUrls": [
+        "https://sea-style-m.yamaha-motor.co.jp/jp/marina/detail/marinacd/J47-0010",
+        "https://www.kazi-online.com/articles/sts_okinawa/",
+        "https://rental.marineland-okinawa.com/booking/",
+        "https://chatantourism.com/spot/marineland/",
+        "http://yomitan.info/joho.html",
+        "https://chatan-fishing.com/",
+        "https://yomitan.info/",
+        "https://www.fishing-step.com/",
+        "https://yomitan.info/joho.html"
+      ],
+      "previousGaps": [
+        "公開されない釣果GPS・艇別の当日航行許可は不明。",
+        "SNSの全投稿は取得できず、ログイン制限・未確認の履歴があります。",
+        "釣行年月日まで照合できた新規釣果はありません。案内・日付不明の実釣資料を区別して掲載。",
+        "北谷の詳細なレンタル取材は2022年資料。直近24か月の魚種別レンタル実績は不足。"
+      ]
+    },
+    {
+      "marinaId": "J47-0020",
+      "name": "沖縄マリーナ",
+      "scheduledSourceIds": [
+        "sannory-nakagusuku"
+      ],
+      "legacyHomeShipCollector": false,
+      "inventorySourceCount": 8,
+      "socialSourceCount": 2,
+      "sourceUrls": [
+        "https://www.fishing-step.com/",
+        "https://sea-style-m.yamaha-motor.co.jp/jp/marina/detail/marinacd/J47-0020",
+        "http://www.okinawamarina.co.jp/fishing.htm",
+        "https://tsuripo.com/archives/33835",
+        "https://www.okinawamarina.co.jp/fishing.htm",
+        "https://youtu.be/DnAiZKd_K40",
+        "https://www.youtube.com/@tsuripo",
+        "https://sannory2.com/category/%e4%b8%ad%e5%9f%8e/"
+      ],
+      "previousGaps": [
+        "公開されない釣果GPS・艇別の当日航行許可は不明。",
+        "SNSの全投稿は取得できず、ログイン制限・未確認の履歴があります。",
+        "旧フィッシングガイドページに2013年から休止の記載があるため、現在のサービス案内には採用していません。"
+      ]
+    },
+    {
+      "marinaId": "J47-0030",
+      "name": "エックスパワー",
+      "scheduledSourceIds": [
+        "sannory-nakagusuku"
+      ],
+      "legacyHomeShipCollector": false,
+      "inventorySourceCount": 2,
+      "socialSourceCount": 0,
+      "sourceUrls": [
+        "https://sannory2.com/category/%e4%b8%ad%e5%9f%8e/",
+        "https://sea-style-m.yamaha-motor.co.jp/jp/marina/detail/marinacd/J47-0030"
+      ],
+      "previousGaps": [
+        "公開されない釣果GPS・艇別の当日航行許可は不明。",
+        "SNSの全投稿は取得できず、ログイン制限・未確認の履歴があります。",
+        "艇の釣り利用・釣法の許可は未確認。中城の地域投稿はレンタル実績ではありません。",
+        "同名施設・港の混同を修正し、出港地の住所を照合した再検索を実施。"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "audit-0ee76777dc807372",
+      "url": "https://sea-style-m.yamaha-motor.co.jp/jp/marina/detail/marinacd/J08-0040",
+      "marinaIds": [
+        "J08-0040"
+      ],
+      "categories": [
+        "公式ディレクトリ"
+      ],
+      "previousStatus": "本日の再確認はサービス案内画面のため未完了。保存済み確認日は2026-10-23。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-db04c6f401119db0",
+      "url": "https://yumenoshima-marina.com/archives/5719",
+      "marinaIds": [
+        "J08-0040",
+        "J13-0030"
+      ],
+      "categories": [
+        "地域事業者・公開記事"
+      ],
+      "previousStatus": "本文確認済み",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-2fd9e2cc33f055ef",
+      "url": "https://oarai-marina.com/fishing",
+      "marinaIds": [
+        "J08-0040"
+      ],
+      "categories": [
+        "地域事業者・公開記事"
+      ],
+      "previousStatus": "本文確認済み",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "id": "oarai",
+        "url": "https://oarai-marina.com/fishing",
+        "ok": true,
+        "chars": 4298,
+        "checkedAt": "2026-12-06T09:13:19+09:00",
+        "route": "Jina Reader",
+        "scope": "landing page only; not proof of a dated catch"
+      }
+    },
+    {
+      "id": "audit-87b89f92f5190e4a",
+      "url": "https://oarai-marina.com/",
+      "marinaIds": [
+        "J08-0040"
+      ],
+      "categories": [
+        "地域事業者・公開記事"
+      ],
+      "previousStatus": "本文確認済み",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-6a036235b80c27da",
+      "url": "https://ameblo.jp/oaraimarina/",
+      "marinaIds": [
+        "J08-0040"
+      ],
+      "categories": [
+        "地域事業者・公開記事"
+      ],
+      "previousStatus": "本文確認済み",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-ccc040a2b665ebf5",
+      "url": "https://ameblo.jp/oaraimarina/entry-12932270743.html",
+      "marinaIds": [
+        "J08-0040"
+      ],
+      "categories": [
+        "地域事業者・公開記事"
+      ],
+      "previousStatus": "本文確認済み",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-a8061c50fc359e16",
+      "url": "https://www.instagram.com/oarai_marina/",
+      "marinaIds": [
+        "J08-0040"
+      ],
+      "categories": [
+        "SNS"
+      ],
+      "previousStatus": "リンク確認。投稿全文・24か月の全履歴は未確認。サイト内に掲載された本文のみ別途採用。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-6d0023c4431f1030",
+      "url": "https://twitter.com/Oaraimarina",
+      "marinaIds": [
+        "J08-0040"
+      ],
+      "categories": [
+        "SNS"
+      ],
+      "previousStatus": "リンク確認。投稿全文・24か月の全履歴は未確認。サイト内に掲載された本文のみ別途採用。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-990b46c0a6fc9a4c",
+      "url": "https://oarai-marina.com/fishing/1419",
+      "marinaIds": [
+        "J08-0040"
+      ],
+      "categories": [
+        "実釣・季節参考"
+      ],
+      "previousStatus": "本文確認済み。日付・利用区分は各根拠に表示。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-1109f13498f38d0c",
+      "url": "https://oarai-marina.com/fishing/1416",
+      "marinaIds": [
+        "J08-0040"
+      ],
+      "categories": [
+        "実釣・季節参考"
+      ],
+      "previousStatus": "本文確認済み。日付・利用区分は各根拠に表示。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-288bbdb53195a6b9",
+      "url": "https://oarai-marina.com/fishing/1270",
+      "marinaIds": [
+        "J08-0040"
+      ],
+      "categories": [
+        "実釣・季節参考"
+      ],
+      "previousStatus": "本文確認済み。日付・利用区分は各根拠に表示。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-e1760c8716a80531",
+      "url": "https://oarai-marina.com/fishing/1176",
+      "marinaIds": [
+        "J08-0040"
+      ],
+      "categories": [
+        "実釣・季節参考"
+      ],
+      "previousStatus": "本文確認済み。日付・利用区分は各根拠に表示。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-820c098861435961",
+      "url": "https://oarai-marina.com/fishing/1062",
+      "marinaIds": [
+        "J08-0040"
+      ],
+      "categories": [
+        "実釣・季節参考"
+      ],
+      "previousStatus": "本文確認済み。日付・利用区分は各根拠に表示。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-b29b20f0196d0ab4",
+      "url": "https://oarai-marina.com/fishing/965",
+      "marinaIds": [
+        "J08-0040"
+      ],
+      "categories": [
+        "実釣・季節参考"
+      ],
+      "previousStatus": "本文確認済み。日付・利用区分は各根拠に表示。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-f310fb9098c5f02c",
+      "url": "https://oarai-marina.com/fishing/952",
+      "marinaIds": [
+        "J08-0040"
+      ],
+      "categories": [
+        "実釣・季節参考"
+      ],
+      "previousStatus": "本文確認済み。日付・利用区分は各根拠に表示。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-842a8d187857702d",
+      "url": "https://oarai-marina.com/fishing/947",
+      "marinaIds": [
+        "J08-0040"
+      ],
+      "categories": [
+        "実釣・季節参考"
+      ],
+      "previousStatus": "本文確認済み。日付・利用区分は各根拠に表示。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-1014a81beca0eb86",
+      "url": "https://oarai-marina.com/fishing/941",
+      "marinaIds": [
+        "J08-0040"
+      ],
+      "categories": [
+        "実釣・季節参考"
+      ],
+      "previousStatus": "本文確認済み。日付・利用区分は各根拠に表示。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-ba16370d4f84866a",
+      "url": "https://oarai-marina.com/fishing/939",
+      "marinaIds": [
+        "J08-0040"
+      ],
+      "categories": [
+        "実釣・季節参考"
+      ],
+      "previousStatus": "本文確認済み。日付・利用区分は各根拠に表示。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-ae21896397c56c54",
+      "url": "https://oarai-marina.com/fishing/921",
+      "marinaIds": [
+        "J08-0040"
+      ],
+      "categories": [
+        "実釣・季節参考"
+      ],
+      "previousStatus": "本文確認済み。日付・利用区分は各根拠に表示。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-28315a14bf0c549b",
+      "url": "https://oarai-marina.com/fishing/916",
+      "marinaIds": [
+        "J08-0040"
+      ],
+      "categories": [
+        "実釣・季節参考"
+      ],
+      "previousStatus": "本文確認済み。日付・利用区分は各根拠に表示。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-87fed4a3de946085",
+      "url": "https://oarai-marina.com/fishing/911",
+      "marinaIds": [
+        "J08-0040"
+      ],
+      "categories": [
+        "実釣・季節参考"
+      ],
+      "previousStatus": "本文確認済み。日付・利用区分は各根拠に表示。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-e50feea4aa8ed874",
+      "url": "https://oarai-marina.com/fishing/907",
+      "marinaIds": [
+        "J08-0040"
+      ],
+      "categories": [
+        "実釣・季節参考"
+      ],
+      "previousStatus": "本文確認済み。日付・利用区分は各根拠に表示。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-f83cb60954aa1e76",
+      "url": "https://oarai-marina.com/fishing/893",
+      "marinaIds": [
+        "J08-0040"
+      ],
+      "categories": [
+        "実釣・季節参考"
+      ],
+      "previousStatus": "本文確認済み。日付・利用区分は各根拠に表示。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-d8ef7c386fea5032",
+      "url": "https://oarai-marina.com/fishing/895",
+      "marinaIds": [
+        "J08-0040"
+      ],
+      "categories": [
+        "実釣・季節参考"
+      ],
+      "previousStatus": "本文確認済み。日付・利用区分は各根拠に表示。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-71c423fae0e3aa3a",
+      "url": "https://oarai-marina.com/fishing/861",
+      "marinaIds": [
+        "J08-0040"
+      ],
+      "categories": [
+        "実釣・季節参考"
+      ],
+      "previousStatus": "本文確認済み。日付・利用区分は各根拠に表示。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-8d9c12eeac2f8b9e",
+      "url": "https://oarai-marina.com/fishing/857",
+      "marinaIds": [
+        "J08-0040"
+      ],
+      "categories": [
+        "実釣・季節参考"
+      ],
+      "previousStatus": "本文確認済み。日付・利用区分は各根拠に表示。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-4351ffe30b98299c",
+      "url": "https://oarai-marina.com/fishing/843",
+      "marinaIds": [
+        "J08-0040"
+      ],
+      "categories": [
+        "実釣・季節参考"
+      ],
+      "previousStatus": "本文確認済み。日付・利用区分は各根拠に表示。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-f75fe61d9677d313",
+      "url": "https://oarai-marina.com/fishing/835",
+      "marinaIds": [
+        "J08-0040"
+      ],
+      "categories": [
+        "実釣・季節参考"
+      ],
+      "previousStatus": "本文確認済み。日付・利用区分は各根拠に表示。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-27aa6357fde429de",
+      "url": "https://oarai-marina.com/fishing/797",
+      "marinaIds": [
+        "J08-0040"
+      ],
+      "categories": [
+        "実釣・季節参考"
+      ],
+      "previousStatus": "本文確認済み。日付・利用区分は各根拠に表示。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-adfffff6380f5262",
+      "url": "https://oarai-marina.com/fishing/801",
+      "marinaIds": [
+        "J08-0040"
+      ],
+      "categories": [
+        "実釣・季節参考"
+      ],
+      "previousStatus": "本文確認済み。日付・利用区分は各根拠に表示。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-e51ecfcf4a415082",
+      "url": "https://oarai-marina.com/fishing/794",
+      "marinaIds": [
+        "J08-0040"
+      ],
+      "categories": [
+        "実釣・季節参考"
+      ],
+      "previousStatus": "本文確認済み。日付・利用区分は各根拠に表示。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-2f192acd805da659",
+      "url": "https://oarai-marina.com/fishing/789",
+      "marinaIds": [
+        "J08-0040"
+      ],
+      "categories": [
+        "実釣・季節参考"
+      ],
+      "previousStatus": "本文確認済み。日付・利用区分は各根拠に表示。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-2baee2883c192bd2",
+      "url": "https://sea-style-m.yamaha-motor.co.jp/jp/marina/detail/marinacd/J12-0045",
+      "marinaIds": [
+        "J12-0045"
+      ],
+      "categories": [
+        "公式ディレクトリ"
+      ],
+      "previousStatus": "本日の再確認はサービス案内画面のため未完了。保存済み確認日は2026-10-23。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-6988ea24020e41bc",
+      "url": "https://suharaya.com/",
+      "marinaIds": [
+        "J12-0045",
+        "J13-0010"
+      ],
+      "categories": [
+        "地域事業者・公開記事"
+      ],
+      "previousStatus": "本文確認済み",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-67b1a185f4abd60f",
+      "url": "https://iwataya-funayado.jp/tsuribune_blog/",
+      "marinaIds": [
+        "J12-0045",
+        "J13-0010",
+        "J13-0020",
+        "J13-0030"
+      ],
+      "categories": [
+        "釣果アーカイブ"
+      ],
+      "previousStatus": "33ページ・公開本文を確認、釣行日のない記事は釣果にしない",
+      "previousCheckedAt": "2026-10-24",
+      "scheduledSourceIds": [
+        "iwataya"
+      ],
+      "currentCheck": {
+        "id": "iwataya",
+        "url": "https://iwataya-funayado.jp/tsuribune_blog/",
+        "ok": true,
+        "records": 9,
+        "newest": "2026-12-03",
+        "checkedAt": "2026-12-06T09:13:19+09:00",
+        "route": "public-collector",
+        "scope": "first archive page only"
+      }
+    },
+    {
+      "id": "audit-427239c3002619fe",
+      "url": "https://www.instagram.com/iwataya_urayasu/",
+      "marinaIds": [
+        "J12-0045"
+      ],
+      "categories": [
+        "SNS"
+      ],
+      "previousStatus": "リンク確認。投稿全文・24か月の全履歴は未確認。サイト内に掲載された本文のみ別途採用。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-610298bfc6810620",
+      "url": "https://sea-style-m.yamaha-motor.co.jp/jp/marina/detail/marinacd/J12-0060",
+      "marinaIds": [
+        "J12-0060"
+      ],
+      "categories": [
+        "公式ディレクトリ"
+      ],
+      "previousStatus": "本日の再確認はサービス案内画面のため未完了。保存済み確認日は2026-10-23。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-c9f703d528d6fa3e",
+      "url": "https://central-boat.co.jp/rentalboat-fishing",
+      "marinaIds": [
+        "J12-0060"
+      ],
+      "categories": [
+        "地域事業者・公開記事"
+      ],
+      "previousStatus": "本文確認済み",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-091905c491e1ddbd",
+      "url": "https://central-boat.co.jp/archives/category/tyouka",
+      "marinaIds": [
+        "J12-0060"
+      ],
+      "categories": [
+        "釣果アーカイブ"
+      ],
+      "previousStatus": "5ページ・公開本文を確認、釣行日のない記事は釣果にしない",
+      "previousCheckedAt": "2026-10-24",
+      "scheduledSourceIds": [
+        "central"
+      ],
+      "currentCheck": {
+        "id": "central",
+        "url": "https://central-boat.co.jp/archives/category/tyouka",
+        "ok": true,
+        "records": 20,
+        "newest": "2026-09-25",
+        "checkedAt": "2026-12-06T09:13:19+09:00",
+        "route": "public-collector",
+        "scope": "first archive page only"
+      }
+    },
+    {
+      "id": "audit-a1151dbcb04d0f6d",
+      "url": "https://sea-style-m.yamaha-motor.co.jp/jp/marina/detail/marinacd/J13-0010",
+      "marinaIds": [
+        "J13-0010"
+      ],
+      "categories": [
+        "公式ディレクトリ"
+      ],
+      "previousStatus": "本日の再確認はサービス案内画面のため未完了。保存済み確認日は2026-10-23。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-fdb70fff4b99c822",
+      "url": "https://www.newportmarine.co.jp/shop/edogawa/",
+      "marinaIds": [
+        "J13-0010"
+      ],
+      "categories": [
+        "地域事業者・公開記事"
+      ],
+      "previousStatus": "本文確認済み",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-cab584a4721a08bc",
+      "url": "https://www.newportmarine.co.jp/archives/7682",
+      "marinaIds": [
+        "J13-0010"
+      ],
+      "categories": [
+        "地域事業者・公開記事"
+      ],
+      "previousStatus": "本文確認済み",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-0bf7b1b33ed470b7",
+      "url": "https://www.kazi-online.com/articles/sts_edogawa/",
+      "marinaIds": [
+        "J13-0010"
+      ],
+      "categories": [
+        "地域事業者・公開記事"
+      ],
+      "previousStatus": "本文確認済み",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-0b2fb894001c1905",
+      "url": "https://www.newportmarine.co.jp/marineclub/fishing/page/71",
+      "marinaIds": [
+        "J13-0010"
+      ],
+      "categories": [
+        "地域事業者・公開記事"
+      ],
+      "previousStatus": "本文確認済み",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-3c52c35a61c48650",
+      "url": "https://www.newportmarine.co.jp/marineclub/fishing/page/60",
+      "marinaIds": [
+        "J13-0010"
+      ],
+      "categories": [
+        "地域事業者・公開記事"
+      ],
+      "previousStatus": "本文確認済み",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-14abc29851e1dc56",
+      "url": "https://www.newportmarine.co.jp/marineclub/fishing/",
+      "marinaIds": [
+        "J13-0010"
+      ],
+      "categories": [
+        "釣果アーカイブ"
+      ],
+      "previousStatus": "19ページ・公開本文を確認、釣行日のない記事は釣果にしない",
+      "previousCheckedAt": "2026-10-24",
+      "scheduledSourceIds": [
+        "newport"
+      ],
+      "currentCheck": {
+        "id": "newport",
+        "url": "https://www.newportmarine.co.jp/marineclub/fishing/",
+        "ok": true,
+        "records": 33,
+        "newest": "2026-12-05",
+        "checkedAt": "2026-12-06T09:13:19+09:00",
+        "route": "public-collector",
+        "scope": "first archive page only"
+      }
+    },
+    {
+      "id": "audit-ac7e59afc5fe419c",
+      "url": "https://www.facebook.com/newportmarineclub",
+      "marinaIds": [
+        "J13-0010"
+      ],
+      "categories": [
+        "SNS"
+      ],
+      "previousStatus": "リンク確認。投稿全文・24か月の全履歴は未確認。サイト内に掲載された本文のみ別途採用。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-b68144ffa631984a",
+      "url": "https://www.instagram.com/newportmarineclub/",
+      "marinaIds": [
+        "J13-0010"
+      ],
+      "categories": [
+        "SNS"
+      ],
+      "previousStatus": "リンク確認。投稿全文・24か月の全履歴は未確認。サイト内に掲載された本文のみ別途採用。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-448f2eb6cf1d3a57",
+      "url": "https://sea-style-m.yamaha-motor.co.jp/jp/marina/detail/marinacd/J13-0020",
+      "marinaIds": [
+        "J13-0020"
+      ],
+      "categories": [
+        "公式ディレクトリ"
+      ],
+      "previousStatus": "本日の再確認はサービス案内画面のため未完了。保存済み確認日は2026-10-23。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-298cbc2b2802eb30",
+      "url": "https://kachidoki-marina.com/fishing-results-202608/",
+      "marinaIds": [
+        "J13-0020"
+      ],
+      "categories": [
+        "地域事業者・公開記事"
+      ],
+      "previousStatus": "本文取得不可・未確認",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-4db551ef0993a71d",
+      "url": "https://kachidoki-marina.com/choinori-fishing/",
+      "marinaIds": [
+        "J13-0020"
+      ],
+      "categories": [
+        "地域事業者・公開記事"
+      ],
+      "previousStatus": "本文取得不可・未確認",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-301644c4071ac60b",
+      "url": "https://kachidoki-marina.com/fishing-results-202607/",
+      "marinaIds": [
+        "J13-0020"
+      ],
+      "categories": [
+        "地域事業者・公開記事"
+      ],
+      "previousStatus": "本文取得不可・未確認",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-4dc2eba1bc4fcb14",
+      "url": "https://sea-style-m.yamaha-motor.co.jp/jp/marina/detail/marinacd/J13-0030",
+      "marinaIds": [
+        "J13-0030"
+      ],
+      "categories": [
+        "公式ディレクトリ"
+      ],
+      "previousStatus": "本日の再確認はサービス案内画面のため未完了。保存済み確認日は2026-10-23。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-ee64e1f72a8edbc6",
+      "url": "https://yumenoshima-marina.com/archives/6530",
+      "marinaIds": [
+        "J13-0030"
+      ],
+      "categories": [
+        "地域事業者・公開記事"
+      ],
+      "previousStatus": "本文確認済み",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-6fce80e3feeb7a3a",
+      "url": "https://yumenoshima-marina.com/",
+      "marinaIds": [
+        "J13-0030"
+      ],
+      "categories": [
+        "地域事業者・公開記事"
+      ],
+      "previousStatus": "本文確認済み",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-4f7a3a9e929c0c63",
+      "url": "https://yumenoshima-marina.com/archives/7413",
+      "marinaIds": [
+        "J13-0030"
+      ],
+      "categories": [
+        "地域事業者・公開記事"
+      ],
+      "previousStatus": "本文確認済み",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-00dc724208bfc7d0",
+      "url": "https://sea-style-m.yamaha-motor.co.jp/jp/marina/detail/marinacd/J14-0010",
+      "marinaIds": [
+        "J14-0010"
+      ],
+      "categories": [
+        "公式ディレクトリ"
+      ],
+      "previousStatus": "本日の再確認はサービス案内画面のため未完了。保存済み確認日は2026-10-23。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-f7f414c5ba0cafb6",
+      "url": "https://kmcy.com/rental/",
+      "marinaIds": [
+        "J14-0010"
+      ],
+      "categories": [
+        "地域事業者・公開記事"
+      ],
+      "previousStatus": "本文確認済み",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-966e066c77e03ad8",
+      "url": "https://bleulane.jp/category/%e9%87%a3%e6%9e%9c/",
+      "marinaIds": [
+        "J14-0010"
+      ],
+      "categories": [
+        "地域事業者・公開記事"
+      ],
+      "previousStatus": "本文確認済み",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-eb25c8683dba14f1",
+      "url": "https://bleulane.jp/2026/03/23/1000%ef%bd%9e%e3%80%8c%e3%82%b5%e3%83%af%e3%83%a9%e4%be%bf%e3%80%8d/",
+      "marinaIds": [
+        "J14-0010"
+      ],
+      "categories": [
+        "地域事業者・公開記事"
+      ],
+      "previousStatus": "本文確認済み",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-793f2ef074bba882",
+      "url": "https://bleulane.jp/%e6%97%ac%e3%81%ae%e9%87%a3%e3%82%8a%e7%89%a9/",
+      "marinaIds": [
+        "J14-0010"
+      ],
+      "categories": [
+        "地域事業者・公開記事"
+      ],
+      "previousStatus": "本文確認済み",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-aa0dd95322053007",
+      "url": "https://www.inkyoya.com/fishing.html",
+      "marinaIds": [
+        "J14-0010"
+      ],
+      "categories": [
+        "地域事業者・公開記事"
+      ],
+      "previousStatus": "本文確認済み",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-df0621c594545937",
+      "url": "https://darumamarine.naturum.ne.jp/",
+      "marinaIds": [
+        "J14-0010",
+        "J14-0020",
+        "J14-0040"
+      ],
+      "categories": [
+        "釣果アーカイブ"
+      ],
+      "previousStatus": "30ページ・公開本文を確認、釣行日のない記事は釣果にしない",
+      "previousCheckedAt": "2026-10-24",
+      "scheduledSourceIds": [
+        "dmarina"
+      ],
+      "currentCheck": {
+        "id": "dmarina",
+        "url": "https://darumamarine.naturum.ne.jp/",
+        "ok": true,
+        "records": 71,
+        "newest": "2026-12-05",
+        "checkedAt": "2026-12-06T09:13:19+09:00",
+        "route": "public-collector",
+        "scope": "first archive page only"
+      }
+    },
+    {
+      "id": "audit-4198230afbe2eeae",
+      "url": "https://www.instagram.com/bleulanecap.sato/",
+      "marinaIds": [
+        "J14-0010"
+      ],
+      "categories": [
+        "SNS"
+      ],
+      "previousStatus": "リンク確認。投稿全文・24か月の全履歴は未確認。サイト内に掲載された本文のみ別途採用。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-2cdac1ac9c3afecb",
+      "url": "https://www.youtube.com/@dennoupanda",
+      "marinaIds": [
+        "J14-0010"
+      ],
+      "categories": [
+        "SNS"
+      ],
+      "previousStatus": "リンク確認。投稿全文・24か月の全履歴は未確認。サイト内に掲載された本文のみ別途採用。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-72f28014a0a68514",
+      "url": "https://www.youtube.com/watch",
+      "marinaIds": [
+        "J14-0010"
+      ],
+      "categories": [
+        "SNS"
+      ],
+      "previousStatus": "リンク確認。投稿全文・24か月の全履歴は未確認。サイト内に掲載された本文のみ別途採用。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-c26d36934833d136",
+      "url": "https://sea-style-m.yamaha-motor.co.jp/jp/marina/detail/marinacd/J14-0020",
+      "marinaIds": [
+        "J14-0020"
+      ],
+      "categories": [
+        "公式ディレクトリ"
+      ],
+      "previousStatus": "本日の再確認はサービス案内画面のため未完了。保存済み確認日は2026-10-23。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-70e4f1d98f0aa3ef",
+      "url": "https://darumamarine.naturum.ne.jp/e3674223.html",
+      "marinaIds": [
+        "J14-0020"
+      ],
+      "categories": [
+        "地域事業者・公開記事"
+      ],
+      "previousStatus": "本文確認済み",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-0bf6d68af17f75f6",
+      "url": "https://twitter.com/Dmarina2",
+      "marinaIds": [
+        "J14-0020"
+      ],
+      "categories": [
+        "SNS"
+      ],
+      "previousStatus": "リンク確認。投稿全文・24か月の全履歴は未確認。サイト内に掲載された本文のみ別途採用。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-f0f7139d364b8886",
+      "url": "https://www.facebook.com/darumamarine/",
+      "marinaIds": [
+        "J14-0020"
+      ],
+      "categories": [
+        "SNS"
+      ],
+      "previousStatus": "リンク確認。投稿全文・24か月の全履歴は未確認。サイト内に掲載された本文のみ別途採用。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-b562860c5d0b0eb2",
+      "url": "https://www.youtube.com/channel/UCMNsXODRFtVSA54BFMnA0Jg",
+      "marinaIds": [
+        "J14-0020"
+      ],
+      "categories": [
+        "SNS"
+      ],
+      "previousStatus": "リンク確認。投稿全文・24か月の全履歴は未確認。サイト内に掲載された本文のみ別途採用。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-b07827bd02931b3e",
+      "url": "https://sea-style-m.yamaha-motor.co.jp/jp/marina/detail/marinacd/J14-0040",
+      "marinaIds": [
+        "J14-0040"
+      ],
+      "categories": [
+        "公式ディレクトリ"
+      ],
+      "previousStatus": "本日の再確認はサービス案内画面のため未完了。保存済み確認日は2026-10-23。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-fdc9a6cac7ea57a9",
+      "url": "https://arakawaya.jp/",
+      "marinaIds": [
+        "J14-0040"
+      ],
+      "categories": [
+        "地域事業者・公開記事"
+      ],
+      "previousStatus": "本文取得不可・未確認",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-5aa459f93aa4e749",
+      "url": "https://www.koshibamaru.yokohama/",
+      "marinaIds": [
+        "J14-0040"
+      ],
+      "categories": [
+        "地域事業者・公開記事"
+      ],
+      "previousStatus": "本文確認済み",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-ba9cb345f28feae5",
+      "url": "https://www.ybmarina.com/play/",
+      "marinaIds": [
+        "J14-0040"
+      ],
+      "categories": [
+        "地域事業者・公開記事"
+      ],
+      "previousStatus": "本文取得不可・未確認",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-5a21760b64be4a56",
+      "url": "https://www.ybmarina.com/",
+      "marinaIds": [
+        "J14-0040"
+      ],
+      "categories": [
+        "地域事業者・公開記事"
+      ],
+      "previousStatus": "本文取得不可・未確認",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-ce6da1054883d747",
+      "url": "https://www.ybmarina.com/owner/taikoubou/2026/011275.html",
+      "marinaIds": [
+        "J14-0040"
+      ],
+      "categories": [
+        "地域事業者・公開記事"
+      ],
+      "previousStatus": "本文取得不可・未確認",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-e0728b58c1c2f597",
+      "url": "https://www.instagram.com/koshibamaru/",
+      "marinaIds": [
+        "J14-0040"
+      ],
+      "categories": [
+        "SNS"
+      ],
+      "previousStatus": "リンク確認。投稿全文・24か月の全履歴は未確認。サイト内に掲載された本文のみ別途採用。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-bd0caa7e40de95d0",
+      "url": "https://x.com/koshfish",
+      "marinaIds": [
+        "J14-0040"
+      ],
+      "categories": [
+        "SNS"
+      ],
+      "previousStatus": "リンク確認。投稿全文・24か月の全履歴は未確認。サイト内に掲載された本文のみ別途採用。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-ce0e473a0dec56da",
+      "url": "https://www.facebook.com/koshibamaru",
+      "marinaIds": [
+        "J14-0040"
+      ],
+      "categories": [
+        "SNS"
+      ],
+      "previousStatus": "リンク確認。投稿全文・24か月の全履歴は未確認。サイト内に掲載された本文のみ別途採用。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-9efc9e5cb743aa7d",
+      "url": "https://www.instagram.com/koshibamaru",
+      "marinaIds": [
+        "J14-0040"
+      ],
+      "categories": [
+        "SNS"
+      ],
+      "previousStatus": "リンク確認。投稿全文・24か月の全履歴は未確認。サイト内に掲載された本文のみ別途採用。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-fffa9081f5706a50",
+      "url": "https://sea-style-m.yamaha-motor.co.jp/jp/marina/detail/marinacd/J14-0130",
+      "marinaIds": [
+        "J14-0130"
+      ],
+      "categories": [
+        "公式ディレクトリ"
+      ],
+      "previousStatus": "本日の再確認はサービス案内画面のため未完了。保存済み確認日は2026-10-23。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-59e4bd13e83e2ed1",
+      "url": "https://www.ssm-uraga.jp/fishing",
+      "marinaIds": [
+        "J14-0130"
+      ],
+      "categories": [
+        "釣果アーカイブ"
+      ],
+      "previousStatus": "116ページ・公開本文を確認、釣行日のない記事は釣果にしない",
+      "previousCheckedAt": "2026-10-24",
+      "scheduledSourceIds": [
+        "uraga"
+      ],
+      "currentCheck": {
+        "id": "uraga",
+        "url": "https://www.ssm-uraga.jp/fishing",
+        "ok": true,
+        "records": 31,
+        "newest": "2026-12-05",
+        "checkedAt": "2026-12-06T09:13:19+09:00",
+        "route": "public-collector",
+        "scope": "first archive page only"
+      }
+    },
+    {
+      "id": "audit-72cec0beaa4da635",
+      "url": "https://www.ssm-uraga.jp/",
+      "marinaIds": [
+        "J14-0130"
+      ],
+      "categories": [
+        "地域事業者・公開記事"
+      ],
+      "previousStatus": "本文確認済み",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-2d5ded83d666b069",
+      "url": "https://www.ssm-uraga.jp/blog",
+      "marinaIds": [
+        "J14-0130"
+      ],
+      "categories": [
+        "地域事業者・公開記事"
+      ],
+      "previousStatus": "本文確認済み",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-024258102041653b",
+      "url": "https://www.ssm-uraga.jp/blog/tai-rubber_slj-training",
+      "marinaIds": [
+        "J14-0130"
+      ],
+      "categories": [
+        "地域事業者・公開記事"
+      ],
+      "previousStatus": "本文確認済み",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-69d48bc214ef526a",
+      "url": "https://www.minosukemaru.com/search/ChokaDetail/369745/",
+      "marinaIds": [
+        "J14-0130"
+      ],
+      "categories": [
+        "地域事業者・公開記事"
+      ],
+      "previousStatus": "本文確認済み",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-6c6a417f9fa88f9a",
+      "url": "https://www.minosukemaru.com/search/ChokaDetail/356087/",
+      "marinaIds": [
+        "J14-0130"
+      ],
+      "categories": [
+        "地域事業者・公開記事"
+      ],
+      "previousStatus": "本文確認済み",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-fea98796e2e36019",
+      "url": "https://www.minosukemaru.com/",
+      "marinaIds": [
+        "J14-0130"
+      ],
+      "categories": [
+        "釣果アーカイブ"
+      ],
+      "previousStatus": "77ページ・公開本文を確認、釣行日のない記事は釣果にしない",
+      "previousCheckedAt": "2026-10-24",
+      "scheduledSourceIds": [
+        "minosuke"
+      ],
+      "currentCheck": {
+        "id": "minosuke",
+        "url": "https://www.minosukemaru.com/",
+        "ok": true,
+        "records": 10,
+        "newest": "2026-12-05",
+        "checkedAt": "2026-12-06T09:13:19+09:00",
+        "route": "public-collector",
+        "scope": "first archive page only"
+      }
+    },
+    {
+      "id": "audit-ada10b66a258b343",
+      "url": "https://www.instagram.com/sunnysidemarina_uraga_official/",
+      "marinaIds": [
+        "J14-0130",
+        "J14-0140",
+        "J14-0080",
+        "J14-0050"
+      ],
+      "categories": [
+        "SNS"
+      ],
+      "previousStatus": "リンク確認。投稿全文・24か月の全履歴は未確認。サイト内に掲載された本文のみ別途採用。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-23ec19c1e3bdd774",
+      "url": "https://www.facebook.com/sunnysidemarina.uraga/",
+      "marinaIds": [
+        "J14-0130",
+        "J14-0140",
+        "J14-0080",
+        "J14-0050"
+      ],
+      "categories": [
+        "SNS"
+      ],
+      "previousStatus": "リンク確認。投稿全文・24か月の全履歴は未確認。サイト内に掲載された本文のみ別途採用。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-8d5fa1129183c35e",
+      "url": "https://twitter.com/sunnnysideuraga",
+      "marinaIds": [
+        "J14-0130",
+        "J14-0140",
+        "J14-0080",
+        "J14-0050"
+      ],
+      "categories": [
+        "SNS"
+      ],
+      "previousStatus": "リンク確認。投稿全文・24か月の全履歴は未確認。サイト内に掲載された本文のみ別途採用。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-c97147888e187917",
+      "url": "https://www.instagram.com/sunnysidemarina_official/",
+      "marinaIds": [
+        "J14-0130",
+        "J14-0140",
+        "J14-0080",
+        "J14-0050"
+      ],
+      "categories": [
+        "SNS"
+      ],
+      "previousStatus": "リンク確認。投稿全文・24か月の全履歴は未確認。サイト内に掲載された本文のみ別途採用。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-699c0e8bc44c4ef5",
+      "url": "https://www.facebook.com/湘南サニーサイドマリーナ-176793559013901/",
+      "marinaIds": [
+        "J14-0130",
+        "J14-0140",
+        "J14-0080",
+        "J14-0050"
+      ],
+      "categories": [
+        "SNS"
+      ],
+      "previousStatus": "リンク確認。投稿全文・24か月の全履歴は未確認。サイト内に掲載された本文のみ別途採用。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-a99206fa4088a0f5",
+      "url": "https://twitter.com/SSM7810",
+      "marinaIds": [
+        "J14-0130",
+        "J14-0140",
+        "J14-0080",
+        "J14-0050"
+      ],
+      "categories": [
+        "SNS"
+      ],
+      "previousStatus": "リンク確認。投稿全文・24か月の全履歴は未確認。サイト内に掲載された本文のみ別途採用。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-1d112c7615fdb6b2",
+      "url": "https://www.youtube.com/channel/UCxmo6RuWtljvb5J_zTI22gQ",
+      "marinaIds": [
+        "J14-0130",
+        "J14-0140",
+        "J14-0080",
+        "J14-0050"
+      ],
+      "categories": [
+        "SNS"
+      ],
+      "previousStatus": "リンク確認。投稿全文・24か月の全履歴は未確認。サイト内に掲載された本文のみ別途採用。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-3acb12709af474a1",
+      "url": "https://www.facebook.com/profile.php",
+      "marinaIds": [
+        "J14-0130",
+        "J14-0140",
+        "J14-0200",
+        "J14-0110",
+        "J14-0120",
+        "J14-0080",
+        "J14-0050"
+      ],
+      "categories": [
+        "SNS"
+      ],
+      "previousStatus": "リンク確認。投稿全文・24か月の全履歴は未確認。サイト内に掲載された本文のみ別途採用。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-b146601ea135ac2f",
+      "url": "https://sea-style-m.yamaha-motor.co.jp/jp/marina/detail/marinacd/J14-0140",
+      "marinaIds": [
+        "J14-0140"
+      ],
+      "categories": [
+        "公式ディレクトリ"
+      ],
+      "previousStatus": "本日の再確認はサービス案内画面のため未完了。保存済み確認日は2026-10-23。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-112480aab8e0d257",
+      "url": "https://www.sunnyside.co.jp/fishing/",
+      "marinaIds": [
+        "J14-0140",
+        "J14-0050"
+      ],
+      "categories": [
+        "釣果アーカイブ",
+        "地域事業者・公開記事"
+      ],
+      "previousStatus": "21ページ・公開本文を確認、釣行日のない記事は釣果にしない",
+      "previousCheckedAt": "2026-10-24",
+      "scheduledSourceIds": [
+        "sunnyside"
+      ],
+      "currentCheck": {
+        "id": "sunnyside",
+        "url": "https://www.sunnyside.co.jp/fishing/",
+        "ok": true,
+        "records": 29,
+        "newest": "2026-11-29",
+        "checkedAt": "2026-12-06T09:13:19+09:00",
+        "route": "public-collector",
+        "scope": "first archive page only"
+      }
+    },
+    {
+      "id": "audit-b18bd589efdd2c8d",
+      "url": "https://www.sunnyside.co.jp/2026/02/2997/",
+      "marinaIds": [
+        "J14-0140",
+        "J14-0050"
+      ],
+      "categories": [
+        "地域事業者・公開記事"
+      ],
+      "previousStatus": "本文確認済み",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-cb112761d7a8e8b5",
+      "url": "https://sas-sagamiya.com/catch/51614/",
+      "marinaIds": [
+        "J14-0140"
+      ],
+      "categories": [
+        "地域事業者・公開記事"
+      ],
+      "previousStatus": "本文確認済み",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-a2ee12bda1482044",
+      "url": "https://www.sunnyside.co.jp/2025/06/7963/",
+      "marinaIds": [
+        "J14-0140"
+      ],
+      "categories": [
+        "地域事業者・公開記事"
+      ],
+      "previousStatus": "本文確認済み",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-0735030b0f58b805",
+      "url": "https://www.sunnyside.co.jp/category/rental/",
+      "marinaIds": [
+        "J14-0140"
+      ],
+      "categories": [
+        "地域事業者・公開記事"
+      ],
+      "previousStatus": "本文確認済み",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-e6eccfddd69c801f",
+      "url": "https://www.sunnyside.co.jp/2025/03/2949/",
+      "marinaIds": [
+        "J14-0140",
+        "J14-0080"
+      ],
+      "categories": [
+        "地域事業者・公開記事"
+      ],
+      "previousStatus": "本文確認済み",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-03f8bc6b95bc9f43",
+      "url": "https://www.sunnyside.co.jp/sea-plan/beginner-fishing2024/",
+      "marinaIds": [
+        "J14-0140"
+      ],
+      "categories": [
+        "地域事業者・公開記事"
+      ],
+      "previousStatus": "本文確認済み",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-1421164ef85164f0",
+      "url": "https://www.facebook.com/SAS.Sagamiya/",
+      "marinaIds": [
+        "J14-0140"
+      ],
+      "categories": [
+        "SNS"
+      ],
+      "previousStatus": "リンク確認。投稿全文・24か月の全履歴は未確認。サイト内に掲載された本文のみ別途採用。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-c3bb92572c86095b",
+      "url": "https://www.instagram.com/fishing_sagamiya",
+      "marinaIds": [
+        "J14-0140"
+      ],
+      "categories": [
+        "SNS"
+      ],
+      "previousStatus": "リンク確認。投稿全文・24か月の全履歴は未確認。サイト内に掲載された本文のみ別途採用。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-9cd27245bb46379e",
+      "url": "https://sea-style-m.yamaha-motor.co.jp/jp/marina/detail/marinacd/J14-0170",
+      "marinaIds": [
+        "J14-0170"
+      ],
+      "categories": [
+        "公式ディレクトリ"
+      ],
+      "previousStatus": "本日の再確認はサービス案内画面のため未完了。保存済み確認日は2026-10-23。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-0d628ba7293ee527",
+      "url": "https://www.mitsuzimaru.com/catch/index_172.html",
+      "marinaIds": [
+        "J14-0170"
+      ],
+      "categories": [
+        "地域事業者・公開記事"
+      ],
+      "previousStatus": "本文確認済み",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-256039b533973dca",
+      "url": "https://www.marujyumaru.jp/",
+      "marinaIds": [
+        "J14-0170"
+      ],
+      "categories": [
+        "地域事業者・公開記事"
+      ],
+      "previousStatus": "本文確認済み",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-59ec2b1828487abc",
+      "url": "https://sea-style-m.yamaha-motor.co.jp/jp/marina/detail/marinacd/J14-0200",
+      "marinaIds": [
+        "J14-0200"
+      ],
+      "categories": [
+        "公式ディレクトリ"
+      ],
+      "previousStatus": "本日の再確認はサービス案内画面のため未完了。保存済み確認日は2026-10-23。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-3607d07122cf5ce2",
+      "url": "https://www.mitsuzimaru.com/catch/index_144.html",
+      "marinaIds": [
+        "J14-0200"
+      ],
+      "categories": [
+        "地域事業者・公開記事"
+      ],
+      "previousStatus": "本文確認済み",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-61e1ad969e77eb6f",
+      "url": "https://eian.jp/",
+      "marinaIds": [
+        "J14-0200"
+      ],
+      "categories": [
+        "地域事業者・公開記事"
+      ],
+      "previousStatus": "本文確認済み",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-3cac04896c8056f2",
+      "url": "https://misaki-marinecenter.subaru-kougyou.jp/archives/category/fishing",
+      "marinaIds": [
+        "J14-0200"
+      ],
+      "categories": [
+        "地域事業者・公開記事"
+      ],
+      "previousStatus": "本文確認済み",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "id": "misaki",
+        "url": "https://misaki-marinecenter.subaru-kougyou.jp/archives/category/fishing",
+        "ok": true,
+        "chars": 3058,
+        "checkedAt": "2026-12-06T09:13:19+09:00",
+        "route": "Jina Reader",
+        "scope": "landing page only; not proof of a dated catch"
+      }
+    },
+    {
+      "id": "audit-8354c2acc02f5a31",
+      "url": "https://www.instagram.com/p/DZjrKVHD2YG/",
+      "marinaIds": [
+        "J14-0200"
+      ],
+      "categories": [
+        "SNS"
+      ],
+      "previousStatus": "リンク確認。投稿全文・24か月の全履歴は未確認。サイト内に掲載された本文のみ別途採用。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-e80b5d9b8d4aebfb",
+      "url": "https://x.com/yokkatu_eian",
+      "marinaIds": [
+        "J14-0200"
+      ],
+      "categories": [
+        "SNS"
+      ],
+      "previousStatus": "リンク確認。投稿全文・24か月の全履歴は未確認。サイト内に掲載された本文のみ別途採用。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-ec140037d2618a1d",
+      "url": "https://www.youtube.com/@yokkatu1",
+      "marinaIds": [
+        "J14-0200"
+      ],
+      "categories": [
+        "SNS"
+      ],
+      "previousStatus": "リンク確認。投稿全文・24か月の全履歴は未確認。サイト内に掲載された本文のみ別途採用。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-f86701c9dff9aaa1",
+      "url": "https://sea-style-m.yamaha-motor.co.jp/jp/marina/detail/marinacd/J14-0100",
+      "marinaIds": [
+        "J14-0100"
+      ],
+      "categories": [
+        "公式ディレクトリ"
+      ],
+      "previousStatus": "本日の再確認はサービス案内画面のため未完了。保存済み確認日は2026-10-23。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-9ccc0945b0cf9b2d",
+      "url": "https://kotubomarina.co.jp/?distinations=facebook-%E9%87%A3%E6%9E%9C%E6%83%85%E5%A0%B1",
+      "marinaIds": [
+        "J14-0100"
+      ],
+      "categories": [
+        "地域事業者・公開記事"
+      ],
+      "previousStatus": "本文確認済み",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-b2c74d7fdd0dec38",
+      "url": "https://kotubomarina.co.jp/?distinations=rental-boat",
+      "marinaIds": [
+        "J14-0100"
+      ],
+      "categories": [
+        "地域事業者・公開記事"
+      ],
+      "previousStatus": "本文確認済み",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-75f64ecbba0c9a30",
+      "url": "https://www.kotsubo-taromaru.net/",
+      "marinaIds": [
+        "J14-0100"
+      ],
+      "categories": [
+        "地域事業者・公開記事"
+      ],
+      "previousStatus": "本文確認済み",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-41377c8a488d96d8",
+      "url": "https://www.tsubakimaru.net/",
+      "marinaIds": [
+        "J14-0100"
+      ],
+      "categories": [
+        "地域事業者・公開記事"
+      ],
+      "previousStatus": "本文確認済み",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-a576d234257e71b7",
+      "url": "https://www.kotsubo-taromaru.net/category/Choka/",
+      "marinaIds": [
+        "J14-0100"
+      ],
+      "categories": [
+        "釣果アーカイブ"
+      ],
+      "previousStatus": "34ページ・公開本文を確認、釣行日のない記事は釣果にしない",
+      "previousCheckedAt": "2026-10-24",
+      "scheduledSourceIds": [
+        "taromaru"
+      ],
+      "currentCheck": {
+        "id": "taromaru",
+        "url": "https://www.kotsubo-taromaru.net/category/Choka/",
+        "ok": true,
+        "records": 13,
+        "newest": "2026-12-05",
+        "checkedAt": "2026-12-06T09:13:19+09:00",
+        "route": "public-collector",
+        "scope": "first archive page only"
+      }
+    },
+    {
+      "id": "audit-1963f7d022dc0559",
+      "url": "https://www.instagram.com/kotubomarina/",
+      "marinaIds": [
+        "J14-0100"
+      ],
+      "categories": [
+        "SNS"
+      ],
+      "previousStatus": "リンク確認。投稿全文・24か月の全履歴は未確認。サイト内に掲載された本文のみ別途採用。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-17841136fa4ae847",
+      "url": "https://www.instagram.com/p/DeBjci4H7bq/",
+      "marinaIds": [
+        "J14-0100"
+      ],
+      "categories": [
+        "SNS"
+      ],
+      "previousStatus": "リンク確認。投稿全文・24か月の全履歴は未確認。サイト内に掲載された本文のみ別途採用。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-982dd806078eed17",
+      "url": "https://www.instagram.com/p/DeBiiPhn4Mq/",
+      "marinaIds": [
+        "J14-0100"
+      ],
+      "categories": [
+        "SNS"
+      ],
+      "previousStatus": "リンク確認。投稿全文・24か月の全履歴は未確認。サイト内に掲載された本文のみ別途採用。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-cc1677cecc7b0625",
+      "url": "https://www.instagram.com/p/DbuPdM2EnQZ/",
+      "marinaIds": [
+        "J14-0100"
+      ],
+      "categories": [
+        "SNS"
+      ],
+      "previousStatus": "リンク確認。投稿全文・24か月の全履歴は未確認。サイト内に掲載された本文のみ別途採用。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-fee09e4b92abd853",
+      "url": "https://www.instagram.com/p/DbsNS1tSXsT/",
+      "marinaIds": [
+        "J14-0100"
+      ],
+      "categories": [
+        "SNS"
+      ],
+      "previousStatus": "リンク確認。投稿全文・24か月の全履歴は未確認。サイト内に掲載された本文のみ別途採用。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-0c71d1e485742e9a",
+      "url": "https://www.facebook.com/kotubomarina/",
+      "marinaIds": [
+        "J14-0100"
+      ],
+      "categories": [
+        "SNS"
+      ],
+      "previousStatus": "リンク確認。投稿全文・24か月の全履歴は未確認。サイト内に掲載された本文のみ別途採用。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-0b77cbebcd4264a0",
+      "url": "https://www.facebook.com/kenichi.satou1",
+      "marinaIds": [
+        "J14-0100"
+      ],
+      "categories": [
+        "SNS"
+      ],
+      "previousStatus": "リンク確認。投稿全文・24か月の全履歴は未確認。サイト内に掲載された本文のみ別途採用。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-8467fd499dbcf7bf",
+      "url": "https://www.instagram.com/ken1103/",
+      "marinaIds": [
+        "J14-0100"
+      ],
+      "categories": [
+        "SNS"
+      ],
+      "previousStatus": "リンク確認。投稿全文・24か月の全履歴は未確認。サイト内に掲載された本文のみ別途採用。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-ad373b52dc65774d",
+      "url": "https://sea-style-m.yamaha-motor.co.jp/jp/marina/detail/marinacd/J14-0110",
+      "marinaIds": [
+        "J14-0110"
+      ],
+      "categories": [
+        "公式ディレクトリ"
+      ],
+      "previousStatus": "本日の再確認はサービス案内画面のため未完了。保存済み確認日は2026-10-23。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-5b24a5c4975233fa",
+      "url": "https://www.hidekichimaru.com/",
+      "marinaIds": [
+        "J14-0110",
+        "J14-0120"
+      ],
+      "categories": [
+        "地域事業者・公開記事"
+      ],
+      "previousStatus": "本文確認済み",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-257005c518620e79",
+      "url": "https://www.hayama-port.jp/",
+      "marinaIds": [
+        "J14-0110",
+        "J14-0120"
+      ],
+      "categories": [
+        "地域事業者・公開記事"
+      ],
+      "previousStatus": "本文確認済み",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-c48ec082b22fbd7e",
+      "url": "https://www.hidekichimaru.com/category/Choka/",
+      "marinaIds": [
+        "J14-0110",
+        "J14-0120"
+      ],
+      "categories": [
+        "釣果アーカイブ"
+      ],
+      "previousStatus": "103ページ・公開本文を確認、釣行日のない記事は釣果にしない",
+      "previousCheckedAt": "2026-10-24",
+      "scheduledSourceIds": [
+        "hidekichi"
+      ],
+      "currentCheck": {
+        "id": "hidekichi",
+        "url": "https://www.hidekichimaru.com/category/Choka/",
+        "ok": true,
+        "records": 15,
+        "newest": "2026-12-05",
+        "checkedAt": "2026-12-06T09:13:19+09:00",
+        "route": "public-collector",
+        "scope": "first archive page only"
+      }
+    },
+    {
+      "id": "audit-fe24071dec07709b",
+      "url": "https://sea-style-m.yamaha-motor.co.jp/jp/marina/detail/marinacd/J14-0120",
+      "marinaIds": [
+        "J14-0120"
+      ],
+      "categories": [
+        "公式ディレクトリ"
+      ],
+      "previousStatus": "本日の再確認はサービス案内画面のため未完了。保存済み確認日は2026-10-23。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-beec57d2ea44adf8",
+      "url": "https://hayamamarina.com/",
+      "marinaIds": [
+        "J14-0120"
+      ],
+      "categories": [
+        "地域事業者・公開記事"
+      ],
+      "previousStatus": "本文確認済み",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-844bbe9343e03424",
+      "url": "https://www.instagram.com/hayamamarina_official/",
+      "marinaIds": [
+        "J14-0120"
+      ],
+      "categories": [
+        "SNS"
+      ],
+      "previousStatus": "リンク確認。投稿全文・24か月の全履歴は未確認。サイト内に掲載された本文のみ別途採用。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-3cb5a187f5c89e4b",
+      "url": "https://www.youtube.com/channel/UC71Fi6iGafU028Xwdwo60jQ",
+      "marinaIds": [
+        "J14-0120"
+      ],
+      "categories": [
+        "SNS"
+      ],
+      "previousStatus": "リンク確認。投稿全文・24か月の全履歴は未確認。サイト内に掲載された本文のみ別途採用。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-a475e21d3f37d624",
+      "url": "https://facebook.com/HAYAMAMARINA.1964",
+      "marinaIds": [
+        "J14-0120"
+      ],
+      "categories": [
+        "SNS"
+      ],
+      "previousStatus": "リンク確認。投稿全文・24か月の全履歴は未確認。サイト内に掲載された本文のみ別途採用。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-ac8697b03bf4386c",
+      "url": "https://www.instagram.com/p/DUm_nxbEmKH/",
+      "marinaIds": [
+        "J14-0120"
+      ],
+      "categories": [
+        "SNS"
+      ],
+      "previousStatus": "リンク確認。投稿全文・24か月の全履歴は未確認。サイト内に掲載された本文のみ別途採用。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-1e21fe9450a576ac",
+      "url": "https://www.instagram.com/p/DUh3pp8Ei0I/",
+      "marinaIds": [
+        "J14-0120"
+      ],
+      "categories": [
+        "SNS"
+      ],
+      "previousStatus": "リンク確認。投稿全文・24か月の全履歴は未確認。サイト内に掲載された本文のみ別途採用。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-99b0f7414b7e5a3f",
+      "url": "https://www.instagram.com/p/DUhlU24kod0/",
+      "marinaIds": [
+        "J14-0120"
+      ],
+      "categories": [
+        "SNS"
+      ],
+      "previousStatus": "リンク確認。投稿全文・24か月の全履歴は未確認。サイト内に掲載された本文のみ別途採用。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-acb3f578457681af",
+      "url": "https://www.instagram.com/p/DUhKDysknvi/",
+      "marinaIds": [
+        "J14-0120"
+      ],
+      "categories": [
+        "SNS"
+      ],
+      "previousStatus": "リンク確認。投稿全文・24か月の全履歴は未確認。サイト内に掲載された本文のみ別途採用。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-d6ac8971c1fa3656",
+      "url": "https://www.instagram.com/p/DUebfZhkpVO/",
+      "marinaIds": [
+        "J14-0120"
+      ],
+      "categories": [
+        "SNS"
+      ],
+      "previousStatus": "リンク確認。投稿全文・24か月の全履歴は未確認。サイト内に掲載された本文のみ別途採用。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-bf1f75c0e917f65c",
+      "url": "https://www.instagram.com/p/DUeayeyEjF1/",
+      "marinaIds": [
+        "J14-0120"
+      ],
+      "categories": [
+        "SNS"
+      ],
+      "previousStatus": "リンク確認。投稿全文・24か月の全履歴は未確認。サイト内に掲載された本文のみ別途採用。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-6635179b7bc1dba3",
+      "url": "https://sea-style-m.yamaha-motor.co.jp/jp/marina/detail/marinacd/J14-0080",
+      "marinaIds": [
+        "J14-0080"
+      ],
+      "categories": [
+        "公式ディレクトリ"
+      ],
+      "previousStatus": "本日の再確認はサービス案内画面のため未完了。保存済み確認日は2026-10-23。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-d13326f186cb5a92",
+      "url": "https://www.koutaroumaru.com/",
+      "marinaIds": [
+        "J14-0080"
+      ],
+      "categories": [
+        "地域事業者・公開記事"
+      ],
+      "previousStatus": "本文確認済み",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-553da922467d33b6",
+      "url": "https://www.sunnyside.co.jp/category/rental/page/7/",
+      "marinaIds": [
+        "J14-0080"
+      ],
+      "categories": [
+        "地域事業者・公開記事"
+      ],
+      "previousStatus": "本文確認済み",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-af23e06ea9e1aac9",
+      "url": "https://www.koutaroumaru.com/category/Choka/",
+      "marinaIds": [
+        "J14-0080"
+      ],
+      "categories": [
+        "釣果アーカイブ"
+      ],
+      "previousStatus": "62ページ・公開本文を確認、釣行日のない記事は釣果にしない",
+      "previousCheckedAt": "2026-10-24",
+      "scheduledSourceIds": [
+        "koutarou"
+      ],
+      "currentCheck": {
+        "id": "koutarou",
+        "url": "https://www.koutaroumaru.com/category/Choka/",
+        "ok": true,
+        "records": 10,
+        "newest": "2026-12-05",
+        "checkedAt": "2026-12-06T09:13:19+09:00",
+        "route": "public-collector",
+        "scope": "first archive page only"
+      }
+    },
+    {
+      "id": "audit-b837f2641d31a53c",
+      "url": "https://sea-style-m.yamaha-motor.co.jp/jp/marina/detail/marinacd/J14-0050",
+      "marinaIds": [
+        "J14-0050"
+      ],
+      "categories": [
+        "公式ディレクトリ"
+      ],
+      "previousStatus": "本日の再確認はサービス案内画面のため未完了。保存済み確認日は2026-10-23。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-d9181427abe3daa4",
+      "url": "https://www.sunnyside.co.jp/2025/02/2947/",
+      "marinaIds": [
+        "J14-0050"
+      ],
+      "categories": [
+        "地域事業者・公開記事"
+      ],
+      "previousStatus": "本文確認済み",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-227476787861f0cb",
+      "url": "https://www.sunnyside.co.jp/tag/%E9%87%A3%E3%82%8A/",
+      "marinaIds": [
+        "J14-0050"
+      ],
+      "categories": [
+        "地域事業者・公開記事"
+      ],
+      "previousStatus": "本文確認済み",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-5f755b04fa72849e",
+      "url": "https://katakuraboat.net/index1.htm",
+      "marinaIds": [
+        "J14-0050",
+        "J14-0045",
+        "J14-0060"
+      ],
+      "categories": [
+        "釣果アーカイブ"
+      ],
+      "previousStatus": "公開年別テーブルの本文を確認・解析",
+      "previousCheckedAt": "2026-10-24",
+      "scheduledSourceIds": [
+        "katakura"
+      ],
+      "currentCheck": {
+        "id": "katakura",
+        "url": "https://katakuraboat.net/index1.htm",
+        "ok": true,
+        "records": 274,
+        "newest": "2026-11-22",
+        "checkedAt": "2026-12-06T09:13:19+09:00",
+        "route": "public-collector",
+        "scope": "first archive page only"
+      }
+    },
+    {
+      "id": "audit-4a5d5f17d3c97029",
+      "url": "https://www.shonanmarina.jp/",
+      "marinaIds": [
+        "J14-0050"
+      ],
+      "categories": [
+        "実釣・季節参考"
+      ],
+      "previousStatus": "本文確認済み。日付・利用区分は各根拠に表示。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-fa87580ed9c26ed9",
+      "url": "https://sea-style-m.yamaha-motor.co.jp/jp/marina/detail/marinacd/J14-0045",
+      "marinaIds": [
+        "J14-0045"
+      ],
+      "categories": [
+        "公式ディレクトリ"
+      ],
+      "previousStatus": "本日の再確認はサービス案内画面のため未完了。保存済み確認日は2026-10-23。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-4f1f119f8c91fa48",
+      "url": "https://kogurems.com/service/rental/rental2/",
+      "marinaIds": [
+        "J14-0045"
+      ],
+      "categories": [
+        "地域事業者・公開記事"
+      ],
+      "previousStatus": "本文確認済み",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-a0b277c9797534be",
+      "url": "https://tsurinews.jp/330919/",
+      "marinaIds": [
+        "J14-0045"
+      ],
+      "categories": [
+        "地域事業者・公開記事"
+      ],
+      "previousStatus": "本文確認済み",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-e9e2aae13cda46fd",
+      "url": "https://kogurems.com/",
+      "marinaIds": [
+        "J14-0045"
+      ],
+      "categories": [
+        "地域事業者・公開記事"
+      ],
+      "previousStatus": "本文確認済み",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-db19650c1b8dd1e4",
+      "url": "https://kogurems.com/2025/01/",
+      "marinaIds": [
+        "J14-0045"
+      ],
+      "categories": [
+        "地域事業者・公開記事"
+      ],
+      "previousStatus": "本文確認済み",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-728ab6709158ed36",
+      "url": "https://kogurems.com/tsurinews%e3%81%95%e3%82%93%e3%81%ab%e5%8f%96%e6%9d%90%e3%81%97%e3%81%a6%e3%81%84%e3%81%9f%e3%81%a0%e3%81%8d%e3%81%be%e3%81%97%e3%81%9f%ef%bc%81/",
+      "marinaIds": [
+        "J14-0045"
+      ],
+      "categories": [
+        "地域事業者・公開記事"
+      ],
+      "previousStatus": "本文確認済み",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-e0acaf49029d156c",
+      "url": "https://www.youtube.com/channel/UCAlP8xi8OGExcSZcMv-InXQ",
+      "marinaIds": [
+        "J14-0045"
+      ],
+      "categories": [
+        "SNS"
+      ],
+      "previousStatus": "リンク確認。投稿全文・24か月の全履歴は未確認。サイト内に掲載された本文のみ別途採用。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-246d1b198f36c3b1",
+      "url": "https://www.facebook.com/tsurinewsjp/",
+      "marinaIds": [
+        "J14-0045"
+      ],
+      "categories": [
+        "SNS"
+      ],
+      "previousStatus": "リンク確認。投稿全文・24か月の全履歴は未確認。サイト内に掲載された本文のみ別途採用。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-69afc8f257cd4b99",
+      "url": "https://www.instagram.com/tsurinewsjp/",
+      "marinaIds": [
+        "J14-0045"
+      ],
+      "categories": [
+        "SNS"
+      ],
+      "previousStatus": "リンク確認。投稿全文・24か月の全履歴は未確認。サイト内に掲載された本文のみ別途採用。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-bda551edbed13a71",
+      "url": "https://twitter.com/tsurinewsjp",
+      "marinaIds": [
+        "J14-0045"
+      ],
+      "categories": [
+        "SNS"
+      ],
+      "previousStatus": "リンク確認。投稿全文・24か月の全履歴は未確認。サイト内に掲載された本文のみ別途採用。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-439edef90d4fcef2",
+      "url": "https://www.instagram.com/koguremarin/",
+      "marinaIds": [
+        "J14-0045"
+      ],
+      "categories": [
+        "SNS"
+      ],
+      "previousStatus": "リンク確認。投稿全文・24か月の全履歴は未確認。サイト内に掲載された本文のみ別途採用。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-f12cf212fa906028",
+      "url": "https://www.facebook.com/people/%E3%82%B3%E3%82%B0%E3%83%AC-%E3%83%9E%E3%83%AA%E3%83%B3/100033054421974/",
+      "marinaIds": [
+        "J14-0045"
+      ],
+      "categories": [
+        "SNS"
+      ],
+      "previousStatus": "リンク確認。投稿全文・24か月の全履歴は未確認。サイト内に掲載された本文のみ別途採用。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-bee604c8332492dd",
+      "url": "https://tsurinews.jp/330919/2/",
+      "marinaIds": [
+        "J14-0045"
+      ],
+      "categories": [
+        "実釣・季節参考"
+      ],
+      "previousStatus": "本文確認済み。日付・利用区分は各根拠に表示。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-24742ba603ddbbdc",
+      "url": "https://sea-style-m.yamaha-motor.co.jp/jp/marina/detail/marinacd/J14-0060",
+      "marinaIds": [
+        "J14-0060"
+      ],
+      "categories": [
+        "公式ディレクトリ"
+      ],
+      "previousStatus": "本日の再確認はサービス案内画面のため未完了。保存済み確認日は2026-10-23。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-79429f94dfc0f191",
+      "url": "https://katakuraboat.net/",
+      "marinaIds": [
+        "J14-0060"
+      ],
+      "categories": [
+        "地域事業者・公開記事"
+      ],
+      "previousStatus": "本文確認済み",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-15eb9204fca0f517",
+      "url": "https://sea-style-m.yamaha-motor.co.jp/jp/marina/detail/marinacd/J14-0190",
+      "marinaIds": [
+        "J14-0190"
+      ],
+      "categories": [
+        "公式ディレクトリ"
+      ],
+      "previousStatus": "本日の再確認はサービス案内画面のため未完了。保存済み確認日は2026-10-23。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-3b9779c44a08cfe4",
+      "url": "https://turidoco.com/home/blog/380",
+      "marinaIds": [
+        "J14-0190"
+      ],
+      "categories": [
+        "地域事業者・公開記事"
+      ],
+      "previousStatus": "本文確認済み",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-1c93a4481819d8a2",
+      "url": "https://www.fishing-v.jp/premium/318.html",
+      "marinaIds": [
+        "J14-0190"
+      ],
+      "categories": [
+        "地域事業者・公開記事"
+      ],
+      "previousStatus": "本文確認済み",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-096a9ce74029a5aa",
+      "url": "https://masahiromaru.com/",
+      "marinaIds": [
+        "J14-0190"
+      ],
+      "categories": [
+        "地域事業者・公開記事"
+      ],
+      "previousStatus": "本文確認済み",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "id": "manazuru",
+        "url": "https://masahiromaru.com/",
+        "ok": true,
+        "chars": 9514,
+        "checkedAt": "2026-12-06T09:13:19+09:00",
+        "route": "Jina Reader",
+        "scope": "landing page only; not proof of a dated catch"
+      }
+    },
+    {
+      "id": "audit-7bd4272f4af75fe3",
+      "url": "https://sea-style-m.yamaha-motor.co.jp/jp/marina/detail/marinacd/J47-0010",
+      "marinaIds": [
+        "J47-0010"
+      ],
+      "categories": [
+        "公式ディレクトリ"
+      ],
+      "previousStatus": "本日の再確認はサービス案内画面のため未完了。保存済み確認日は2026-10-23。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-0788015af9f2089b",
+      "url": "https://www.kazi-online.com/articles/sts_okinawa/",
+      "marinaIds": [
+        "J47-0010"
+      ],
+      "categories": [
+        "地域事業者・公開記事"
+      ],
+      "previousStatus": "本文確認済み",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-d6d004afe48b7252",
+      "url": "https://rental.marineland-okinawa.com/booking/",
+      "marinaIds": [
+        "J47-0010"
+      ],
+      "categories": [
+        "地域事業者・公開記事"
+      ],
+      "previousStatus": "本文確認済み",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-7929d44e8222eb13",
+      "url": "https://chatantourism.com/spot/marineland/",
+      "marinaIds": [
+        "J47-0010"
+      ],
+      "categories": [
+        "地域事業者・公開記事"
+      ],
+      "previousStatus": "本文確認済み",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-d91c0ff31ac8232e",
+      "url": "http://yomitan.info/joho.html",
+      "marinaIds": [
+        "J47-0010"
+      ],
+      "categories": [
+        "地域事業者・公開記事"
+      ],
+      "previousStatus": "本文確認済み",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-ff86da7530daf019",
+      "url": "https://chatan-fishing.com/",
+      "marinaIds": [
+        "J47-0010"
+      ],
+      "categories": [
+        "地域事業者・公開記事"
+      ],
+      "previousStatus": "本文確認済み",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "id": "chatan",
+        "url": "https://chatan-fishing.com/",
+        "ok": true,
+        "chars": 1890,
+        "checkedAt": "2026-12-06T09:13:19+09:00",
+        "route": "Jina Reader",
+        "scope": "landing page only; not proof of a dated catch"
+      }
+    },
+    {
+      "id": "audit-0acb528954a5767d",
+      "url": "https://yomitan.info/",
+      "marinaIds": [
+        "J47-0010"
+      ],
+      "categories": [
+        "地域事業者・公開記事"
+      ],
+      "previousStatus": "本文確認済み",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-404f15151f38b5ad",
+      "url": "https://www.fishing-step.com/",
+      "marinaIds": [
+        "J47-0010",
+        "J47-0020"
+      ],
+      "categories": [
+        "地域事業者・公開記事"
+      ],
+      "previousStatus": "本文取得不可・未確認",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-e04c2841bee41c3a",
+      "url": "https://yomitan.info/joho.html",
+      "marinaIds": [
+        "J47-0010"
+      ],
+      "categories": [
+        "実釣・季節参考"
+      ],
+      "previousStatus": "本文確認済み。日付・利用区分は各根拠に表示。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-7f5ed8e56f96a1fe",
+      "url": "https://sea-style-m.yamaha-motor.co.jp/jp/marina/detail/marinacd/J47-0020",
+      "marinaIds": [
+        "J47-0020"
+      ],
+      "categories": [
+        "公式ディレクトリ"
+      ],
+      "previousStatus": "本日の再確認はサービス案内画面のため未完了。保存済み確認日は2026-10-23。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-887ba518e090003f",
+      "url": "http://www.okinawamarina.co.jp/fishing.htm",
+      "marinaIds": [
+        "J47-0020"
+      ],
+      "categories": [
+        "地域事業者・公開記事"
+      ],
+      "previousStatus": "本文確認済み",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-40ac7da659bf763a",
+      "url": "https://tsuripo.com/archives/33835",
+      "marinaIds": [
+        "J47-0020"
+      ],
+      "categories": [
+        "地域事業者・公開記事"
+      ],
+      "previousStatus": "本文確認済み",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-52f37839fc149492",
+      "url": "https://www.okinawamarina.co.jp/fishing.htm",
+      "marinaIds": [
+        "J47-0020"
+      ],
+      "categories": [
+        "地域事業者・公開記事"
+      ],
+      "previousStatus": "本文取得不可・未確認",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "id": "okinawa",
+        "url": "https://www.okinawamarina.co.jp/fishing.htm",
+        "ok": false,
+        "error": "HTTPError",
+        "message": "HTTP Error 422: Unprocessable Entity",
+        "checkedAt": "2026-12-06T09:13:19+09:00",
+        "route": "Jina Reader",
+        "scope": "landing page only; not proof of a dated catch"
+      }
+    },
+    {
+      "id": "audit-51555116a6a481c8",
+      "url": "https://youtu.be/DnAiZKd_K40",
+      "marinaIds": [
+        "J47-0020"
+      ],
+      "categories": [
+        "SNS"
+      ],
+      "previousStatus": "リンク確認。投稿全文・24か月の全履歴は未確認。サイト内に掲載された本文のみ別途採用。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-ed637b175b9285ce",
+      "url": "https://www.youtube.com/@tsuripo",
+      "marinaIds": [
+        "J47-0020"
+      ],
+      "categories": [
+        "SNS"
+      ],
+      "previousStatus": "リンク確認。投稿全文・24か月の全履歴は未確認。サイト内に掲載された本文のみ別途採用。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-fe16a110cf8e821b",
+      "url": "https://sannory2.com/category/%e4%b8%ad%e5%9f%8e/",
+      "marinaIds": [
+        "J47-0020",
+        "J47-0030"
+      ],
+      "categories": [
+        "地域釣具店"
+      ],
+      "previousStatus": "本文・釣行日確認済み。岸船区分は未掲載。",
+      "previousCheckedAt": "2026-10-24",
+      "scheduledSourceIds": [
+        "sannory-nakagusuku"
+      ],
+      "currentCheck": {
+        "id": "nakagusuku",
+        "url": "https://sannory2.com/category/%e4%b8%ad%e5%9f%8e/",
+        "ok": true,
+        "chars": 14281,
+        "checkedAt": "2026-12-06T09:13:19+09:00",
+        "route": "Jina Reader",
+        "scope": "landing page only; not proof of a dated catch"
+      }
+    },
+    {
+      "id": "audit-6eca0511a0e4789c",
+      "url": "https://sea-style-m.yamaha-motor.co.jp/jp/marina/detail/marinacd/J47-0030",
+      "marinaIds": [
+        "J47-0030"
+      ],
+      "categories": [
+        "公式ディレクトリ"
+      ],
+      "previousStatus": "本日の再確認はサービス案内画面のため未完了。保存済み確認日は2026-10-23。",
+      "previousCheckedAt": "2026-10-24",
+      "currentCheck": {
+        "ok": null,
+        "state": "not_revalidated",
+        "reason": "Historical inventory reviewed; page body not fetched in this check"
+      }
+    },
+    {
+      "id": "audit-b0c9bb1cb44b65c9",
+      "url": "https://masahiromaru.com/catch/",
+      "marinaIds": [
+        "J14-0190"
+      ],
+      "categories": [
+        "scheduled-public-catch"
+      ],
+      "scheduledSourceIds": [
+        "masahiro"
+      ],
+      "currentCheck": {
+        "id": "masahiro",
+        "url": "https://masahiromaru.com/catch/",
+        "ok": true,
+        "records": 62,
+        "newest": "2026-12-04",
+        "checkedAt": "2026-12-06T09:13:19+09:00",
+        "route": "public-collector",
+        "scope": "first archive page only"
+      }
+    }
+  ],
+  "liveChecks": [
+    {
+      "id": "central",
+      "url": "https://central-boat.co.jp/archives/category/tyouka",
+      "ok": true,
+      "records": 20,
+      "newest": "2026-09-25",
+      "checkedAt": "2026-12-06T09:13:19+09:00",
+      "route": "public-collector",
+      "scope": "first archive page only"
+    },
+    {
+      "id": "newport",
+      "url": "https://www.newportmarine.co.jp/marineclub/fishing/",
+      "ok": true,
+      "records": 33,
+      "newest": "2026-12-05",
+      "checkedAt": "2026-12-06T09:13:19+09:00",
+      "route": "public-collector",
+      "scope": "first archive page only"
+    },
+    {
+      "id": "dmarina",
+      "url": "https://darumamarine.naturum.ne.jp/",
+      "ok": true,
+      "records": 71,
+      "newest": "2026-12-05",
+      "checkedAt": "2026-12-06T09:13:19+09:00",
+      "route": "public-collector",
+      "scope": "first archive page only"
+    },
+    {
+      "id": "iwataya",
+      "url": "https://iwataya-funayado.jp/tsuribune_blog/",
+      "ok": true,
+      "records": 9,
+      "newest": "2026-12-03",
+      "checkedAt": "2026-12-06T09:13:19+09:00",
+      "route": "public-collector",
+      "scope": "first archive page only"
+    },
+    {
+      "id": "uraga",
+      "url": "https://www.ssm-uraga.jp/fishing",
+      "ok": true,
+      "records": 31,
+      "newest": "2026-12-05",
+      "checkedAt": "2026-12-06T09:13:19+09:00",
+      "route": "public-collector",
+      "scope": "first archive page only"
+    },
+    {
+      "id": "sunnyside",
+      "url": "https://www.sunnyside.co.jp/fishing/",
+      "ok": true,
+      "records": 29,
+      "newest": "2026-11-29",
+      "checkedAt": "2026-12-06T09:13:19+09:00",
+      "route": "public-collector",
+      "scope": "first archive page only"
+    },
+    {
+      "id": "katakura",
+      "url": "https://katakuraboat.net/index1.htm",
+      "ok": true,
+      "records": 274,
+      "newest": "2026-11-22",
+      "checkedAt": "2026-12-06T09:13:19+09:00",
+      "route": "public-collector",
+      "scope": "first archive page only"
+    },
+    {
+      "id": "hidekichi",
+      "url": "https://www.hidekichimaru.com/category/Choka/",
+      "ok": true,
+      "records": 15,
+      "newest": "2026-12-05",
+      "checkedAt": "2026-12-06T09:13:19+09:00",
+      "route": "public-collector",
+      "scope": "first archive page only"
+    },
+    {
+      "id": "taromaru",
+      "url": "https://www.kotsubo-taromaru.net/category/Choka/",
+      "ok": true,
+      "records": 13,
+      "newest": "2026-12-05",
+      "checkedAt": "2026-12-06T09:13:19+09:00",
+      "route": "public-collector",
+      "scope": "first archive page only"
+    },
+    {
+      "id": "koutarou",
+      "url": "https://www.koutaroumaru.com/category/Choka/",
+      "ok": true,
+      "records": 10,
+      "newest": "2026-12-05",
+      "checkedAt": "2026-12-06T09:13:19+09:00",
+      "route": "public-collector",
+      "scope": "first archive page only"
+    },
+    {
+      "id": "minosuke",
+      "url": "https://www.minosukemaru.com/",
+      "ok": true,
+      "records": 10,
+      "newest": "2026-12-05",
+      "checkedAt": "2026-12-06T09:13:19+09:00",
+      "route": "public-collector",
+      "scope": "first archive page only"
+    },
+    {
+      "id": "masahiro",
+      "url": "https://masahiromaru.com/catch/",
+      "ok": true,
+      "records": 62,
+      "newest": "2026-12-04",
+      "checkedAt": "2026-12-06T09:13:19+09:00",
+      "route": "public-collector",
+      "scope": "first archive page only"
+    },
+    {
+      "id": "sannory-nakagusuku",
+      "url": "https://sannory2.com/category/%e4%b8%ad%e5%9f%8e/",
+      "ok": true,
+      "records": 4,
+      "newest": "2026-07-07",
+      "checkedAt": "2026-12-06T09:13:19+09:00",
+      "route": "public-collector",
+      "scope": "first archive page only"
+    },
+    {
+      "id": "dmarina-native-page2",
+      "url": "https://darumamarine.naturum.ne.jp/index_2.html",
+      "ok": true,
+      "records": 88,
+      "newest": "2026-11-13",
+      "checkedAt": "2026-12-06T09:13:19+09:00",
+      "route": "public-collector",
+      "scope": "native second archive page"
+    },
+    {
+      "id": "oarai",
+      "url": "https://oarai-marina.com/fishing",
+      "ok": true,
+      "chars": 4298,
+      "checkedAt": "2026-12-06T09:13:19+09:00",
+      "route": "Jina Reader",
+      "scope": "landing page only; not proof of a dated catch"
+    },
+    {
+      "id": "misaki",
+      "url": "https://misaki-marinecenter.subaru-kougyou.jp/archives/category/fishing",
+      "ok": true,
+      "chars": 3058,
+      "checkedAt": "2026-12-06T09:13:19+09:00",
+      "route": "Jina Reader",
+      "scope": "landing page only; not proof of a dated catch"
+    },
+    {
+      "id": "manazuru",
+      "url": "https://masahiromaru.com/",
+      "ok": true,
+      "chars": 9514,
+      "checkedAt": "2026-12-06T09:13:19+09:00",
+      "route": "Jina Reader",
+      "scope": "landing page only; not proof of a dated catch"
+    },
+    {
+      "id": "okinawa",
+      "url": "https://www.okinawamarina.co.jp/fishing.htm",
+      "ok": false,
+      "error": "HTTPError",
+      "message": "HTTP Error 422: Unprocessable Entity",
+      "checkedAt": "2026-12-06T09:13:19+09:00",
+      "route": "Jina Reader",
+      "scope": "landing page only; not proof of a dated catch"
+    },
+    {
+      "id": "chatan",
+      "url": "https://chatan-fishing.com/",
+      "ok": true,
+      "chars": 1890,
+      "checkedAt": "2026-12-06T09:13:19+09:00",
+      "route": "Jina Reader",
+      "scope": "landing page only; not proof of a dated catch"
+    },
+    {
+      "id": "nakagusuku",
+      "url": "https://sannory2.com/category/%e4%b8%ad%e5%9f%8e/",
+      "ok": true,
+      "chars": 14281,
+      "checkedAt": "2026-12-06T09:13:19+09:00",
+      "route": "Jina Reader",
+      "scope": "landing page only; not proof of a dated catch"
+    }
+  ],
+  "social": {
+    "instagram": "Dedicated CLI unavailable; selected public profile/posts verified through existing signed-in browser. Full history and scheduled ingestion unverified.",
+    "facebook": "Dedicated CLI unavailable; selected public profile/posts verified through existing signed-in browser. Full history and scheduled ingestion unverified.",
+    "twitter": "Dedicated CLI unavailable; selected public profile/posts verified through existing signed-in browser. Full history and scheduled ingestion unverified.",
+    "youtube": {
+      "route": "yt-dlp",
+      "sample": "https://www.youtube.com/@tsuripo/videos",
+      "nonemptyMetadata": true,
+      "videoId": "kbSax0uN8Ps",
+      "catchImport": false,
+      "reason": "Latest sample is Uwajima; outside the selected bases"
+    },
+    "browserChecks": [
+      {
+        "marinaId": "J08-0040",
+        "url": "https://www.instagram.com/oarai_marina/",
+        "post": "https://www.instagram.com/p/DgRLxo8EheV/",
+        "status": "profile and selected public caption read",
+        "note": "Posted Nov 27. Rental mixed fishing mentions Yagara and octopus. Exact fishing date and octopus species absent; no dated catch row imported.",
+        "checkedAt": "2026-12-06T09:29:21+09:00",
+        "route": "Playwriter existing owner browser",
+        "scheduled": false
+      },
+      {
+        "marinaId": "J13-0010",
+        "url": "https://www.facebook.com/newportmarineclub",
+        "status": "profile and selected expanded public post read",
+        "note": "Kisarazu hairtail and sagoshi report; caption says yesterday, absolute fishing date unverified. No date inferred from viewing day.",
+        "checkedAt": "2026-12-06T09:29:21+09:00",
+        "route": "Playwriter existing owner browser",
+        "scheduled": false
+      },
+      {
+        "marinaId": "J14-0020",
+        "url": "https://x.com/Dmarina2",
+        "status": "profile and public timeline read",
+        "note": "Latest visible post Feb 3 2019 links to the already collected Naturum blog. Outside current 24-month window; no new catch imported.",
+        "checkedAt": "2026-12-06T09:29:21+09:00",
+        "route": "Playwriter existing owner browser",
+        "scheduled": false
+      }
+    ]
+  }
+}

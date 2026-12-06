@@ -45,7 +45,7 @@ def named_fish(value, names):
     rest = text(value)
     found = []
     for name in sorted(set(names) | set(ALIASES), key=len, reverse=True):
-        pattern = r'(?<![ァ-ヶー])' + re.escape(name) + r'(?![ァ-ヶー])'
+        pattern = r'(?<![A-Za-zァ-ヶー])' + re.escape(name) + r'(?![A-Za-zァ-ヶー])'
         if re.search(pattern, rest):
             found.append(fish_name(name))
             rest = re.sub(pattern, ' ', rest)
@@ -368,6 +368,106 @@ def parse_yado_feed(html, url, config):
     return rows
 
 
+def parse_masahiro(html, url, config):
+    """Fukuura's official archive: dated outing titles, never post date alone."""
+    soup = BeautifulSoup(html, 'html.parser')
+    rows = []
+    for body in soup.select('.-w-blog-text'):
+        item = body.parent
+        heading, posted = item.select_one('h4'), item.select_one('.-w-date')
+        link = item.select_one('a[href*="/catch/"]')
+        if not heading or not link:
+            continue
+        title = text(heading.get_text(' ', strip=True))
+        caught = iso(title)
+        published = iso(posted.get_text()) if posted else None
+        # A live archive contains a 2025 title beside a 2026 posting date.
+        # Keep that contradictory row out rather than guessing the intended year.
+        if not caught or (published and not 0 <= (date.fromisoformat(published) - date.fromisoformat(caught)).days <= 31):
+            continue
+        weekday = re.search(r'日\s*[（(]([月火水木金土日])[)）]', title)
+        if weekday and '月火水木金土日'[date.fromisoformat(caught).weekday()] != weekday[1]:
+            continue
+        if re.search('募集|予定|中止|休船', title):
+            continue
+        source = urljoin(url, link['href'])
+        for name in caught_names(body.get_text('\n', strip=True), config.get('fishNames', [])):
+            r = record(config, source, name, caught, published)
+            r.update(source=source, date_basis='釣行見出しの年月日・掲載日との整合確認',
+                     amount='数量は原文参照', depth='未掲載', method='未掲載',
+                     detail='福浦港・雅裕丸の遊漁船釣果。真鶴周辺の参考記録で、レンタル艇の航行・釣り許可の証明ではありません。')
+            rows.append(r)
+    return rows
+
+
+def caught_names(value, names):
+    """Scope a negative, target or future plan to its own clause and fish.
+
+    Keep aliases until after finding their text positions. Matching only the
+    canonical name misses a negative attached to e.g. キス rather than シロギス.
+    """
+    found = []
+    negative = r'釣れず|釣れな|不発|バラシ|バラし|釣果なし|募集|予定|狙い|狙って'
+    for clause in re.split(r'[。！？!?\n\r、,]+', value):
+        clause = text(clause)
+        mentions = []
+        for raw in set(names) | set(ALIASES):
+            if fish_name(raw) not in names:
+                continue
+            pattern = r'(?<![A-Za-zァ-ヶー])' + re.escape(raw) + r'(?![A-Za-zァ-ヶー])'
+            mentions += [(m.start(), m.end(), fish_name(raw)) for m in re.finditer(pattern, clause)]
+        # Long aliases win over overlapping short names at the same position.
+        mentions.sort(key=lambda m: (m[0], -(m[1] - m[0])))
+        distinct = []
+        for mention in mentions:
+            if not distinct or mention[0] >= distinct[-1][1]:
+                distinct.append(mention)
+        for i, (start, end, name) in enumerate(distinct):
+            suffix = clause[end:distinct[i + 1][0] if i + 1 < len(distinct) else len(clause)]
+            prefix = clause[distinct[i - 1][1] if i else 0:start]
+            if re.search(negative, suffix) or re.search('明日|次回|今後|予定|募集', prefix):
+                continue
+            zero = re.match(r'\s*[.…]*\s*0(?:\s*(?:匹|尾|枚|杯|本|個)?\s*[-〜~～]\s*0)?\s*(?:匹|尾|枚|杯|本|個)(?!\s*[-〜~～]|[\d])', suffix)
+            if zero:
+                continue
+            # In a coordinated negative list, an earlier fish without its own
+            # landed quantity is also a target, rather than a confirmed catch.
+            if re.search(negative, clause) and not re.search(r'\d+\s*(?:匹|尾|枚|杯|本|個)|釣れた|釣りました|キャッチ|ゲット', suffix):
+                continue
+            found.append(name)
+    return list(dict.fromkeys(found))
+
+
+def parse_sannory(html, url, config):
+    """Only explicit dated catch excerpts in the reviewed Nakagusuku archive."""
+    soup = BeautifulSoup(html, 'html.parser')
+    rows = []
+    for item in soup.select('.p-blog-archive__item'):
+        body = item.select_one('.p-blog-archive__item-excerpt')
+        link, posted = item.select_one('a[href]'), item.select_one('time')
+        if not body or not link:
+            continue
+        full = text(body.get_text(' ', strip=True))
+        full = re.sub(r'令和\s*(\d+)年', lambda m: str(int(m[1]) + 2018) + '年', full)
+        caught = iso(full[:70])
+        published = iso(posted.get('datetime') or posted.get_text()) if posted else None
+        # A shop posting date and a fish in a title are not enough.
+        fish_field = re.search(r'魚名\s+(.+)', full)
+        ground = re.search(r'釣場\s+(.+?)\s+魚名', full)
+        if not caught or not fish_field or not ground or ground[1] != '中城':
+            continue
+        if published and not 0 <= (date.fromisoformat(published) - date.fromisoformat(caught)).days <= 31:
+            continue
+        source = urljoin(url, link['href'])
+        for name in named_fish(fish_field[1], config.get('fishNames', [])):
+            r = record(config, source, name, caught, published)
+            r.update(source=source, ground_text=ground[1], date_basis='釣果本文の釣行年月日（令和年換算）',
+                     detail='沖縄の釣具店が掲載した中城の一般釣果。岸・船・利用艇の区分は不明。レンタル艇の実績・航行許可とは別。')
+            rows.append(r)
+    return rows
+
+
 PARSERS = {'fishing-index': parse_index, 'katakura-table': parse_katakura, 'yado-detail': parse_yado,
            'newport-table': parse_newport, 'central-list': parse_central,
-           'naturum': parse_naturum, 'iwataya-list': parse_iwataya, 'yado-feed': parse_yado_feed}
+           'naturum': parse_naturum, 'iwataya-list': parse_iwataya, 'yado-feed': parse_yado_feed,
+           'masahiro-list': parse_masahiro, 'sannory-list': parse_sannory}

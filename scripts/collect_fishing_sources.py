@@ -36,7 +36,8 @@ def reviewed_names(species):
 def validate_source(html, adapter):
     selectors = {'fishing-index': '.fishing_index', 'katakura-table': 'table',
         'newport-table': '#main .post', 'central-list': '#blog_list article',
-        'naturum': '.blogbody', 'iwataya-list': '.infoListBox', 'yado-feed': '.blogbody'}
+        'naturum': '.blogbody', 'iwataya-list': '.infoListBox', 'yado-feed': '.blogbody',
+        'masahiro-list': '.-w-blog-text', 'sannory-list': '.p-blog-archive__item'}
     selector = selectors.get(adapter)
     if selector and not BeautifulSoup(html, 'html.parser').select_one(selector):
         raise ValueError('Expected fishing source structure missing')
@@ -50,6 +51,39 @@ def retain_review(row, previous):
             r[key] = previous[key]
     r['fish'] = fish_name(r['fish'])
     return r
+
+
+def reconcile_reviewed_row(source, row, records):
+    """Use an explicitly reviewed article-to-record identity, never date alone.
+
+    Backfilled facts may predate an automatic source adapter. Once its exact
+    article has been identified, enrich that stable record instead of keeping a
+    second, less complete automatic row for the same outing and species.
+    """
+    stable_id = source.get('reviewedRecordIds', {}).get(row.get('source'))
+    if not stable_id:
+        return row
+    previous = records.get(stable_id)
+    if previous and (previous.get('date') != row.get('date') or
+                     fish_name(previous.get('fish')) != fish_name(row.get('fish'))):
+        raise ValueError('Reviewed article identity conflicts with its catch date/species')
+    merged = dict(row, id=stable_id)
+    if previous:
+        # Existing reviewed quantities and individual sizes are more informative
+        # than the abbreviated archive. Keep their provenance class as well.
+        for key in ['amount', 'size', 'depth', 'method', 'ground_text',
+                    'evidence_kind', 'date_basis', 'detail']:
+            if previous.get(key) is not None:
+                merged[key] = previous[key]
+        merged = retain_review(merged, previous)
+    duplicates = [key for key, saved in records.items() if key != stable_id and
+                  saved.get('source_id') == source['id'] and
+                  saved.get('source') == row.get('source') and
+                  saved.get('date') == row.get('date') and
+                  fish_name(saved.get('fish')) == fish_name(row.get('fish'))]
+    for key in duplicates:
+        del records[key]
+    return merged
 
 
 def shared_kind(source, row):
@@ -93,14 +127,16 @@ def fetch(url):
 
 def pages(config):
     yield config['url']
-    if config.get('pages', 1) > 1:
-        mode = config.get('paging', 'wordpress')
+    # Naturum never uses WordPress /page/2/. An omitted paging option used to
+    # silently lose the second page of D-marina's scheduled coverage.
+    for page in range(2, min(max(int(config.get('pages', 1)), 1), 10) + 1):
+        mode = config.get('paging', 'naturum' if config.get('adapter') == 'naturum' else 'wordpress')
         if mode == 'pagecount':
-            yield config['url'] + '?pagecount=2'
+            yield config['url'] + '?pagecount=' + str(page)
         elif mode == 'naturum':
-            yield urljoin(config['url'], 'index_2.html')
+            yield urljoin(config['url'], 'index_' + str(page) + '.html')
         else:
-            yield config['url'].rstrip('/') + '/page/2/'
+            yield config['url'].rstrip('/') + '/page/' + str(page) + '/'
 
 
 def collected_evidence(reports, names=None):
@@ -156,10 +192,11 @@ def refresh(root=ROOT, fetcher=fetch, now=None):
                 parsed = PARSERS[config['adapter']](html, url, config)
                 parsed = [r for r in parsed if r.get('date') and cutoff <= r['date'] <= today]
                 rows += parsed
-                statuses.append(dict(source=url, source_id=source['id'], ok=True, checkedAt=stamp,
-                                     records=len(parsed), contentHash=hashlib.sha256(html.encode()).hexdigest()))
+                statuses.append(dict(source=url, name=source.get('name', source['id']), source_id=source['id'], ok=True, checkedAt=stamp,
+                                     records=len(parsed), newestCatch=max((r['date'] for r in parsed), default=None),
+                                     contentHash=hashlib.sha256(html.encode()).hexdigest()))
             except Exception as e:
-                statuses.append(dict(source=url, source_id=source['id'], ok=False, checkedAt=stamp, error=type(e).__name__))
+                statuses.append(dict(source=url, name=source.get('name', source['id']), source_id=source['id'], ok=False, checkedAt=stamp, error=type(e).__name__))
         return source, rows, statuses
 
     with concurrent.futures.ThreadPoolExecutor(max_workers=3) as ex:
@@ -186,6 +223,7 @@ def refresh(root=ROOT, fetcher=fetch, now=None):
                 # A shared nearby source never becomes another base's rental catch.
                 if m['id'] != source['marinaIds'][0]:
                     r['evidence_kind'] = shared_kind(source, r)
+                r = reconcile_reviewed_row(source, r, old)
                 previous = old.get(r['id']) or by_event.get((r.get('source_id'),r.get('event_id'),fish_name(r['fish'])), {})
                 if previous:
                     r['id'] = previous['id']  # Keep links stable after reviewed alias normalization.

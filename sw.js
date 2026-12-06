@@ -1,22 +1,32 @@
-const VERSION = "seabornia-v11.3";
+importScripts("./public-data-v12.js");
+const VERSION = "seabornia-v12";
 const PREFIX = "seabornia-";
+const publicFeedPath = path => /\/data\/(conditions|tides|latest|marinas\/[^/]+|tide-stations\/[^/]+)\.json$/.test(path);
+const updates = new Map();
+async function serialize(key, operation) {
+  const preceding = updates.get(key) || Promise.resolve();
+  const pending = preceding.catch(() => {}).then(operation);
+  updates.set(key, pending);
+  try { return await pending; }
+  finally { if (updates.get(key) === pending) updates.delete(key); }
+}
 const SHELL = [
   "./",
   "./index.html",
-  "./styles-v10.css",
+  "./styles-v12.css",
   "./chat-v11.css",
   "./fishing-chat-core-v11.js",
   "./fishing-chat-ui-v11.2.js",
   "./data/fishing-knowledge-v11.json",
   "./data/chat-config-v11.json",
   "./data/fishing-research.json",
-  "./app-v11.3.js",
+  "./app-v12.js",
   "./map-gestures.js",
   "./basemap-v10.js",
   "./vendor/leaflet-1.9.4/leaflet.js",
   "./vendor/leaflet-1.9.4/leaflet.css",
   "./marina-core-v10.js",
-  "./marina-discovery-v10.1.js",
+  "./marina-discovery-v12.js",
   "./data/marinas.json",
   "./data/marina-evidence.json",
   "./data/coast-regions.json",
@@ -24,8 +34,10 @@ const SHELL = [
   "./fish-areas-v10.js",
   "./data/area_depths.json",
   "./data/fish_areas.json",
-  "./trip-conditions-v8.js",
-  "./trip-ui-v8.js",
+  "./trip-conditions-v12.js",
+  "./trip-ui-v12.js",
+  "./trip-state-v12.js",
+  "./public-data-v12.js",
   "./data/conditions.json",
   "./data/tides.json",
   "./manifest.webmanifest",
@@ -45,6 +57,30 @@ self.addEventListener("install", (event) => {
       .open(VERSION)
       .then(async (cache) => {
         await cache.addAll(SHELL);
+        // Installation also fetches JSON. Validate it and retain the newest
+        // healthy old copy before activation removes the retired shell cache.
+        const oldKeys = (await caches.keys()).filter(key => key.startsWith(PREFIX) && key !== VERSION);
+        for (const name of SHELL) {
+          const url = new URL(name, self.registration.scope);
+          if (!publicFeedPath(url.pathname)) continue;
+          const response = await cache.match(url.href);
+          let value;
+          try { value = await response.clone().json(); } catch {}
+          let healthy = SeaborniaPublicData.validFeed(value, url.pathname);
+          const headers = new Headers(response?.headers);
+          for (const oldKey of oldKeys) {
+            const saved = await (await caches.open(oldKey)).match(url.href);
+            if (!saved) continue;
+            let previous;
+            try { previous = await saved.json(); } catch { continue; }
+            if (!SeaborniaPublicData.validFeed(previous, url.pathname)) continue;
+            if (!healthy) { value = previous; headers.set("X-Seabornia-Cache", "offline"); healthy = true; }
+            else value = SeaborniaPublicData.mergePublic(previous, value);
+          }
+          if (!healthy) throw new Error("Installation feed unavailable");
+          headers.delete("content-length"); headers.delete("content-encoding");
+          await cache.put(url.href, new Response(JSON.stringify(value), { headers }));
+        }
         const manifest = await cache.match(
           new URL("./data/photo_manifest.json", self.registration.scope).href,
         );
@@ -113,9 +149,38 @@ self.addEventListener("fetch", (event) => {
       fallback.headers.set("X-Seabornia-Cache", "offline");
       return fallback;
     }
-    const cache = await caches.open(VERSION);
-    await cache.put(key, response.clone());
-    return response;
+    return serialize(key, async () => {
+      // The merge and write share a per-URL queue across all controlled tabs.
+      if (publicFeedPath(url.pathname)) {
+        const saved = await fromCache();
+        let incoming;
+        try { incoming = await response.clone().json(); } catch {}
+        if (!SeaborniaPublicData.validFeed(incoming, url.pathname)) {
+          if (!saved) throw new Error("Invalid public feed");
+          const headers = new Headers(saved.headers);
+          headers.set("X-Seabornia-Cache", "offline");
+          return new Response(saved.body, { headers });
+        }
+        if (saved) {
+          let previous;
+          try { previous = await saved.clone().json(); } catch {}
+          if (previous && !incoming) {
+            const headers = new Headers(saved.headers);
+            headers.set("X-Seabornia-Cache", "offline");
+            return new Response(saved.body, { headers });
+          }
+          if (previous && incoming) {
+            const merged = SeaborniaPublicData.mergePublic(previous, incoming);
+            const headers = new Headers(response.headers);
+            headers.delete("content-length"); headers.delete("content-encoding");
+            response = new Response(JSON.stringify(merged), { status: response.status, headers });
+          }
+        }
+      }
+      const cache = await caches.open(VERSION);
+      await cache.put(key, response.clone());
+      return response;
+    });
   };
   const fromCache = async () => {
     const own = await (await caches.open(VERSION)).match(key);

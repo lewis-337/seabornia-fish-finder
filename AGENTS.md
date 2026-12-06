@@ -2,7 +2,7 @@
 
 This repository contains Lewis's iPhone-friendly fishing PWA recovered from the v4 app archive. Keep the existing Japanese UI and the distinction between sourced catches, historical records, and exploration candidates.
 
-- Browser markup/public seed data are in `index.html`, behavior in `app-v11.3.js`, styles in `styles-v10.css`, and shared map/photo camera math in `map-gestures.js`. Published data is in `data/`; collection and packaging are in `scripts/`.
+- Browser markup/public seed data are in `index.html`, behavior in `app-v12.js`, styles in `styles-v12.css`, and shared map/photo camera math in `map-gestures.js`. Published data is in `data/`; collection and packaging are in `scripts/`.
 - Preserve existing localStorage keys and the user's saved waypoints/catches. Changes to storage require a migration.
 - Never infer catch GPS coordinates from a departure port. Area markers are approximate representative locations, not navigation points.
 - Keep each catch's source and date. Failed collection must retain the last successful data and accurate freshness state.
@@ -29,3 +29,6 @@ See `PROGRESS.md` for setup status and continuing work.
 - Current scope is personal/non-commercial. Three explicitly reviewed `noncommercial_only` photo overrides carry CC BY-NC 4.0 and visible credits; do not reuse them commercially. Automatic Commons imports still reject unreviewed NC licences. Every catalogue entry must decode and have an identified real photograph, with examples/growth stages labelled.
 
 - v11.1 owner frontend is https://sff-fishing-app.vercel.app/ behind Vercel Authentication for ALL deployments. Its same-origin `api/owner-chat.js` gateway uses only a server-held service token; never publish it on a public/unprotected deployment. Use `scripts/deploy_owner_site.py` to enforce the production protection check. The separate Pages builder excludes both APIs and retains bearer mode. Keep HTML/SHELL/build allowlist and release filenames aligned; do not remove old-origin personal records.
+
+- v12 uses `trip-ui-v12.js`, `trip-conditions-v12.js`, `trip-state-v12.js`, `public-data-v12.js` and `marina-discovery-v12.js`. Existing trip keys are canonical; workspace snapshots must not restore cleared trip fields. Explicit null active plans do not trigger legacy migration. Reset keeps speed and private records, clears `savedPlan`, and affects only the selected marina; a foreign active plan is separately clearable. Storage events never write another tab's workspace. Never remove untouched keys on a failed storage transaction.
+- Public feed caches validate schema/marina identity and merge by success/attempt timestamps under a per-URL queue. Apply the same guard on service-worker install and offline-pack downloads. A JSON error object, old successful response, or missing area is not permission to remove healthy cached history. New regressions and installed-v11.3 upgrade checks are `scripts/check_v12.cjs` and `scripts/check_upgrade_v12.cjs`. Source expansion/audit: `FISHING-SOURCE-AUDIT-v12.md`.

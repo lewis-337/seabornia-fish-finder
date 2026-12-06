@@ -1,7 +1,7 @@
 const { test } = require("node:test"),
   assert = require("node:assert/strict"),
   M = require("../marina-core-v9.js"),
-  T = require("../trip-conditions-v8.js");
+  T = require("../trip-conditions-v12.js");
 test("untagged legacy records stay Seabornia; editing another base preserves them", () => {
   const old = [{ id: "legacy" }, { id: "b", marinaId: "J47-0010" }];
   assert.deepEqual(M.mine(old, M.HOME), [{ id: "legacy" }]);
