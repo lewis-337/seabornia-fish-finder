@@ -194,6 +194,74 @@
   ],
   "reports": [
     {
+      "id": "auto_c3c6e049e3aa5d",
+      "date": "2026-12-08",
+      "date_label": "2026/12/08",
+      "fish": "シロアマダイ",
+      "size": "50cm",
+      "amount": "",
+      "depth": "非公開",
+      "method": "釣法詳細は出典で確認",
+      "detail": "船宿の公開釣果ページから抽出。出船港と実際の釣り場は異なり、GPS地点は未公開です。詳細は出典で確認してください。",
+      "source": "https://www.chowari.jp/ship/01219/catch/",
+      "source_name": "金重丸（金田漁港 / 東京湾側）",
+      "area_id": null,
+      "location_note": "非公開。出船港と釣り場は異なります。",
+      "kind": "current",
+      "auto": true
+    },
+    {
+      "id": "auto_d1a349608010e9",
+      "date": "2026-12-08",
+      "date_label": "2026/12/08",
+      "fish": "アマダイ",
+      "size": "",
+      "amount": "",
+      "depth": "非公開",
+      "method": "釣法詳細は出典で確認",
+      "detail": "船宿の公開釣果ページから抽出。出船港と実際の釣り場は異なり、GPS地点は未公開です。詳細は出典で確認してください。",
+      "source": "https://www.chowari.jp/ship/01219/catch/",
+      "source_name": "金重丸（金田漁港 / 東京湾側）",
+      "area_id": null,
+      "location_note": "非公開。出船港と釣り場は異なります。",
+      "kind": "current",
+      "auto": true
+    },
+    {
+      "id": "auto_17cc89169856b8",
+      "date": "2026-12-08",
+      "date_label": "2026/12/08",
+      "fish": "イトヨリダイ",
+      "size": "",
+      "amount": "",
+      "depth": "非公開",
+      "method": "釣法詳細は出典で確認",
+      "detail": "船宿の公開釣果ページから抽出。出船港と実際の釣り場は異なり、GPS地点は未公開です。詳細は出典で確認してください。",
+      "source": "https://www.chowari.jp/ship/01219/catch/",
+      "source_name": "金重丸（金田漁港 / 東京湾側）",
+      "area_id": null,
+      "location_note": "非公開。出船港と釣り場は異なります。",
+      "kind": "current",
+      "auto": true
+    },
+    {
+      "id": "auto_e9eaeff5872769",
+      "date": "2026-12-08",
+      "date_label": "2026/12/08",
+      "fish": "カサゴ",
+      "size": "",
+      "amount": "",
+      "depth": "非公開",
+      "method": "釣法詳細は出典で確認",
+      "detail": "船宿の公開釣果ページから抽出。出船港と実際の釣り場は異なり、GPS地点は未公開です。詳細は出典で確認してください。",
+      "source": "https://www.chowari.jp/ship/01219/catch/",
+      "source_name": "金重丸（金田漁港 / 東京湾側）",
+      "area_id": null,
+      "location_note": "非公開。出船港と釣り場は異なります。",
+      "kind": "current",
+      "auto": true
+    },
+    {
       "id": "auto_1ba697d0ce0bde",
       "date": "2026-12-07",
       "date_label": "2026/12/07",
@@ -6623,8 +6691,8 @@
     }
   ],
   "verified_as_of": "2026-10-22",
-  "last_collected": "2026-12-08T02:04:25+00:00",
-  "last_success": "2026-12-08T02:04:25+00:00",
+  "last_collected": "2026-12-08T18:33:32+00:00",
+  "last_success": "2026-12-08T18:33:32+00:00",
   "source_status": [
     {
       "name": "光二丸",
@@ -6649,7 +6717,7 @@
     {
       "name": "金重丸",
       "result": "ok",
-      "count": 16
+      "count": 17
     }
   ],
   "schema_version": 2,
