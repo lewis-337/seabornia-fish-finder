@@ -194,6 +194,23 @@
   ],
   "reports": [
     {
+      "id": "auto_397a3cb154773b",
+      "date": "2026-12-09",
+      "date_label": "2026/12/09",
+      "fish": "アオリイカ",
+      "size": "0.50～1.20kg",
+      "amount": "3匹",
+      "depth": "非公開",
+      "method": "ティップラン",
+      "detail": "船宿の公開釣果ページから抽出。出船港と実際の釣り場は異なり、GPS地点は未公開です。詳細は出典で確認してください。",
+      "source": "https://www.chowari.jp/ship/00872/catch/",
+      "source_name": "孝漁丸（長井港 / 相模湾側）",
+      "area_id": null,
+      "location_note": "非公開。出船港と釣り場は異なります。",
+      "kind": "current",
+      "auto": true
+    },
+    {
       "id": "auto_c3c6e049e3aa5d",
       "date": "2026-12-08",
       "date_label": "2026/12/08",
@@ -6691,8 +6708,8 @@
     }
   ],
   "verified_as_of": "2026-10-22",
-  "last_collected": "2026-12-08T18:33:32+00:00",
-  "last_success": "2026-12-08T18:33:32+00:00",
+  "last_collected": "2026-12-09T11:30:07+00:00",
+  "last_success": "2026-12-09T11:30:07+00:00",
   "source_status": [
     {
       "name": "光二丸",
