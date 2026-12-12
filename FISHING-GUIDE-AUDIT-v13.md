@@ -39,4 +39,4 @@ Two local review/check rounds completed, including correction of a missing scrip
 
 WebKit cancellation diagnostics from rapid test reloads were traced to unfinished background offline-pack fetches. The final guide harness waits for pending network activity before a reload rather than misclassifying those cancellations as guide failures. An early SVG self-containment assertion incorrectly matched the standard xmlns namespace URL; the corrected check rejects script/external-image/href dependencies while allowing that namespace. Physical iPhone operation is distinct from these browser checks.
 
-Protected publication and live production readback are recorded below after deployment.
+Protected production is Ready as dpl_GUPCds3xjFpcYDYDy5MmYRJ49VRx. The actual owner browser verified guide reading and image enlargement;21served asset hashes match the release and3private record stores are unchanged. See QA-v13.md for the production receipt and authentication checks.
