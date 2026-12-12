@@ -4,6 +4,7 @@ const vm = require("node:vm");
 const fs = require("node:fs");
 
 function publicStub(name) {
+  if (/data\/fishing-guides-v13\.json/.test(name)) return JSON.parse(fs.readFileSync("data/fishing-guides-v13.json", "utf8"));
   if (/data\/latest\.json/.test(name)) return {schema_version:2,areas:[],reports:[],tag:"fresh"};
   if (/data\/conditions\.json|data\/marinas\/.*-conditions\.json/.test(name)) return {schema_version:1,areas:{}};
   if (/data\/tides\.json|data\/tide-stations\//.test(name)) return {schema_version:1,days:{}};
@@ -170,8 +171,11 @@ test("install caches the new modules, data and licensed catalogue images", async
     "shared representative photos must not break cache.addAll with duplicate keys",
   );
   for (const asset of [
-    "./app-v12.js",
-    "./styles-v12.css",
+    "./app-v13.js",
+    "./fishing-guide-v13.js",
+    "./data/fishing-guides-v13.json",
+    "./images/rigs-v13/texas.svg",
+    "./styles-v13.css",
     "./chat-v11.css",
     "./fishing-chat-core-v11.js",
     "./fishing-chat-ui-v11.2.js",
@@ -257,4 +261,16 @@ test('valid JSON error objects cannot replace healthy forecast, catch or tide ca
    const r=await app.request(`data/${name}.json`);assert.equal(r.headers.get('X-Seabornia-Cache'),'offline');assert.deepEqual(await r.json(),good);assert.deepEqual(await app.saved.get(key).clone().json(),good);
   }
  }
+});
+
+test("HTTP200 login HTML and error JSON cannot replace a saved guide catalogue", async () => {
+  for (const body of ['<html>Sign in</html>', '{"error":"unavailable"}', '{}']) {
+    const app = worker({ network: async () => new Response(body) });
+    const url = "https://example.com/fishing/data/fishing-guides-v13.json";
+    const good = publicStub(url);app.saved.set(url, new Response(JSON.stringify(good)));
+    const response = await app.request("data/fishing-guides-v13.json");
+    assert.equal(response.headers.get("X-Seabornia-Cache"), "offline");
+    assert.deepEqual(await response.json(),good);
+    assert.deepEqual(await (await app.saved.get(url).clone()).json(),good);
+  }
 });

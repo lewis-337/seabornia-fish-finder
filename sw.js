@@ -1,7 +1,9 @@
 importScripts("./public-data-v12.js");
-const VERSION = "seabornia-v12";
+const VERSION = "seabornia-v13";
 const PREFIX = "seabornia-";
 const publicFeedPath = path => /\/data\/(conditions|tides|latest|marinas\/[^/]+|tide-stations\/[^/]+)\.json$/.test(path);
+const guideCatalogPath = path => /\/data\/fishing-guides-v13\.json$/.test(path);
+const validGuideCatalog = value => value?.schema_version === 1 && ["fish", "profiles", "sources"].every(k => value[k] && typeof value[k] === "object" && !Array.isArray(value[k]) && Object.keys(value[k]).length);
 const updates = new Map();
 async function serialize(key, operation) {
   const preceding = updates.get(key) || Promise.resolve();
@@ -13,14 +15,34 @@ async function serialize(key, operation) {
 const SHELL = [
   "./",
   "./index.html",
-  "./styles-v12.css",
+  "./styles-v13.css",
   "./chat-v11.css",
   "./fishing-chat-core-v11.js",
   "./fishing-chat-ui-v11.2.js",
   "./data/fishing-knowledge-v11.json",
   "./data/chat-config-v11.json",
   "./data/fishing-research.json",
-  "./app-v12.js",
+  "./app-v13.js",
+  "./fishing-guide-v13.js",
+  "./data/fishing-guides-v13.json",
+  "./images/rigs-v13/texas.svg",
+  "./images/rigs-v13/octopus.svg",
+  "./images/rigs-v13/bottom.svg",
+  "./images/rigs-v13/egi.svg",
+  "./images/rigs-v13/float.svg",
+  "./images/rigs-v13/jig.svg",
+  "./images/rigs-v13/jighead.svg",
+  "./images/rigs-v13/kawahagi.svg",
+  "./images/rigs-v13/komase.svg",
+  "./images/rigs-v13/livebait.svg",
+  "./images/rigs-v13/lure.svg",
+  "./images/rigs-v13/metal.svg",
+  "./images/rigs-v13/review.svg",
+  "./images/rigs-v13/sabiki.svg",
+  "./images/rigs-v13/squidbranch.svg",
+  "./images/rigs-v13/tairaba.svg",
+  "./images/rigs-v13/tenbin.svg",
+
   "./map-gestures.js",
   "./basemap-v10.js",
   "./vendor/leaflet-1.9.4/leaflet.js",
@@ -57,6 +79,10 @@ self.addEventListener("install", (event) => {
       .open(VERSION)
       .then(async (cache) => {
         await cache.addAll(SHELL);
+        const guideResponse = await cache.match(new URL("./data/fishing-guides-v13.json", self.registration.scope).href);
+        let guide;
+        try { guide = await guideResponse.json(); } catch {}
+        if (!validGuideCatalog(guide)) throw new Error("Installation guide unavailable");
         // Installation also fetches JSON. Validate it and retain the newest
         // healthy old copy before activation removes the retired shell cache.
         const oldKeys = (await caches.keys()).filter(key => key.startsWith(PREFIX) && key !== VERSION);
@@ -150,6 +176,17 @@ self.addEventListener("fetch", (event) => {
       return fallback;
     }
     return serialize(key, async () => {
+      if (guideCatalogPath(url.pathname)) {
+        let incoming;
+        try { incoming = await response.clone().json(); } catch {}
+        if (!validGuideCatalog(incoming)) {
+          const saved = await fromCache();
+          if (!saved) throw new Error("Invalid guide catalogue");
+          const headers = new Headers(saved.headers);
+          headers.set("X-Seabornia-Cache", "offline");
+          return new Response(saved.body, { headers });
+        }
+      }
       // The merge and write share a per-URL queue across all controlled tabs.
       if (publicFeedPath(url.pathname)) {
         const saved = await fromCache();

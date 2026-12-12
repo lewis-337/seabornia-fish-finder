@@ -1,0 +1,4429 @@
+{
+  "schema_version": 1,
+  "checkedAt": "2026-12-12",
+  "sources": {
+    "shimano-tairaba": {
+      "url": "https://fish.shimano.com/ja-JP/content/fishingstyle/article/salt_beginner/tairaba/basic_knowledge.html",
+      "title": "鯛ラバの基礎知識",
+      "publisher": "シマノ",
+      "scope": "魚種の釣法・エサの解説。個別海域の航行許可とは別。",
+      "checkedAt": "2026-12-12",
+      "sha256": "d512ea1efa79bbb658337f63ed82277b20187b8132386bd37c8998c123d20ea7"
+    },
+    "shimano-tairaba-prep": {
+      "url": "https://fish.shimano.com/ja-JP/content/fishingstyle/article/salt_beginner/tairaba/preparation.html",
+      "title": "準備編（鯛ラバ）",
+      "publisher": "シマノ",
+      "scope": "近海タイラバの準備例。PE・リーダー・重量選択。",
+      "checkedAt": "2026-12-12",
+      "sha256": "89cc0ee5a0be0710e1c6a8d692dfb80ac11d1e45a1914b4413b4b80794b81527"
+    },
+    "daiwa-jig": {
+      "url": "https://www.daiwa.com/jp/beginner/place/kanpachi_buri_jigging",
+      "title": "こんな所で釣りはできる！ジギングで釣る｜DAIWA 初心者のための釣り入門",
+      "publisher": "DAIWA",
+      "scope": "魚種の釣法・エサの解説。個別海域の航行許可とは別。",
+      "checkedAt": "2026-12-12",
+      "sha256": "772e7f36bc74390b71339d22125d93b446facafaca4b7adaa8d729c5ba78bb5e"
+    },
+    "duel-metal": {
+      "url": "https://www.duel.co.jp/guide/archives/59",
+      "title": "釣具の総合メーカー デュエル",
+      "publisher": "デュエル",
+      "scope": "魚種の釣法・エサの解説。個別海域の航行許可とは別。",
+      "checkedAt": "2026-12-12",
+      "sha256": "4d7b50aedf8f0c668a42a387e7a3ff5eb5ab20b56658eeaa9e583e3a984f422b"
+    },
+    "honda-aji-action": {
+      "url": "https://www.honda.co.jp/fishing/enjoy/season/season-202006/step-3/",
+      "title": "初心者必見！船のライトアジ釣り入門 - 基本的な釣り方",
+      "publisher": "Honda釣り倶楽部",
+      "scope": "魚種の釣法・エサの解説。個別海域の航行許可とは別。",
+      "checkedAt": "2026-12-12",
+      "sha256": "98a04ff753c2cee4ab4b6e54e88b01738a3979baf6d3174f814f9a8b2ddf0e47"
+    },
+    "honda-aji-prep": {
+      "url": "https://www.honda.co.jp/fishing/enjoy/season/season-202006/step-2/",
+      "title": "初心者必見！船のライトアジ釣り入門 - 出船前の準備とエサの扱い方",
+      "publisher": "Honda釣り倶楽部",
+      "scope": "魚種の釣法・エサの解説。個別海域の航行許可とは別。",
+      "checkedAt": "2026-12-12",
+      "sha256": "20f4caa30a8f56f130279fde7bc983e8f10045141b2d5cd1023ca98d9f574a2c"
+    },
+    "honda-kawahagi": {
+      "url": "https://www.honda.co.jp/fishing/enjoy/season/season-201012/step-3/",
+      "title": "カワハギの沖釣り入門 ／カワハギの釣り方／基本編",
+      "publisher": "Honda釣り倶楽部",
+      "scope": "魚種の釣法・エサの解説。個別海域の航行許可とは別。",
+      "checkedAt": "2026-12-12",
+      "sha256": "80757346aafc0edc7c089f93dac648394bd37c0d2af246b6431a851275b18878"
+    },
+    "honda-kisu": {
+      "url": "https://www.honda.co.jp/fishing/picture-book/shirogisu/trap01/",
+      "title": "シロギスの仕掛け（沖釣り／投げ釣り）",
+      "publisher": "Honda釣り倶楽部",
+      "scope": "魚種の釣法・エサの解説。個別海域の航行許可とは別。",
+      "checkedAt": "2026-12-12",
+      "sha256": "2ce3e3f04abb61a43e47c99b0dd6c52aefadfbb19d61b991aaa944cd42e9b13c"
+    },
+    "tiprun-store": {
+      "url": "https://www.ishiguro-gr.com/know/fishing-guide/detail.php?id=186",
+      "title": "ティップランエギング",
+      "publisher": "釣具のイシグロ",
+      "scope": "水深20〜30m前後などを基準とするティップラン例。海域・潮で変更。",
+      "checkedAt": "2026-12-12",
+      "sha256": "d9c067dc5b7e0b22f5820eb125185cf53f4c10a8094beffedce36e33690c7b6b"
+    },
+    "fg-knot": {
+      "url": "https://www.seaguar.ne.jp/knot/lines/line_2.html",
+      "title": "FGノットの結び方（PEとリーダーの接続）",
+      "publisher": "シーガー",
+      "scope": "PEとリーダーを結ぶ手順。製品メーカーの図・解説を参照。",
+      "checkedAt": "2026-12-12",
+      "sha256": "cf271e70861851404c39341633f775b55b9aff741cadc42931b18aa279dfd5f7"
+    },
+    "maguro-rules": {
+      "url": "https://www.jfa.maff.go.jp/j/yugyo/y_kuromaguro/kyouryokuirai.html",
+      "title": "クロマグロ遊漁の部屋：水産庁",
+      "publisher": "水産庁",
+      "scope": "魚種の釣法・エサの解説。個別海域の航行許可とは別。",
+      "checkedAt": "2026-12-12",
+      "sha256": "228b3128450c01aadfe5e8dd6c7a9f2d206dab304332238e9342dde2241dbfe2"
+    },
+    "fish-himeji": {
+      "url": "https://www.honda.co.jp/fishing/picture-book/himeji/",
+      "title": "ヒメジの特徴",
+      "publisher": "Honda釣り倶楽部",
+      "scope": "魚種の釣法・エサの解説。個別海域の航行許可とは別。",
+      "checkedAt": "2026-12-12",
+      "sha256": "039caeb776dce3dd157af4d04c897c2bba6294a129bbf41cf70a92b166ceebc1"
+    },
+    "fish-hagatsuo": {
+      "url": "https://www.honda.co.jp/fishing/picture-book/hagatsuo/",
+      "title": "ハガツオの特徴",
+      "publisher": "Honda釣り倶楽部",
+      "scope": "魚種の釣法・エサの解説。個別海域の航行許可とは別。",
+      "checkedAt": "2026-12-12",
+      "sha256": "27e19071a1d2b0ecc4b26ed08c711b4cfca4445c57016f82b146015fd2550e2c"
+    },
+    "fish-hirame": {
+      "url": "https://www.honda.co.jp/fishing/picture-book/hirame/",
+      "title": "ヒラメの特徴",
+      "publisher": "Honda釣り倶楽部",
+      "scope": "魚種の釣法・エサの解説。個別海域の航行許可とは別。",
+      "checkedAt": "2026-12-12",
+      "sha256": "0c041ceac6d173cfc30ec7d7df08b7ab63189e9b09011849fe86c82d801c154e"
+    },
+    "fish-utsubo": {
+      "url": "https://www.honda.co.jp/fishing/picture-book/utsubo/",
+      "title": "ウツボの特徴",
+      "publisher": "Honda釣り倶楽部",
+      "scope": "魚種の釣法・エサの解説。個別海域の航行許可とは別。",
+      "checkedAt": "2026-12-12",
+      "sha256": "7cbd5cc88f32c149abd46537a3c1d2e9ccb68f6afdce445426b0a2efe6bc4367"
+    },
+    "fish-datsu": {
+      "url": "https://www.honda.co.jp/fishing/picture-book/datsu/",
+      "title": "ダツの特徴",
+      "publisher": "Honda釣り倶楽部",
+      "scope": "魚種の釣法・エサの解説。個別海域の航行許可とは別。",
+      "checkedAt": "2026-12-12",
+      "sha256": "316c0530976ec152b7fb92bbca5d40ab5e3ab7782c3b78074554de07553cbf91"
+    },
+    "fish-rouninaji": {
+      "url": "https://www.honda.co.jp/fishing/picture-book/rouninaji/",
+      "title": "ロウニンアジの特徴",
+      "publisher": "Honda釣り倶楽部",
+      "scope": "魚種の釣法・エサの解説。個別海域の航行許可とは別。",
+      "checkedAt": "2026-12-12",
+      "sha256": "f8aeaf38402a71b3cf9673f62ae861d20020c3320969cb9191f4609c7ebf7c40"
+    },
+    "fish-korodai": {
+      "url": "https://www.honda.co.jp/fishing/picture-book/korodai/",
+      "title": "コロダイの特徴",
+      "publisher": "Honda釣り倶楽部",
+      "scope": "魚種の釣法・エサの解説。個別海域の航行許可とは別。",
+      "checkedAt": "2026-12-12",
+      "sha256": "0b127d56a8f00ab2a2e30c93c7ac6f4ce4e1f8ed665df1f8e50138ed77670aa1"
+    },
+    "fish-maaji": {
+      "url": "https://www.honda.co.jp/fishing/picture-book/maaji/",
+      "title": "マアジの特徴",
+      "publisher": "Honda釣り倶楽部",
+      "scope": "魚種の釣法・エサの解説。個別海域の航行許可とは別。",
+      "checkedAt": "2026-12-12",
+      "sha256": "243b7517bac4107c29fc35adc8a55d13a23d0a696cdd22d5f59e82ec235c631d"
+    },
+    "fish-shiroamadai": {
+      "url": "https://www.honda.co.jp/fishing/picture-book/shiroamadai/",
+      "title": "シロアマダイの特徴｜釣魚図鑑（特徴・仕掛け・さばき方）｜Honda釣り倶楽部",
+      "publisher": "Honda釣り倶楽部",
+      "scope": "魚種の釣法・エサの解説。個別海域の航行許可とは別。",
+      "checkedAt": "2026-12-12",
+      "sha256": "e3847ad4587517b14f0912c5268b9e61c5a86ccb02390706ed9b09e006685d69"
+    },
+    "fish-ishigakidai": {
+      "url": "https://www.honda.co.jp/fishing/picture-book/ishigakidai/",
+      "title": "イシガキダイの特徴",
+      "publisher": "Honda釣り倶楽部",
+      "scope": "魚種の釣法・エサの解説。個別海域の航行許可とは別。",
+      "checkedAt": "2026-12-12",
+      "sha256": "f04da7a8bbe3d1884b478fd89343745f912211e0b68f46d40e7d7788df84af3e"
+    },
+    "fish-ara": {
+      "url": "https://www.honda.co.jp/fishing/picture-book/ara/",
+      "title": "アラの特徴",
+      "publisher": "Honda釣り倶楽部",
+      "scope": "魚種の釣法・エサの解説。個別海域の航行許可とは別。",
+      "checkedAt": "2026-12-12",
+      "sha256": "9551e8f2ab97af8cd0834fd82f9b673fd34e6bbe06569b05e3668f336e236542"
+    },
+    "fish-mebaru": {
+      "url": "https://www.honda.co.jp/fishing/picture-book/mebaru/",
+      "title": "メバルの特徴",
+      "publisher": "Honda釣り倶楽部",
+      "scope": "魚種の釣法・エサの解説。個別海域の航行許可とは別。",
+      "checkedAt": "2026-12-12",
+      "sha256": "f9eca33cfe443cf1de1397bc2cc404e656cdbf82e3ba1c41d0e57695e0f5a215"
+    },
+    "fish-mejina": {
+      "url": "https://www.honda.co.jp/fishing/picture-book/mejina/",
+      "title": "メジナの特徴",
+      "publisher": "Honda釣り倶楽部",
+      "scope": "魚種の釣法・エサの解説。個別海域の航行許可とは別。",
+      "checkedAt": "2026-12-12",
+      "sha256": "47c14e418038e36908d0e035c9e83fabe857d2fcf5a2afd64de4008e12400f2a"
+    },
+    "fish-mahata": {
+      "url": "https://www.honda.co.jp/fishing/picture-book/mahata/",
+      "title": "マハタの特徴",
+      "publisher": "Honda釣り倶楽部",
+      "scope": "魚種の釣法・エサの解説。個別海域の航行許可とは別。",
+      "checkedAt": "2026-12-12",
+      "sha256": "051029920d78ddef41ff69eb3fc8ad81f2fa0e343a7e97a4c2f26e5353064475"
+    },
+    "fish-matoudai": {
+      "url": "https://www.honda.co.jp/fishing/picture-book/matoudai/",
+      "title": "マトウダイの特徴",
+      "publisher": "Honda釣り倶楽部",
+      "scope": "魚種の釣法・エサの解説。個別海域の航行許可とは別。",
+      "checkedAt": "2026-12-12",
+      "sha256": "12cffb86ef22bedff87d45a20a7ab7ff97edb261ee9226ab7efd1613bdc14f9f"
+    },
+    "fish-kuromutsu": {
+      "url": "https://www.honda.co.jp/fishing/picture-book/kuromutsu/",
+      "title": "クロムツの特徴",
+      "publisher": "Honda釣り倶楽部",
+      "scope": "魚種の釣法・エサの解説。個別海域の航行許可とは別。",
+      "checkedAt": "2026-12-12",
+      "sha256": "338365b8ebf6944ab3738d0010ea60cb6b3978aa965d263bb84228f7f17ecebc"
+    },
+    "fish-kurakaketoragisu": {
+      "url": "https://www.honda.co.jp/fishing/picture-book/kurakaketoragisu/",
+      "title": "クラカケトラギスの特徴",
+      "publisher": "Honda釣り倶楽部",
+      "scope": "魚種の釣法・エサの解説。個別海域の航行許可とは別。",
+      "checkedAt": "2026-12-12",
+      "sha256": "8bb0e642967241566aa6d8487ad4caae8fdf4eee313c7b1d6444483acc32f65b"
+    },
+    "fish-surumeika": {
+      "url": "https://www.honda.co.jp/fishing/picture-book/surumeika/",
+      "title": "スルメイカの特徴",
+      "publisher": "Honda釣り倶楽部",
+      "scope": "魚種の釣法・エサの解説。個別海域の航行許可とは別。",
+      "checkedAt": "2026-12-12",
+      "sha256": "971a799a87971cd8cc2eccab475e2856361a9c18ff53fe0f52ccd53b155bc254"
+    },
+    "fish-masaba": {
+      "url": "https://www.honda.co.jp/fishing/picture-book/masaba/",
+      "title": "マサバの特徴",
+      "publisher": "Honda釣り倶楽部",
+      "scope": "魚種の釣法・エサの解説。個別海域の航行許可とは別。",
+      "checkedAt": "2026-12-12",
+      "sha256": "b0c2bec25144a5e587e404b635ee69b1921e7b44ea119f29a3356da055d87dae"
+    },
+    "fish-kosyoudai": {
+      "url": "https://www.honda.co.jp/fishing/picture-book/kosyoudai/",
+      "title": "コショウダイの特徴",
+      "publisher": "Honda釣り倶楽部",
+      "scope": "魚種の釣法・エサの解説。個別海域の航行許可とは別。",
+      "checkedAt": "2026-12-12",
+      "sha256": "9ad868c822f98f7ce2bf2d5c6e88b488c8c341d9ed5af5dcb034f8b443d45125"
+    },
+    "fish-aochibiki": {
+      "url": "https://www.honda.co.jp/fishing/picture-book/aochibiki/",
+      "title": "アオチビキの特徴｜釣魚図鑑（特徴・仕掛け・さばき方）｜Honda釣り倶楽部",
+      "publisher": "Honda釣り倶楽部",
+      "scope": "魚種の釣法・エサの解説。個別海域の航行許可とは別。",
+      "checkedAt": "2026-12-12",
+      "sha256": "1ac66f53d021e6925e7912b43926e854e1567755c5b3017c66ead01d4e49f9c3"
+    },
+    "fish-yumekasago": {
+      "url": "https://www.honda.co.jp/fishing/picture-book/yumekasago/",
+      "title": "ユメカサゴの特徴",
+      "publisher": "Honda釣り倶楽部",
+      "scope": "魚種の釣法・エサの解説。個別海域の航行許可とは別。",
+      "checkedAt": "2026-12-12",
+      "sha256": "2910fe04bcc9d70e8c18f7ca69560ea4c757b5575f7cfcb76b843d990b4cab91"
+    },
+    "fish-kasumiaji": {
+      "url": "https://www.honda.co.jp/fishing/picture-book/kasumiaji/",
+      "title": "カスミアジの特徴｜釣魚図鑑（特徴・仕掛け・さばき方）｜Honda釣り倶楽部",
+      "publisher": "Honda釣り倶楽部",
+      "scope": "魚種の釣法・エサの解説。個別海域の航行許可とは別。",
+      "checkedAt": "2026-12-12",
+      "sha256": "cdf807506c174b78c3705db96a0fd49c4a66da78b340c9eeca50ed5e1e27f907"
+    },
+    "fish-shiira": {
+      "url": "https://www.honda.co.jp/fishing/picture-book/shiira/",
+      "title": "シイラの特徴",
+      "publisher": "Honda釣り倶楽部",
+      "scope": "魚種の釣法・エサの解説。個別海域の航行許可とは別。",
+      "checkedAt": "2026-12-12",
+      "sha256": "ec988ab0a39d6dea82e189abd514b9fa94677128c51f49fcd0a9e35c44aeb675"
+    },
+    "fish-aoriika": {
+      "url": "https://www.honda.co.jp/fishing/picture-book/aoriika/",
+      "title": "アオリイカの特徴",
+      "publisher": "Honda釣り倶楽部",
+      "scope": "魚種の釣法・エサの解説。個別海域の航行許可とは別。",
+      "checkedAt": "2026-12-12",
+      "sha256": "fb20fe65f08b626881e55c08aaa8b5eaeb62b300a955ef3263484a6a9a7f20ff"
+    },
+    "fish-gomasaba": {
+      "url": "https://www.honda.co.jp/fishing/picture-book/gomasaba/",
+      "title": "ゴマサバの特徴",
+      "publisher": "Honda釣り倶楽部",
+      "scope": "魚種の釣法・エサの解説。個別海域の航行許可とは別。",
+      "checkedAt": "2026-12-12",
+      "sha256": "6ef9c76b8130120524dcd67b63f07cd55bccdafd22f15dc867715b09af5b082a"
+    },
+    "fish-madako": {
+      "url": "https://www.honda.co.jp/fishing/picture-book/madako/",
+      "title": "マダコの特徴",
+      "publisher": "Honda釣り倶楽部",
+      "scope": "魚種の釣法・エサの解説。個別海域の航行許可とは別。",
+      "checkedAt": "2026-12-12",
+      "sha256": "0692852c159df58ad8de41ef24ca7d5f13cac911ae82d0b27a7ae6b9b3fa8799"
+    },
+    "fish-kue": {
+      "url": "https://www.honda.co.jp/fishing/picture-book/kue/",
+      "title": "クエの特徴",
+      "publisher": "Honda釣り倶楽部",
+      "scope": "魚種の釣法・エサの解説。個別海域の航行許可とは別。",
+      "checkedAt": "2026-12-12",
+      "sha256": "54daee876c6b28c9e85328a9f4a7c307f3bf80b97a9062dae38a045fcc0bb876"
+    },
+    "fish-kamasu": {
+      "url": "https://www.honda.co.jp/fishing/picture-book/kamasu/",
+      "title": "カマスの特徴",
+      "publisher": "Honda釣り倶楽部",
+      "scope": "魚種の釣法・エサの解説。個別海域の航行許可とは別。",
+      "checkedAt": "2026-12-12",
+      "sha256": "2d74adecf8204f54d0ef1b20a3b04b10fc5a307b0032a23fd7bf4ffb590ada99"
+    },
+    "fish-houbou": {
+      "url": "https://www.honda.co.jp/fishing/picture-book/houbou/",
+      "title": "ホウボウの特徴",
+      "publisher": "Honda釣り倶楽部",
+      "scope": "魚種の釣法・エサの解説。個別海域の航行許可とは別。",
+      "checkedAt": "2026-12-12",
+      "sha256": "c4e7bcc9641b193918296abd60b947ed29628c943080a935cefed84f9a7d05c9"
+    },
+    "fish-buri": {
+      "url": "https://www.honda.co.jp/fishing/picture-book/buri/",
+      "title": "ブリの特徴",
+      "publisher": "Honda釣り倶楽部",
+      "scope": "魚種の釣法・エサの解説。個別海域の航行許可とは別。",
+      "checkedAt": "2026-12-12",
+      "sha256": "0c058f85f1ee908b1102ff14e737526af4079808196bb5605d27afb476fd20c6"
+    },
+    "fish-medai": {
+      "url": "https://www.honda.co.jp/fishing/picture-book/medai/",
+      "title": "メダイの特徴",
+      "publisher": "Honda釣り倶楽部",
+      "scope": "魚種の釣法・エサの解説。個別海域の航行許可とは別。",
+      "checkedAt": "2026-12-12",
+      "sha256": "b54be70742328b850c3321a549986dd6ec7fcf8cd845453ad8626ac563ec90fa"
+    },
+    "fish-sawara": {
+      "url": "https://www.honda.co.jp/fishing/picture-book/sawara/",
+      "title": "サワラの特徴",
+      "publisher": "Honda釣り倶楽部",
+      "scope": "魚種の釣法・エサの解説。個別海域の航行許可とは別。",
+      "checkedAt": "2026-12-12",
+      "sha256": "4746829fdba79ca3e399fc436bf7cc4eb61219d80da2a3a74df43a9f35653a98"
+    },
+    "fish-hirasouda": {
+      "url": "https://www.honda.co.jp/fishing/picture-book/hirasouda/",
+      "title": "ヒラソウダの特徴",
+      "publisher": "Honda釣り倶楽部",
+      "scope": "魚種の釣法・エサの解説。個別海域の航行許可とは別。",
+      "checkedAt": "2026-12-12",
+      "sha256": "fd024df73ce694be78c1affa3822786f5a8d69811805f2a0769127e3732a3685"
+    },
+    "fish-amadai": {
+      "url": "https://www.honda.co.jp/fishing/picture-book/amadai/",
+      "title": "アマダイの特徴",
+      "publisher": "Honda釣り倶楽部",
+      "scope": "魚種の釣法・エサの解説。個別海域の航行許可とは別。",
+      "checkedAt": "2026-12-12",
+      "sha256": "cf6470600920de454912acb9f7494cee7579d0b5a3bb008c04503291be146795"
+    },
+    "fish-kuroshibikamasu": {
+      "url": "https://www.honda.co.jp/fishing/picture-book/kuroshibikamasu/",
+      "title": "クロシビカマスの特徴",
+      "publisher": "Honda釣り倶楽部",
+      "scope": "魚種の釣法・エサの解説。個別海域の航行許可とは別。",
+      "checkedAt": "2026-12-12",
+      "sha256": "dca81d884f17585868250373252056fde7e3ee37bdb941e5d7e4f6b0b59c3783"
+    },
+    "fish-madai": {
+      "url": "https://www.honda.co.jp/fishing/picture-book/madai/",
+      "title": "マダイの特徴",
+      "publisher": "Honda釣り倶楽部",
+      "scope": "魚種の釣法・エサの解説。個別海域の航行許可とは別。",
+      "checkedAt": "2026-12-12",
+      "sha256": "54372da99dcc88cd5fd5063c9fd56b0e9695c617a34e006ea94278c250612f38"
+    },
+    "fish-akoudai": {
+      "url": "https://www.honda.co.jp/fishing/picture-book/akoudai/",
+      "title": "アコウダイの特徴",
+      "publisher": "Honda釣り倶楽部",
+      "scope": "魚種の釣法・エサの解説。個別海域の航行許可とは別。",
+      "checkedAt": "2026-12-12",
+      "sha256": "bbd8fe52265a1c8a3c0bf49618f9737accdd981fcd4c100307aeb4daec146dd0"
+    },
+    "fish-ishimochi": {
+      "url": "https://www.honda.co.jp/fishing/picture-book/ishimochi/",
+      "title": "イシモチの特徴",
+      "publisher": "Honda釣り倶楽部",
+      "scope": "魚種の釣法・エサの解説。個別海域の航行許可とは別。",
+      "checkedAt": "2026-12-12",
+      "sha256": "1ded0108dba3918761516454d16f0d58bd87405744b185bf772e2d6dc3502688"
+    },
+    "fish-akayagara": {
+      "url": "https://www.honda.co.jp/fishing/picture-book/akayagara/",
+      "title": "アカヤガラの特徴",
+      "publisher": "Honda釣り倶楽部",
+      "scope": "魚種の釣法・エサの解説。個別海域の航行許可とは別。",
+      "checkedAt": "2026-12-12",
+      "sha256": "16025fd99b9b5e526d6e7145d157e7b5feb18f43db82f83526b0e0f5318787b6"
+    },
+    "fish-tsumuburi": {
+      "url": "https://www.honda.co.jp/fishing/picture-book/tsumuburi/",
+      "title": "ツムブリの特徴",
+      "publisher": "Honda釣り倶楽部",
+      "scope": "魚種の釣法・エサの解説。個別海域の航行許可とは別。",
+      "checkedAt": "2026-12-12",
+      "sha256": "47bb81d26fafac55eddb0fd9bac7a14bfa9754225ae0b5eabddcb2c04b161422"
+    },
+    "fish-kanpachi": {
+      "url": "https://www.honda.co.jp/fishing/picture-book/kanpachi/",
+      "title": "カンパチの特徴",
+      "publisher": "Honda釣り倶楽部",
+      "scope": "魚種の釣法・エサの解説。個別海域の航行許可とは別。",
+      "checkedAt": "2026-12-12",
+      "sha256": "c589acb1e553f38d58e2fbb6e32770a4f65f8ffdbc221834120bb162281ec348"
+    },
+    "fish-shimaaji": {
+      "url": "https://www.honda.co.jp/fishing/picture-book/shimaaji/",
+      "title": "シマアジの特徴",
+      "publisher": "Honda釣り倶楽部",
+      "scope": "魚種の釣法・エサの解説。個別海域の航行許可とは別。",
+      "checkedAt": "2026-12-12",
+      "sha256": "fb64374ff2069e4221ba455b29b775afb8eece447f64d5e30b88b861b45b9fb5"
+    },
+    "fish-kuromaguro": {
+      "url": "https://www.honda.co.jp/fishing/picture-book/kuromaguro/",
+      "title": "クロマグロの特徴",
+      "publisher": "Honda釣り倶楽部",
+      "scope": "魚種の釣法・エサの解説。個別海域の航行許可とは別。",
+      "checkedAt": "2026-12-12",
+      "sha256": "84f757f6d64a64b37a3f50ea4f4df239b3ef8e1671c41b8b9f57584049f9fe3a"
+    },
+    "fish-takabe": {
+      "url": "https://www.honda.co.jp/fishing/picture-book/takabe/",
+      "title": "タカベの特徴",
+      "publisher": "Honda釣り倶楽部",
+      "scope": "魚種の釣法・エサの解説。個別海域の航行許可とは別。",
+      "checkedAt": "2026-12-12",
+      "sha256": "208a4ca1f36928231eac3cfb09bc5cd6a15977234ac15d244f1aa46567111add"
+    },
+    "fish-yariika": {
+      "url": "https://www.honda.co.jp/fishing/picture-book/yariika/",
+      "title": "ヤリイカの特徴",
+      "publisher": "Honda釣り倶楽部",
+      "scope": "魚種の釣法・エサの解説。個別海域の航行許可とは別。",
+      "checkedAt": "2026-12-12",
+      "sha256": "a63f76f12751442017600d3395d27ddcc7e286a33c816d9c8a4d871aa4375dc9"
+    },
+    "fish-kijihata": {
+      "url": "https://www.honda.co.jp/fishing/picture-book/kijihata/",
+      "title": "キジハタの特徴",
+      "publisher": "Honda釣り倶楽部",
+      "scope": "魚種の釣法・エサの解説。個別海域の航行許可とは別。",
+      "checkedAt": "2026-12-12",
+      "sha256": "277147c90f5cbd96496c371ebb689ae75f5fa29ad19ccecccbab33388da4b4b7"
+    },
+    "fish-hiramasa": {
+      "url": "https://www.honda.co.jp/fishing/picture-book/hiramasa/",
+      "title": "ヒラマサの特徴",
+      "publisher": "Honda釣り倶楽部",
+      "scope": "魚種の釣法・エサの解説。個別海域の航行許可とは別。",
+      "checkedAt": "2026-12-12",
+      "sha256": "eb736da28b2f702c882eaf5e2bda47c71fdc266725d78696218e374ff3d350d9"
+    },
+    "fish-kanagashira": {
+      "url": "https://www.honda.co.jp/fishing/picture-book/kanagashira/",
+      "title": "カナガシラの特徴",
+      "publisher": "Honda釣り倶楽部",
+      "scope": "魚種の釣法・エサの解説。個別海域の航行許可とは別。",
+      "checkedAt": "2026-12-12",
+      "sha256": "93dba3e30923958a393d20c16dc97c59cfd9ef4cd9763e636372b3ed2d8771e6"
+    },
+    "fish-itoyoridai": {
+      "url": "https://www.honda.co.jp/fishing/picture-book/itoyoridai/",
+      "title": "イトヨリダイの特徴",
+      "publisher": "Honda釣り倶楽部",
+      "scope": "魚種の釣法・エサの解説。個別海域の航行許可とは別。",
+      "checkedAt": "2026-12-12",
+      "sha256": "36fec5ba14845fa95b2dccf4e8ab20f10c7273bfbc7d1208a199e583df2794a2"
+    },
+    "fish-ishidai": {
+      "url": "https://www.honda.co.jp/fishing/picture-book/ishidai/",
+      "title": "イシダイの特徴",
+      "publisher": "Honda釣り倶楽部",
+      "scope": "魚種の釣法・エサの解説。個別海域の航行許可とは別。",
+      "checkedAt": "2026-12-12",
+      "sha256": "c6ad77c4289ee31e0bdf79a44974304a19ff5ef76c99e36ca2d82b9e8efe474b"
+    },
+    "fish-hamafuefuki": {
+      "url": "https://www.honda.co.jp/fishing/picture-book/hamafuefuki/",
+      "title": "ハマフエフキの特徴",
+      "publisher": "Honda釣り倶楽部",
+      "scope": "魚種の釣法・エサの解説。個別海域の航行許可とは別。",
+      "checkedAt": "2026-12-12",
+      "sha256": "94ef40d330396306df47372d496983f7b65a6156b9956adac0a0d5734179bd09"
+    },
+    "fish-marusouda": {
+      "url": "https://www.honda.co.jp/fishing/picture-book/marusouda/",
+      "title": "マルソウダの特徴",
+      "publisher": "Honda釣り倶楽部",
+      "scope": "魚種の釣法・エサの解説。個別海域の航行許可とは別。",
+      "checkedAt": "2026-12-12",
+      "sha256": "44ea02385f51a6a5201c67462124fe4de7ae7a9d20ed3fa222d6f407ec3c8e4c"
+    },
+    "fish-kurodai": {
+      "url": "https://www.honda.co.jp/fishing/picture-book/kurodai/",
+      "title": "クロダイの特徴",
+      "publisher": "Honda釣り倶楽部",
+      "scope": "魚種の釣法・エサの解説。個別海域の航行許可とは別。",
+      "checkedAt": "2026-12-12",
+      "sha256": "92839622f0f06537d4a027fe562b9be9027e49a8522d71540e8bafc5a794784d"
+    },
+    "fish-hanadai": {
+      "url": "https://www.honda.co.jp/fishing/picture-book/hanadai/",
+      "title": "ハナダイの特徴",
+      "publisher": "Honda釣り倶楽部",
+      "scope": "魚種の釣法・エサの解説。個別海域の航行許可とは別。",
+      "checkedAt": "2026-12-12",
+      "sha256": "20dc7210b695e7c72190be7d8ceaad10ef2ac1d70cd54c6334af31e5b48a2f9b"
+    },
+    "fish-sakuradai": {
+      "url": "https://www.honda.co.jp/fishing/picture-book/sakuradai/",
+      "title": "サクラダイの特徴",
+      "publisher": "Honda釣り倶楽部",
+      "scope": "魚種の釣法・エサの解説。個別海域の航行許可とは別。",
+      "checkedAt": "2026-12-12",
+      "sha256": "4afcd815c8e8eb798fa3c3c9d0dfc52bafcd2e8e74bb19464ca95ee2a04311c9"
+    },
+    "fish-chikamekintoki": {
+      "url": "https://www.honda.co.jp/fishing/picture-book/chikamekintoki/",
+      "title": "チカメキントキの特徴",
+      "publisher": "Honda釣り倶楽部",
+      "scope": "魚種の釣法・エサの解説。個別海域の航行許可とは別。",
+      "checkedAt": "2026-12-12",
+      "sha256": "75c1f4819e5564395f69782c5f1da4ac39cb6c7cf514a5e2ee9b8cb7e3879a75"
+    },
+    "fish-onikasago": {
+      "url": "https://www.honda.co.jp/fishing/picture-book/onikasago/",
+      "title": "オニカサゴの特徴",
+      "publisher": "Honda釣り倶楽部",
+      "scope": "魚種の釣法・エサの解説。個別海域の航行許可とは別。",
+      "checkedAt": "2026-12-12",
+      "sha256": "8a65c0bb1f12755e560bb200181e0120dd24c0033814c586c455d2dfd6dc5739"
+    },
+    "fish-suzuki": {
+      "url": "https://www.honda.co.jp/fishing/picture-book/suzuki/",
+      "title": "スズキの特徴",
+      "publisher": "Honda釣り倶楽部",
+      "scope": "魚種の釣法・エサの解説。個別海域の航行許可とは別。",
+      "checkedAt": "2026-12-12",
+      "sha256": "ba72440209772881c0924b1005488c48f0331cec385817b64cbf407fdb3b348e"
+    },
+    "fish-katakuchiiwashi": {
+      "url": "https://www.honda.co.jp/fishing/picture-book/katakuchiiwashi/",
+      "title": "カタクチイワシの特徴",
+      "publisher": "Honda釣り倶楽部",
+      "scope": "魚種の釣法・エサの解説。個別海域の航行許可とは別。",
+      "checkedAt": "2026-12-12",
+      "sha256": "00a8b18f503c634b7ef4d09c05f767634be61f43e75e75f0e23b66542d8eb154"
+    },
+    "fish-umadurahagi": {
+      "url": "https://www.honda.co.jp/fishing/picture-book/umadurahagi/",
+      "title": "ウマヅラハギの特徴",
+      "publisher": "Honda釣り倶楽部",
+      "scope": "魚種の釣法・エサの解説。個別海域の航行許可とは別。",
+      "checkedAt": "2026-12-12",
+      "sha256": "78daac30df462b9a87ec8454b253b6a4e7b328ea786744b5f15986b3e682c72d"
+    },
+    "fish-kinmedai": {
+      "url": "https://www.honda.co.jp/fishing/picture-book/kinmedai/",
+      "title": "キンメダイの特徴",
+      "publisher": "Honda釣り倶楽部",
+      "scope": "魚種の釣法・エサの解説。個別海域の航行許可とは別。",
+      "checkedAt": "2026-12-12",
+      "sha256": "869424c882f1e92d1d221cccaddc62084b53e88233caf6032104b23fad9563d4"
+    },
+    "fish-umeiro": {
+      "url": "https://www.honda.co.jp/fishing/picture-book/umeiro/",
+      "title": "ウメイロの特徴",
+      "publisher": "Honda釣り倶楽部",
+      "scope": "魚種の釣法・エサの解説。個別海域の航行許可とは別。",
+      "checkedAt": "2026-12-12",
+      "sha256": "7e57b1325801a801e405f2736cef4f8c8f8c9c062022898d97db6f0a4f1345fd"
+    },
+    "fish-nibe": {
+      "url": "https://www.honda.co.jp/fishing/picture-book/nibe/",
+      "title": "ニベの特徴",
+      "publisher": "Honda釣り倶楽部",
+      "scope": "魚種の釣法・エサの解説。個別海域の航行許可とは別。",
+      "checkedAt": "2026-12-12",
+      "sha256": "8d6a35de8becb9b06d2c6ab8f7dcdf41281f05b11d3c18063f0063e025fbabe5"
+    },
+    "fish-akamutsu": {
+      "url": "https://www.honda.co.jp/fishing/picture-book/akamutsu/",
+      "title": "アカムツの特徴",
+      "publisher": "Honda釣り倶楽部",
+      "scope": "魚種の釣法・エサの解説。個別海域の航行許可とは別。",
+      "checkedAt": "2026-12-12",
+      "sha256": "c9da8839cd874a8b3b85d206923862547838e3d2f605c15afe8d3767b0cac41f"
+    },
+    "fish-magochi": {
+      "url": "https://www.honda.co.jp/fishing/picture-book/magochi/",
+      "title": "マゴチの特徴",
+      "publisher": "Honda釣り倶楽部",
+      "scope": "魚種の釣法・エサの解説。個別海域の航行許可とは別。",
+      "checkedAt": "2026-12-12",
+      "sha256": "4234f9e0f300e33349ff1db3f8b1cb26fdc2a5d9e9e3bb6ba872e5314940e4c0"
+    },
+    "fish-shiriyakeika": {
+      "url": "https://www.honda.co.jp/fishing/picture-book/shiriyakeika/",
+      "title": "シリヤケイカの特徴",
+      "publisher": "Honda釣り倶楽部",
+      "scope": "魚種の釣法・エサの解説。個別海域の航行許可とは別。",
+      "checkedAt": "2026-12-12",
+      "sha256": "f4b3cd257a543c188865b2c7d71f035b303512194a46535fc934e290d90162a4"
+    },
+    "fish-isomaguro": {
+      "url": "https://www.honda.co.jp/fishing/picture-book/isomaguro/",
+      "title": "イソマグロの特徴｜釣魚図鑑（特徴・仕掛け・さばき方）｜Honda釣り倶楽部",
+      "publisher": "Honda釣り倶楽部",
+      "scope": "魚種の釣法・エサの解説。個別海域の航行許可とは別。",
+      "checkedAt": "2026-12-12",
+      "sha256": "47d5b0611b910cd0e04c57de9f47ef2a5f7e7f2684921fa93bc14561c8214af1"
+    },
+    "fish-sujiara": {
+      "url": "https://www.honda.co.jp/fishing/picture-book/sujiara/",
+      "title": "スジアラの特徴｜釣魚図鑑（特徴・仕掛け・さばき方）｜Honda釣り倶楽部",
+      "publisher": "Honda釣り倶楽部",
+      "scope": "魚種の釣法・エサの解説。個別海域の航行許可とは別。",
+      "checkedAt": "2026-12-12",
+      "sha256": "d79766b09dbaade67cc6bc2ec87af14174652f192c1c11fd6742763bb2d58177"
+    },
+    "fish-tachiuo": {
+      "url": "https://www.honda.co.jp/fishing/picture-book/tachiuo/",
+      "title": "タチウオの特徴",
+      "publisher": "Honda釣り倶楽部",
+      "scope": "魚種の釣法・エサの解説。個別海域の航行許可とは別。",
+      "checkedAt": "2026-12-12",
+      "sha256": "711fcd64a7b9eb24e56d937e08074e5c46f2d8e4bca1f1c5039e80682ae1d983"
+    },
+    "fish-suma": {
+      "url": "https://www.honda.co.jp/fishing/picture-book/suma/",
+      "title": "スマの特徴",
+      "publisher": "Honda釣り倶楽部",
+      "scope": "魚種の釣法・エサの解説。個別海域の航行許可とは別。",
+      "checkedAt": "2026-12-12",
+      "sha256": "cb9ac69c22fde0811d097a0c0964cdd013a081f43e4e230dad3afcdc33afe4a5"
+    },
+    "fish-maruaji": {
+      "url": "https://www.honda.co.jp/fishing/picture-book/maruaji/",
+      "title": "マルアジの特徴",
+      "publisher": "Honda釣り倶楽部",
+      "scope": "魚種の釣法・エサの解説。個別海域の航行許可とは別。",
+      "checkedAt": "2026-12-12",
+      "sha256": "a9ef060901a44e1ae28e032c7f5381eefa320babe38534156804a358befa3260"
+    },
+    "fish-katsuo": {
+      "url": "https://www.honda.co.jp/fishing/picture-book/katsuo/",
+      "title": "カツオの特徴",
+      "publisher": "Honda釣り倶楽部",
+      "scope": "魚種の釣法・エサの解説。個別海域の航行許可とは別。",
+      "checkedAt": "2026-12-12",
+      "sha256": "73adbf1615d86055e2bfd648ff33b71834bc59e8d13293d0a0c129bc758f8af0"
+    },
+    "fish-kawahagi": {
+      "url": "https://www.honda.co.jp/fishing/picture-book/kawahagi/",
+      "title": "カワハギの特徴",
+      "publisher": "Honda釣り倶楽部",
+      "scope": "魚種の釣法・エサの解説。個別海域の航行許可とは別。",
+      "checkedAt": "2026-12-12",
+      "sha256": "4fcf67df334337f53981c2d58bad30599babe0fced402c30a56312578c6f1179"
+    },
+    "fish-isaki": {
+      "url": "https://www.honda.co.jp/fishing/picture-book/isaki/",
+      "title": "イサキの特徴",
+      "publisher": "Honda釣り倶楽部",
+      "scope": "魚種の釣法・エサの解説。個別海域の航行許可とは別。",
+      "checkedAt": "2026-12-12",
+      "sha256": "31fa73af69722318d16f190b9951a01dde325b688b145d4dfa56faa9535a542c"
+    },
+    "fish-aohata": {
+      "url": "https://www.honda.co.jp/fishing/picture-book/aohata/",
+      "title": "アオハタの特徴",
+      "publisher": "Honda釣り倶楽部",
+      "scope": "魚種の釣法・エサの解説。個別海域の航行許可とは別。",
+      "checkedAt": "2026-12-12",
+      "sha256": "70d58bd9dcf7e724a0b1a56c87263cac69f0da170c1416ad7de6e2443051d8b7"
+    },
+    "fish-shimagatsuo": {
+      "url": "https://www.honda.co.jp/fishing/picture-book/shimagatsuo/",
+      "title": "シマガツオの特徴",
+      "publisher": "Honda釣り倶楽部",
+      "scope": "魚種の釣法・エサの解説。個別海域の航行許可とは別。",
+      "checkedAt": "2026-12-12",
+      "sha256": "ac006858ce59894893fe473581102da8369a49f7b6f3d934276badc910af787d"
+    },
+    "fish-shirogisu": {
+      "url": "https://www.honda.co.jp/fishing/picture-book/shirogisu/",
+      "title": "シロギスの特徴",
+      "publisher": "Honda釣り倶楽部",
+      "scope": "魚種の釣法・エサの解説。個別海域の航行許可とは別。",
+      "checkedAt": "2026-12-12",
+      "sha256": "d2fafd12226584b30714a6aef1e6883641adadeff60a9aef5a48885e3f8cce6b"
+    },
+    "fish-akaeso": {
+      "url": "https://www.honda.co.jp/fishing/picture-book/akaeso/",
+      "title": "アカエソの特徴",
+      "publisher": "Honda釣り倶楽部",
+      "scope": "魚種の釣法・エサの解説。個別海域の航行許可とは別。",
+      "checkedAt": "2026-12-12",
+      "sha256": "98692eb0a05fa2fc86a41b29682b128b9352fdfa584879b7859bc2141e1d7544"
+    },
+    "honda-sumiika": {
+      "url": "https://www.honda.co.jp/fishing/picture-book/sumiika/",
+      "title": "スミイカの特徴",
+      "publisher": "Honda釣り倶楽部",
+      "scope": "魚種の釣法・エサの解説。個別海域の航行許可とは別。",
+      "checkedAt": "2026-12-12",
+      "sha256": "bce2828be29550d9cf97055a75d2196fe75f8e6f2b26df9f599d67e583eaa378"
+    },
+    "honda-kensaki": {
+      "url": "https://www.honda.co.jp/fishing/picture-book/kensakiika/",
+      "title": "ケンサキイカの特徴",
+      "publisher": "Honda釣り倶楽部",
+      "scope": "魚種の釣法・エサの解説。個別海域の航行許可とは別。",
+      "checkedAt": "2026-12-12",
+      "sha256": "d4e4e1a66cc715993f36950c92b4cff3a515d98207849f2b5f38386bdcefb4ea"
+    },
+    "honda-kihada": {
+      "url": "https://www.honda.co.jp/fishing/picture-book/kihada/",
+      "title": "キハダの特徴",
+      "publisher": "Honda釣り倶楽部",
+      "scope": "魚種の釣法・エサの解説。個別海域の航行許可とは別。",
+      "checkedAt": "2026-12-12",
+      "sha256": "b0afcf77ef88789e982635ba5753b990c368fdc3acd4632ca48e76388c576ba6"
+    },
+    "honda-kandai-feature": {
+      "url": "https://www.honda.co.jp/fishing/picture-book/kandai/",
+      "title": "カンダイの特徴",
+      "publisher": "Honda釣り倶楽部",
+      "scope": "魚種の釣法・エサの解説。個別海域の航行許可とは別。",
+      "checkedAt": "2026-12-12",
+      "sha256": "5176003929b945ee0d7a67197ff10f55ec5023dbc555ea82d539db3629f8c1f6"
+    },
+    "rock-store": {
+      "url": "https://www.ishiguro-gr.com/know/fishing-guide/detail.php?id=93",
+      "title": "ロックフィッシュ オオモンハタ",
+      "publisher": "釣具のイシグロ",
+      "scope": "魚種の釣法・エサの解説。個別海域の航行許可とは別。",
+      "checkedAt": "2026-12-12",
+      "sha256": "c81a75039f2c6e215890c02cb80c8d519e9113ce8d4facec6844267705a75454"
+    },
+    "rock-boat": {
+      "url": "https://tsurinews.jp/171444/",
+      "title": "手こぎボートでロックゲーム アカハタ＆オオモンハタに1m級シイラ浮上",
+      "publisher": "TSURINEWS",
+      "scope": "油壺でのボート実釣記。アカハタの根周り、オオモンハタのスイミング。",
+      "checkedAt": "2026-12-12",
+      "sha256": "fcec266c0d00350e5c668684ffb6bc108c2ceee0b2c4ea30d9fbb0fcd5f936a7",
+      "author": "山下洋太"
+    },
+    "boat-basics": {
+      "url": "https://www.honda.co.jp/fishing/enjoy/season/season-201803/step-4/",
+      "title": "ボート釣りのバリエーション（シロギス釣り、泳がせ釣りなど） - 海のレンタルボート釣り入門",
+      "publisher": "Honda釣り倶楽部",
+      "scope": "魚種の釣法・エサの解説。個別海域の航行許可とは別。",
+      "checkedAt": "2026-12-12",
+      "sha256": "3c4809c1b208a44897d2664b69d8c8b46ac1acdb26af11843dd8565fc580512f"
+    },
+    "gurukun": {
+      "url": "https://okinawa.tsuri-okoku.jp/archives/337",
+      "title": "【グルクン釣り中級編】初心者を卒業して次のステップへ",
+      "publisher": "おきなわ釣王国",
+      "scope": "魚種の釣法・エサの解説。個別海域の航行許可とは別。",
+      "checkedAt": "2026-12-12",
+      "sha256": "bf87b17eddf9b3ec14e01fe8f05692888073e636b4a7d4ccf2e3536e8f7f95f6"
+    },
+    "gurukun-charter": {
+      "url": "https://chanpuru-fishing.com/?p=959",
+      "title": "沖縄の県魚「グルクン」を釣りたい",
+      "publisher": "Chanpuru Fishing Okinawa",
+      "scope": "魚種の釣法・エサの解説。個別海域の航行許可とは別。",
+      "checkedAt": "2026-12-12",
+      "sha256": "97342f55cd104b0b5a1e988c09a6855f455a7dbd533d7c0be45f1e8e1f830a0b"
+    },
+    "kuroguchi": {
+      "url": "https://www.anglers.co.jp/tackles/%E3%82%AF%E3%83%AD%E3%82%B0%E3%83%81%E9%87%A3%E3%82%8A/",
+      "title": "クログチ釣り",
+      "publisher": "アングラーズ",
+      "scope": "魚種の釣法・エサの解説。個別海域の航行許可とは別。",
+      "checkedAt": "2026-12-12",
+      "sha256": "3bec1b33e418f50179512e74015965210e59638b5366e176602cb23a1a0ee077"
+    },
+    "kaiwari": {
+      "url": "https://tsurihyakka.yamaria.com/issues/%E3%82%AB%E3%82%A4%E3%83%AF%E3%83%AA",
+      "title": "カイワリ【貝割】｜釣り百科-あらゆる釣りの知識が集約！",
+      "publisher": "ヤマリア 釣り百科",
+      "scope": "魚種の釣法・エサの解説。個別海域の航行許可とは別。",
+      "checkedAt": "2026-12-12",
+      "sha256": "73f7c0321f137a962abb31cc6d5d871be637f4e6a745ce74e458b65b7d17210e"
+    },
+    "shimano-tairaba-fishing": {
+      "url": "https://fish.shimano.com/ja-JP/content/fishingstyle/article/salt_beginner/tairaba/fishing.html",
+      "title": "実釣編（鯛ラバ）",
+      "publisher": "シマノ",
+      "scope": "魚種の釣法・エサの解説。個別海域の航行許可とは別。",
+      "checkedAt": "2026-12-12",
+      "sha256": "248a10e91e6128afe81a811a5c55133c5b9e5304f6f1ead96b427936a2478cc9"
+    },
+    "texas": {
+      "url": "https://web.tsuribito.co.jp/north/texasrig",
+      "title": "【ロックフィッシュ】テキサスリグの使い方",
+      "publisher": "つり人",
+      "scope": "ロックフィッシュのテキサスリグの部品と組み順。",
+      "checkedAt": "2026-12-12",
+      "sha256": "32e695e10ac9f98b3102a2d316383b0135bbac85b468e2c515501bbf5127540d"
+    },
+    "kasago-boat": {
+      "url": "https://sea-style.yamaha-motor.co.jp/tips/boatfishing/003/",
+      "title": "第3回 カサゴ",
+      "publisher": "ヤマハ発動機",
+      "scope": "カサゴのボート釣り。底付近の胴付き仕掛けと誘い方。",
+      "checkedAt": "2026-12-12",
+      "sha256": "2731fe1b04eb9b97d8722837dec6e6f743f0e57989d5e6fa6867d9c0b6ea3766",
+      "author": "小野信昭"
+    },
+    "fugu-safety": {
+      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000090748.html",
+      "title": "釣りをされる皆様へ",
+      "publisher": "厚生労働省",
+      "scope": "釣ったフグの素人調理を行わないこと。",
+      "checkedAt": "2026-12-12",
+      "sha256": "dc6f7fb373cda5665a4be123f121e96a9f48bd74fa78cc6d9a14d2e9f3263ffb"
+    },
+    "yamaria-1": {
+      "url": "https://tsurihyakka.yamaria.com/issues/オジサン",
+      "title": "オジサン【老翁】",
+      "publisher": "ヤマリア 釣り百科",
+      "author": "記事監修：西野弘章",
+      "scope": "ボートのジギング、岸のエサ釣り・ルアー。近縁種との混同にも言及。",
+      "checkedAt": "2026-12-12",
+      "sha256": "dd6f818d6eeb58656ddc5db9b129a684198c02be3101d0f91e3e9f8ca29bb78a"
+    },
+    "yamaria-34": {
+      "url": "https://tsurihyakka.yamaria.com/issues/コブシメ",
+      "title": "コブシメ",
+      "publisher": "ヤマリア 釣り百科",
+      "author": "記事監修：西野弘章",
+      "scope": "堤防・リーフでのコブシメのエギング例。",
+      "checkedAt": "2026-12-12",
+      "sha256": "ee13a0e6b39629734eae3b31a9dc8800fc1692091b0f4bbd430783b84d32bce3"
+    }
+  },
+  "profiles": {
+    "tairaba": {
+      "title": "タイラバ",
+      "context": "船・底から巻くルアー",
+      "intro": "底に落として巻き上げる釣り。最初は速さを一定にし、着底後の動き出しをそろえます。",
+      "gear": [
+        [
+          "竿・リール",
+          "タイラバ竿＋小型両軸リール。初心者は乗せ調子、カウンター付きが扱いやすい。"
+        ],
+        [
+          "道糸",
+          "記事例は色分けPE0.8〜1号を200m以上。実際の水深と流す距離に余裕を持たせる。"
+        ],
+        [
+          "リーダー",
+          "記事例はフロロ3〜4号、約2〜4.5m。PEに直結せずリーダーを結ぶ。"
+        ],
+        [
+          "タイラバ一式",
+          "遊動ヘッド、ネクタイ、フック。船指定の基準重量と、その前後を用意。"
+        ],
+        [
+          "取り込み・手元道具",
+          "タモ、プライヤー、ラインカッター。取り込み前に置き場を決める。"
+        ]
+      ],
+      "actions": [
+        "底が分かる重さで落とし、着底したら間を空けず巻き始める。",
+        "竿をあおらず一定に巻く。巻く範囲は現場の反応や船長の指示で決める。",
+        "触るようなアタリでも急に止めず、竿に重みが乗るまで巻く。"
+      ],
+      "setup": [
+        "道糸PEとリーダーをFGノットなど適した結びで接続し、締め込みを確認。",
+        "遊動式は製品指定の向きにヘッドへリーダーを通す。",
+        "リーダー先端にフックユニットを結ぶ。ヘッドが動き、ネクタイが絡まないか確認。"
+      ],
+      "pitfall": "底が分からないまま軽いヘッドを使い続けない。水深だけで重さを固定せず、潮・船の流れに合わせます。",
+      "sources": [
+        "shimano-tairaba",
+        "shimano-tairaba-prep",
+        "fg-knot",
+        "shimano-tairaba-fishing"
+      ],
+      "diagram": "tairaba",
+      "diagramAlt": "タイラバの接続順。道糸PEとリーダーをFGノットなど適した結びで接続し、締め込みを確認。。遊動式は製品指定の向きにヘッドへリーダーを通す。。リーダー先端にフックユニットを結ぶ。ヘッドが動き、ネクタイが絡まないか確認。"
+    },
+    "tenbin": {
+      "title": "天ビンのエサ釣り",
+      "context": "船・海底付近",
+      "intro": "オモリを底に置きっぱなしにせず、底を確認してからエサを底付近へ漂わせます。",
+      "gear": [
+        [
+          "竿・リール",
+          "指定オモリに対応する船竿と両軸リール。深場は電動も選択肢。"
+        ],
+        [
+          "道糸・先糸",
+          "色分けPEと先糸。号数・糸巻量は水深、魚の大きさ、船の指定で選ぶ。"
+        ],
+        [
+          "天ビン・オモリ",
+          "片天ビン＋指定号数のオモリ。予備を用意。"
+        ],
+        [
+          "仕掛け・エサ",
+          "対象魚用の吹き流し仕掛け。アマダイはオキアミ、オニカサゴは身エサなど魚種に合わせる。"
+        ],
+        [
+          "取り込み・手元道具",
+          "タモ、プライヤー、ラインカッター。取り込み前に置き場を決める。"
+        ]
+      ],
+      "actions": [
+        "ゆっくり投入して着底を確認。余分な糸を巻き取る。",
+        "底付近で静止とゆっくりした誘いを交え、地形変化に合わせて底を取り直す。",
+        "エサが取られる、回転する、針先が隠れる時は回収して付け直す。"
+      ],
+      "setup": [
+        "道糸側を天ビン上部の接続金具につなぐ。",
+        "天ビンのオモリ用金具へオモリ、腕の先へ吹き流し仕掛けを付ける。",
+        "ハリスの絡みをほどき、エサを真っ直ぐ付ける。金具を閉じて投入する。"
+      ],
+      "pitfall": "コマセ釣りと違い、ここではカゴは使いません。タナの高さを全魚種で同じにせず、記事の対象と当日の指示を確認します。",
+      "sources": [
+        "fish-amadai",
+        "fish-onikasago"
+      ],
+      "diagram": "tenbin",
+      "diagramAlt": "天ビンのエサ釣りの接続順。道糸側を天ビン上部の接続金具につなぐ。。天ビンのオモリ用金具へオモリ、腕の先へ吹き流し仕掛けを付ける。。ハリスの絡みをほどき、エサを真っ直ぐ付ける。金具を閉じて投入する。"
+    },
+    "komase": {
+      "title": "コマセ・吹き流し",
+      "context": "船・指示ダナを合わせる",
+      "intro": "寄せエサをまいた層に、付けエサ付きの針を通すのが要点です。",
+      "gear": [
+        [
+          "竿・リール",
+          "指定ビシに対応する船竿と両軸リール。ライトアジ用の道具を大型青物に流用しない。"
+        ],
+        [
+          "道糸・先糸",
+          "色分けPE。号数と糸巻量は釣り物ごとに船へ確認。"
+        ],
+        [
+          "天ビン・ビシ",
+          "対象魚用の天ビン、指定のビシ・コマセカゴ。クッション使用も船の案内に合わせる。"
+        ],
+        [
+          "仕掛け",
+          "魚種別の吹き流し仕掛け。針数、ハリスの太さ・長さを確認。"
+        ],
+        [
+          "コマセ・付けエサ",
+          "ライトアジ記事ではイワシミンチ＋赤タン等。オキアミを使う釣りと混同しない。"
+        ],
+        [
+          "取り込み・手元道具",
+          "タモ、プライヤー、ラインカッター。取り込み前に置き場を決める。"
+        ]
+      ],
+      "actions": [
+        "水深と指示ダナを確認して投入する。底基準か水面基準かも確かめる。",
+        "指示に合わせてコマセを振り、仕掛けをその煙幕へ入れて待つ。",
+        "アタリ後は糸を緩めず一定に巻く。口の弱い魚を強引に抜き上げない。"
+      ],
+      "setup": [
+        "道糸側を天ビン上部へ、ビシを下の金具へ接続。",
+        "天ビンの腕先へ吹き流し仕掛け。必要な場合は指定のクッションを間に入れる。",
+        "付けエサを針に付け、カゴへコマセを詰める。絡みを伸ばして順に投入。"
+      ],
+      "pitfall": "リール1回転の巻き取り量は機種で違います。記事の「何回転」を丸写しせず、ラインの目印でタナを合わせます。",
+      "sources": [
+        "honda-aji-action",
+        "honda-aji-prep"
+      ],
+      "diagram": "komase",
+      "diagramAlt": "コマセ・吹き流しの接続順。道糸側を天ビン上部へ、ビシを下の金具へ接続。。天ビンの腕先へ吹き流し仕掛け。必要な場合は指定のクッションを間に入れる。。付けエサを針に付け、カゴへコマセを詰める。絡みを伸ばして順に投入。"
+    },
+    "sabiki": {
+      "title": "サビキ釣り",
+      "context": "群れのいる層に合わせる",
+      "intro": "小さな疑似針が並ぶ仕掛けで群れを狙います。まず針の数を増やすより、タナとコマセの同調を合わせます。",
+      "gear": [
+        [
+          "竿・リール",
+          "船なら指定オモリに適合した船竿。堤防用の軽いセットと深場の船用を分ける。"
+        ],
+        [
+          "道糸",
+          "使う竿・オモリ・水深に合う糸。先糸や幹糸と強度のバランスを確認。"
+        ],
+        [
+          "サビキ仕掛け",
+          "対象魚用の市販サビキ。上・下を取り違えず、竿で扱える全長を選ぶ。"
+        ],
+        [
+          "カゴ・オモリ・アミ",
+          "図は下カゴ式。カゴとオモリが一体の製品は二重に足さない。"
+        ],
+        [
+          "取り込み・手元道具",
+          "タモ、プライヤー、ラインカッター。取り込み前に置き場を決める。"
+        ]
+      ],
+      "actions": [
+        "指示ダナへ沈め、底を狙う時も仕掛けを引きずり続けない。",
+        "コマセを少しずつ出し、針をその帯へ入れて待つ。",
+        "群れが浮けばタナを追う。掛かったら一定に巻き、針の絡みを直す。"
+      ],
+      "setup": [
+        "道糸を仕掛けの上側へつなぐ。パッケージの上下表示を確認。",
+        "図の下カゴ式では仕掛けの下へカゴオモリを接続。",
+        "針を一本ずつ外し、幹糸へ巻き付いていないか確認する。"
+      ],
+      "pitfall": "上カゴ式と下カゴ式ではコマセと針の位置が変わります。図は下カゴ式だけを示します。",
+      "sources": [
+        "fish-maaji",
+        "gurukun-charter"
+      ],
+      "diagram": "sabiki",
+      "diagramAlt": "サビキ釣りの接続順。道糸を仕掛けの上側へつなぐ。パッケージの上下表示を確認。。図の下カゴ式では仕掛けの下へカゴオモリを接続。。針を一本ずつ外し、幹糸へ巻き付いていないか確認する。"
+    },
+    "kawahagi": {
+      "title": "カワハギの胴突き",
+      "context": "船・アサリエサ",
+      "intro": "小さなアタリを探し、エサを食わせる間を作る釣りです。",
+      "gear": [
+        [
+          "竿・リール",
+          "カワハギ用船竿＋小型両軸リール。"
+        ],
+        [
+          "道糸",
+          "感度のよいPE。太さは船の指定に合わせる。"
+        ],
+        [
+          "胴突き仕掛け",
+          "3本針前後のカワハギ用。交換針と予備仕掛け。"
+        ],
+        [
+          "オモリ・エサ",
+          "指定号数のオモリとアサリむき身。エサを扱う小容器。"
+        ],
+        [
+          "取り込み・手元道具",
+          "タモ、プライヤー、ラインカッター。取り込み前に置き場を決める。"
+        ]
+      ],
+      "actions": [
+        "着底して糸ふけを取り、小さく竿を動かしてエサを揺らす。",
+        "少し糸を緩めて食う間を作り、長く放置せずゆっくり持ち上げる。",
+        "重みを感じたらそのまま聞き上げる。掛かったら一定の速さで巻く。"
+      ],
+      "setup": [
+        "道糸側と胴突き仕掛けの上部を接続。",
+        "下端に指定オモリを付ける。枝針が幹糸に巻き付かないよう伸ばす。",
+        "アサリを針に付ける。エサの状態と針先をこまめに確認。"
+      ],
+      "pitfall": "最初から誘いを何種類も混ぜない。タタキ・タルマセ・聞きアワセの一連の動きを覚えます。",
+      "sources": [
+        "honda-kawahagi"
+      ],
+      "diagram": "kawahagi",
+      "diagramAlt": "カワハギの胴突きの接続順。道糸側と胴突き仕掛けの上部を接続。。下端に指定オモリを付ける。枝針が幹糸に巻き付かないよう伸ばす。。アサリを針に付ける。エサの状態と針先をこまめに確認。"
+    },
+    "bottom": {
+      "title": "底物の胴突き",
+      "context": "船・底付近のエサ釣り",
+      "intro": "下にオモリ、途中に枝針が出る仕掛け。底を測り直しながらエサを見せます。",
+      "gear": [
+        [
+          "竿・リール",
+          "指定オモリ負荷の船竿と両軸リール。深場は専用竿・電動の適合を確認。"
+        ],
+        [
+          "道糸・先糸",
+          "深さに余裕のある糸巻量。魚種・水深に合わせた強度。"
+        ],
+        [
+          "胴突き仕掛け・オモリ",
+          "魚種別の市販仕掛けと船指定のオモリ。枝数は取り回せる範囲。"
+        ],
+        [
+          "エサ",
+          "サバの切り身、イカ短冊、虫エサなど対象魚に合わせる。"
+        ],
+        [
+          "取り込み・手元道具",
+          "タモ、プライヤー、ラインカッター。取り込み前に置き場を決める。"
+        ]
+      ],
+      "actions": [
+        "仕掛けが絡まないよう順に落とし、底を確認する。",
+        "糸ふけを取って底を切り、小さく持ち上げてゆっくり戻す。",
+        "船が動くたびに底を取り直す。エサは回転しないよう付け直す。"
+      ],
+      "setup": [
+        "道糸側へ胴突き仕掛け上部のサルカンを接続。",
+        "一番下の金具へオモリを接続。捨て糸指定があればそれに従う。",
+        "枝針ごとにエサを付け、幹糸から離して順番に投入。"
+      ],
+      "pitfall": "浅場のカサゴ用と中深場用では竿もオモリも別です。図が同じでも号数を共用しないでください。",
+      "sources": [
+        "fish-mebaru",
+        "fish-yumekasago",
+        "kuroguchi",
+        "kasago-boat"
+      ],
+      "diagram": "bottom",
+      "diagramAlt": "底物の胴突きの接続順。道糸側へ胴突き仕掛け上部のサルカンを接続。。一番下の金具へオモリを接続。捨て糸指定があればそれに従う。。枝針ごとにエサを付け、幹糸から離して順番に投入。"
+    },
+    "deep": {
+      "title": "中深場・深海の胴突き",
+      "context": "専門船・事前の道具確認が必要",
+      "intro": "長い仕掛けと重いオモリを扱う釣り。投入順序も含めて専門船の指示に合わせます。",
+      "gear": [
+        [
+          "竿・リール",
+          "その釣り物の重いオモリに対応する深場竿・電動リール。バッテリーも確認。"
+        ],
+        [
+          "道糸",
+          "指定号数のPEを十分な長さ。必要量は水深だけでなく潮流や高切れの予備を含め船へ確認。"
+        ],
+        [
+          "胴突き仕掛け",
+          "対象魚用の幹糸・枝針と指定オモリ。仕掛け掛けなど長仕掛けの収納具。"
+        ],
+        [
+          "エサ",
+          "魚種別に身エサ・イカ等。針数や集魚パーツは船の指定に合わせる。"
+        ],
+        [
+          "取り込み・手元道具",
+          "タモ、プライヤー、ラインカッター。取り込み前に置き場を決める。"
+        ]
+      ],
+      "actions": [
+        "合図と投入順を守り、オモリから仕掛けを順に送る。",
+        "底の取り方・底からの高さは船の案内に合わせる。長時間たるませない。",
+        "アタリ後の追い食い・巻き上げ時機は釣り物ごとの指示で決める。"
+      ],
+      "setup": [
+        "道糸側を仕掛け上部の接続金具へ。",
+        "幹糸の下へ指定オモリ。捨て糸は指定がある場合に用意。",
+        "枝針は仕掛け掛けへ順に並べ、投入前にエサと絡みを確認。"
+      ],
+      "pitfall": "深海の釣法説明はレンタル艇でその場所へ行けるという意味ではありません。専用装備と対応する船の手配を先に確認します。",
+      "sources": [
+        "fish-kinmedai",
+        "fish-akoudai"
+      ],
+      "diagram": "bottom",
+      "diagramAlt": "中深場・深海の胴突きの接続順。道糸側を仕掛け上部の接続金具へ。。幹糸の下へ指定オモリ。捨て糸は指定がある場合に用意。。枝針は仕掛け掛けへ順に並べ、投入前にエサと絡みを確認。"
+    },
+    "jig": {
+      "title": "ジギング",
+      "context": "船・金属ルアー",
+      "intro": "底から中層を、金属製のジグで探ります。まずは着底と一定のシャクリを覚えます。",
+      "gear": [
+        [
+          "竿・リール",
+          "使用ジグに適合するジギング竿とスピニングまたは両軸リール。魚体サイズでも強さを変える。"
+        ],
+        [
+          "道糸・リーダー",
+          "PE＋ショックリーダー。細さを優先せず、魚の大きさ・根ずれ・水深に合わせる。"
+        ],
+        [
+          "ジグ・フック",
+          "底が分かる重さのメタルジグと適合するアシストフック。予備リング。"
+        ],
+        [
+          "接続工具",
+          "リング対応プライヤー。リング・フックの許容強度をそろえる。"
+        ],
+        [
+          "取り込み・手元道具",
+          "タモ、プライヤー、ラインカッター。取り込み前に置き場を決める。"
+        ]
+      ],
+      "actions": [
+        "底を取り、根に触れ続けないよう巻き上げ始める。",
+        "1回シャクって1回巻くワンピッチを基準に、速さや幅を変える。",
+        "反応する層を繰り返し通す。掛かったら糸を緩めず、竿を立て過ぎない。"
+      ],
+      "setup": [
+        "PEとショックリーダーを適合する結びで接続。",
+        "リーダーをソリッドリング等の接続部へ結ぶ。フックとジグは製品指定の位置へ。",
+        "スプリットリングを使う場合は開きが戻ったか確認。糸を切れ目へ挟まない。"
+      ],
+      "pitfall": "重さだけでなく形状で沈み方が変わります。底が分からない時は流す距離・ジグ重量・ライン角度を見直します。",
+      "sources": [
+        "daiwa-jig",
+        "fg-knot"
+      ],
+      "diagram": "jig",
+      "diagramAlt": "ジギングの接続順。PEとショックリーダーを適合する結びで接続。。リーダーをソリッドリング等の接続部へ結ぶ。フックとジグは製品指定の位置へ。。スプリットリングを使う場合は開きが戻ったか確認。糸を切れ目へ挟まない。"
+    },
+    "casting": {
+      "title": "キャスティング",
+      "context": "船・表層〜中層のルアー",
+      "intro": "小魚のいる層へルアーを通す釣り。投げる前に、船上の針の動く範囲を確保します。",
+      "gear": [
+        [
+          "竿・リール",
+          "ルアー重量と対象魚に対応するキャスティング竿・スピニングリール。"
+        ],
+        [
+          "道糸・リーダー",
+          "PEとショックリーダー。大型魚や鋭い歯のある魚は専用の強度設定を確認。"
+        ],
+        [
+          "ルアー",
+          "ミノー、ペンシル、ポッパー、ジグなど記事の対象魚に合わせる。"
+        ],
+        [
+          "接続・取り込み具",
+          "適合スナップまたはリング、フック用プライヤー、魚体に合うタモ。"
+        ],
+        [
+          "取り込み・手元道具",
+          "タモ、プライヤー、ラインカッター。取り込み前に置き場を決める。"
+        ]
+      ],
+      "actions": [
+        "小魚や魚の反応を見て投げる方向を決め、周囲に声を掛ける。",
+        "ルアーに合う速度・動きで、反応のある層を通す。",
+        "掛かったらドラグを使い、同行者と取り込みを分担する。"
+      ],
+      "setup": [
+        "PEとリーダーを接続して結び目を点検。",
+        "ルアーの指定に合うスナップ・リング等へリーダーを結ぶ。",
+        "接続部の閉じ忘れ、針の向き、ラインの傷を点検してから投げる。"
+      ],
+      "pitfall": "シイラ用とマグロ用では必要な強度が大きく違います。ルアーが投げられるだけでは大型魚用タックルとは言えません。",
+      "sources": [
+        "fish-shiira",
+        "fish-sawara"
+      ],
+      "diagram": "lure",
+      "diagramAlt": "キャスティングの接続順。PEとリーダーを接続して結び目を点検。。ルアーの指定に合うスナップ・リング等へリーダーを結ぶ。。接続部の閉じ忘れ、針の向き、ラインの傷を点検してから投げる。"
+    },
+    "livebait": {
+      "title": "泳がせ釣り",
+      "context": "船・活きエサ",
+      "intro": "生きた小魚を傷めずに泳がせ、底や魚のいる層を探ります。",
+      "gear": [
+        [
+          "竿・リール",
+          "ヒラメ用・青物用・大型ハタ用など、魚体とオモリに適合した組み合わせ。"
+        ],
+        [
+          "道糸・ハリス",
+          "PEと対象魚用ハリス。大型ハタへヒラメ用の細い仕掛けを流用しない。"
+        ],
+        [
+          "仕掛け・オモリ",
+          "胴突きの泳がせ仕掛け、指定オモリ。図は1本針の基本形。"
+        ],
+        [
+          "活きエサ・管理容器",
+          "釣り物に合う小魚と活かし用具。使用可能なエサを船へ確認。"
+        ],
+        [
+          "取り込み・手元道具",
+          "タモ、プライヤー、ラインカッター。取り込み前に置き場を決める。"
+        ]
+      ],
+      "actions": [
+        "活きエサを弱らせないよう針を掛け、ゆっくり沈める。",
+        "底からの距離を調整し、エサが根へ潜らないよう底を取り直す。",
+        "小さな前アタリだけで大きくあおらず、食い込みを見て掛ける。"
+      ],
+      "setup": [
+        "道糸側に泳がせ仕掛けの上部を接続。",
+        "下端へオモリ。図は枝針1本で、孫針・捨て糸は指定に応じて追加。",
+        "鼻掛け・背掛け等は活きエサと釣り物の案内に合わせる。投入前に泳ぎを確認。"
+      ],
+      "pitfall": "一律に「何秒待つ」と決めない。魚種、エサ、針の掛け方で食い込ませ方が変わります。",
+      "sources": [
+        "boat-basics",
+        "fish-hirame"
+      ],
+      "diagram": "livebait",
+      "diagramAlt": "泳がせ釣りの接続順。道糸側に泳がせ仕掛けの上部を接続。。下端へオモリ。図は枝針1本で、孫針・捨て糸は指定に応じて追加。。鼻掛け・背掛け等は活きエサと釣り物の案内に合わせる。投入前に泳ぎを確認。"
+    },
+    "softbait": {
+      "title": "ジグヘッド・ワーム",
+      "context": "ボート／岸・根魚ルアー",
+      "intro": "底を取って巻く、または小さく持ち上げて落とす釣り。魚種で探る層を変えます。",
+      "gear": [
+        [
+          "竿・リール",
+          "ジグヘッド重量に適合したロックフィッシュ竿とリール。ボート・岸で長さを分ける。"
+        ],
+        [
+          "ライン",
+          "オオモンハタ記事例はPE0.8〜1.5号＋リーダー12〜25lb。大物・荒い根では再検討。"
+        ],
+        [
+          "ジグヘッド",
+          "オオモンハタ記事のボート例は20〜40g。底が取れる範囲で水深・潮に合わせる。"
+        ],
+        [
+          "ワーム",
+          "小魚型のシャッドテールなど。記事例は3〜5インチ。根・魚の大きさで選ぶ。"
+        ],
+        [
+          "取り込み・手元道具",
+          "タモ、プライヤー、ラインカッター。取り込み前に置き場を決める。"
+        ]
+      ],
+      "actions": [
+        "ワームを曲げずにセットし、底の位置を確認する。",
+        "巻いて泳がせるか、底付近を小さく持ち上げて落とす。",
+        "根へ潜られる前に底から離し、傷が入ったリーダーは交換する。"
+      ],
+      "setup": [
+        "PEとリーダーを接続。",
+        "ジグヘッドの針をワームの頭から入れ、胴が曲がらない位置で抜く。",
+        "アイにリーダーを結ぶか適合スナップを使う。まっすぐ泳ぐか水際で確認。"
+      ],
+      "pitfall": "底を引きずるほど根掛かりしやすくなります。オオモンハタは底だけでなく上の層も探ります。",
+      "sources": [
+        "rock-store",
+        "rock-boat"
+      ],
+      "diagram": "jighead",
+      "diagramAlt": "ジグヘッド・ワームの接続順。PEとリーダーを接続。。ジグヘッドの針をワームの頭から入れ、胴が曲がらない位置で抜く。。アイにリーダーを結ぶか適合スナップを使う。まっすぐ泳ぐか水際で確認。"
+    },
+    "tiprun": {
+      "title": "ティップラン",
+      "context": "船・アオリイカ",
+      "intro": "底取り、シャクリ、静止を分け、止めた時の穂先の変化を拾います。",
+      "gear": [
+        [
+          "竿",
+          "1.5〜1.8mのティップラン専用竿が記事例。使用エギ重量の上限を確認。"
+        ],
+        [
+          "リール・道糸",
+          "記事例はスピニング2500〜3000番、PE0.5〜0.6号150〜200m。"
+        ],
+        [
+          "リーダー",
+          "記事例はフロロ2〜2.5号を2〜3m。予備も用意。"
+        ],
+        [
+          "エギ・スナップ",
+          "専用エギ3〜3.5号、30〜40gが記事例。水深・流れに合わせた追加重量と適合スナップ。"
+        ],
+        [
+          "取り込み・手元道具",
+          "タモ、プライヤー、ラインカッター。取り込み前に置き場を決める。"
+        ]
+      ],
+      "actions": [
+        "足元から落として着底を確認し、素早く糸ふけを取る。",
+        "シャクってから竿を止め、船の揺れを吸収してエギを安定させる。",
+        "穂先が戻る・震えるなど変化が出たら合わせ、一定に巻いて取り込む。"
+      ],
+      "setup": [
+        "道糸PEとフロロリーダーを適合する結びで接続。",
+        "リーダー先へエギ用スナップを結び、専用エギを接続。",
+        "追加シンカーはエギの適合品を指定位置へ。針・金具・ドラグを確認。"
+      ],
+      "pitfall": "岸用エギの号数だけを見て、専用エギと同じ沈み方だと思わない。底が取れない時は早めに回収し重さを見直します。",
+      "sources": [
+        "tiprun-store",
+        "fg-knot"
+      ],
+      "diagram": "egi",
+      "diagramAlt": "ティップランの接続順。道糸PEとフロロリーダーを適合する結びで接続。。リーダー先へエギ用スナップを結び、専用エギを接続。。追加シンカーはエギの適合品を指定位置へ。針・金具・ドラグを確認。"
+    },
+    "egi": {
+      "title": "エギング",
+      "context": "岸／浅場ボート・イカ",
+      "intro": "エギを沈めて動かし、再び沈める間に抱かせます。ティップランとは仕掛けと動かし方を分けます。",
+      "gear": [
+        [
+          "竿・リール",
+          "エギに適合するエギング竿とスピニングリール。船から使う時は船の案内を確認。"
+        ],
+        [
+          "道糸・リーダー",
+          "PE＋フロロリーダー。太さ・長さはエギと釣り場に合わせる。"
+        ],
+        [
+          "エギ・接続具",
+          "狙うイカ・深さに適したエギとスナップ。予備の色と沈下タイプ。"
+        ],
+        [
+          "取り込み・手元道具",
+          "タモ、プライヤー、ラインカッター。取り込み前に置き場を決める。"
+        ]
+      ],
+      "actions": [
+        "エギを沈め、糸ふけを管理して沈下を待つ。",
+        "小さくシャクって動かし、再び沈めて抱く間を作る。",
+        "糸の変化や重みを感じたら合わせ、糸を緩めず寄せる。"
+      ],
+      "setup": [
+        "PEとリーダーを接続。",
+        "リーダーにエギ用スナップを結び、エギのアイへ掛ける。",
+        "スナップを閉じ、針に絡んだ糸がないか確認。"
+      ],
+      "pitfall": "甲イカを底で狙う時に、長く置いて引きずり続けると根掛かりしやすい。底質に応じて入れ直します。",
+      "sources": [
+        "honda-sumiika",
+        "fish-aoriika"
+      ],
+      "diagram": "egi",
+      "diagramAlt": "エギングの接続順。PEとリーダーを接続。。リーダーにエギ用スナップを結び、エギのアイへ掛ける。。スナップを閉じ、針に絡んだ糸がないか確認。"
+    },
+    "metal": {
+      "title": "イカメタル",
+      "context": "船・ケンサキイカなど",
+      "intro": "重いスッテと枝の浮きスッテを使い、イカがいる水深を絞って釣ります。",
+      "gear": [
+        [
+          "竿・リール",
+          "6〜7ftの専用竿が記事例。小型両軸カウンター付きはタナを再現しやすい。"
+        ],
+        [
+          "道糸・リーダー",
+          "記事例はPE0.5〜0.8号＋フロロ2〜3号。"
+        ],
+        [
+          "スッテ",
+          "メタルスッテ10〜25号が記事例。実際の重さは船指定を優先。"
+        ],
+        [
+          "枝仕掛け",
+          "市販のイカメタル用リーダーと浮きスッテ。枝数は船のルールに合わせる。"
+        ],
+        [
+          "取り込み・手元道具",
+          "タモ、プライヤー、ラインカッター。取り込み前に置き場を決める。"
+        ]
+      ],
+      "actions": [
+        "指示ダナへ沈め、竿を動かしてスッテを誘う。",
+        "止めて穂先の変化を見る。違和感が出たら合わせる。",
+        "掛かった水深を覚え、同じ層へ入れ直す。"
+      ],
+      "setup": [
+        "道糸とリーダーを接続し、市販枝仕掛けの上側へつなぐ。",
+        "枝へ浮きスッテ、いちばん下へメタルスッテを取り付ける。",
+        "枝が幹糸に巻き付かないか、結びと金具を確認。"
+      ],
+      "pitfall": "重いメタルスッテと軽い浮きスッテの上下を逆にしない。多枝のプラヅノ仕掛けとは別の釣りです。",
+      "sources": [
+        "duel-metal"
+      ],
+      "diagram": "metal",
+      "diagramAlt": "イカメタルの接続順。道糸とリーダーを接続し、市販枝仕掛けの上側へつなぐ。。枝へ浮きスッテ、いちばん下へメタルスッテを取り付ける。。枝が幹糸に巻き付かないか、結びと金具を確認。"
+    },
+    "squidbranch": {
+      "title": "プラヅノ・ブランコ仕掛け",
+      "context": "船・ヤリイカ／スルメイカ",
+      "intro": "複数のツノと下オモリを使う船のイカ釣り。投入器を含めて準備します。",
+      "gear": [
+        [
+          "竿・リール",
+          "イカ用船竿と指定重量・水深に対応するリール。電動は電源確認。"
+        ],
+        [
+          "道糸",
+          "船の指定号数・必要量のPE。"
+        ],
+        [
+          "プラヅノ仕掛け",
+          "対象イカと時季に合うツノ。初心者は扱える本数のブランコ式。"
+        ],
+        [
+          "オモリ・投入器",
+          "指定のオモリ、仕掛けを順に並べる投入器。"
+        ],
+        [
+          "取り込み・手元道具",
+          "タモ、プライヤー、ラインカッター。取り込み前に置き場を決める。"
+        ]
+      ],
+      "actions": [
+        "ツノを投入器に順番に収め、合図に合わせ投入。",
+        "指示の水深で竿を上下させて誘い、止めて乗りを確かめる。",
+        "掛かったら一定に巻き、手繰る間も糸を緩めない。"
+      ],
+      "setup": [
+        "道糸側へ仕掛け上部のサルカンを接続。",
+        "枝にツノが付いたブランコ仕掛けの下端へオモリ。",
+        "ツノを投入器へ順に入れ、枝の絡みを取る。"
+      ],
+      "pitfall": "直結とブランコは構造も取り込み方も異なります。図は枝付きのブランコ式です。",
+      "sources": [
+        "fish-yariika",
+        "fish-surumeika"
+      ],
+      "diagram": "squidbranch",
+      "diagramAlt": "プラヅノ・ブランコ仕掛けの接続順。道糸側へ仕掛け上部のサルカンを接続。。枝にツノが付いたブランコ仕掛けの下端へオモリ。。ツノを投入器へ順に入れ、枝の絡みを取る。"
+    },
+    "kisu": {
+      "title": "シロギスの天ビン",
+      "context": "ボート・砂地のエサ釣り",
+      "intro": "砂地をゆっくり探り、止める間を作る釣り。広く探す時も船上で大きく振りかぶりません。",
+      "gear": [
+        [
+          "竿・リール",
+          "ボート用キス竿と小型リール。使用オモリに対応するもの。"
+        ],
+        [
+          "道糸・仕掛け",
+          "道糸と市販のキス用吹き流し仕掛け。予備の針・ハリス。"
+        ],
+        [
+          "天ビン・オモリ",
+          "キス用小型天ビンと当日の流れ・水深に合うオモリ。"
+        ],
+        [
+          "虫エサ",
+          "アオイソメやジャリメなど指定のエサとエサ箱。"
+        ],
+        [
+          "取り込み・手元道具",
+          "タモ、プライヤー、ラインカッター。取り込み前に置き場を決める。"
+        ]
+      ],
+      "actions": [
+        "真下へ落とすか、許された範囲へアンダースローで軽く入れる。",
+        "ゆっくり竿を動かして砂地を探り、止めて食わせる。",
+        "アタリで大きくあおらず、重みを確かめ巻いてくる。"
+      ],
+      "setup": [
+        "道糸側を天ビン上部へ接続。",
+        "オモリを下へ、腕の先へキス用仕掛けを付ける。",
+        "虫エサを付け、針とハリスが絡まないよう伸ばす。"
+      ],
+      "pitfall": "図はボート用。砂浜の遠投用の竿・オモリ・投げ方を、狭い船上へ持ち込まないでください。",
+      "sources": [
+        "honda-kisu"
+      ],
+      "diagram": "tenbin",
+      "diagramAlt": "シロギスの天ビンの接続順。道糸側を天ビン上部へ接続。。オモリを下へ、腕の先へキス用仕掛けを付ける。。虫エサを付け、針とハリスが絡まないよう伸ばす。"
+    },
+    "float": {
+      "title": "ウキフカセ",
+      "context": "岸・磯／堤防",
+      "intro": "ウキで深さを設定し、寄せエサと付けエサの流れを合わせます。船の底釣りとは別の釣法です。",
+      "gear": [
+        [
+          "竿・リール",
+          "磯竿とスピニングリール。対象魚と足場に合わせる。"
+        ],
+        [
+          "道糸・ハリス",
+          "ナイロン等の道糸とフロロ等のハリス。魚・根に合う太さ。"
+        ],
+        [
+          "ウキ・小物",
+          "ウキ止め、シモリ玉、ウキ、ガン玉、接続金具、対象魚の針。"
+        ],
+        [
+          "エサ・取り込み具",
+          "魚種に合う付けエサ・コマセ、ヒシャク、長さの足りるタモ。"
+        ],
+        [
+          "取り込み・手元道具",
+          "タモ、プライヤー、ラインカッター。取り込み前に置き場を決める。"
+        ]
+      ],
+      "actions": [
+        "狙う深さへウキ止めを調整して投入。",
+        "コマセと付けエサの流れる方向を見ながら、道糸を送り過ぎない。",
+        "ウキや糸の動きでアタリを取り、根や障害物から離して取り込む。"
+      ],
+      "setup": [
+        "図の遊動式では、道糸へウキ止め→シモリ玉→ウキを通す。",
+        "道糸側とハリスを金具などで接続し、ハリス先端へ針を結ぶ。",
+        "ウキの浮力に合うガン玉を調整し、タナとエサの沈み方を確認。"
+      ],
+      "pitfall": "図は遊動ウキの基本形。固定ウキ・全遊動とは部品や調整が異なります。岸の立入可否と足場を確認します。",
+      "sources": [
+        "fish-mejina",
+        "fish-kurodai"
+      ],
+      "diagram": "float",
+      "diagramAlt": "ウキフカセの接続順。図の遊動式では、道糸へウキ止め→シモリ玉→ウキを通す。。道糸側とハリスを金具などで接続し、ハリス先端へ針を結ぶ。。ウキの浮力に合うガン玉を調整し、タナとエサの沈み方を確認。"
+    },
+    "shorebottom": {
+      "title": "ブッコミ・底物釣り",
+      "context": "岸・強い道具が必要な場合あり",
+      "intro": "海底へエサを置いてアタリを待つ方法。魚種ごとの強度とエサを分けます。",
+      "gear": [
+        [
+          "竿・リール",
+          "対象魚・オモリに対応する竿とリール。大物用は専用装備と経験者の同行を確認。"
+        ],
+        [
+          "道糸・ハリス",
+          "根ずれと魚体に合う強度。金属ハリスの要否も釣り物で異なる。"
+        ],
+        [
+          "胴突き仕掛け・オモリ",
+          "図は捨てオモリ式の基本形。対象魚用の太さ・針を用意。"
+        ],
+        [
+          "エサ・竿受け",
+          "貝・イカ・魚の切り身など魚種別のエサ。安定した竿受けと脱落防止。"
+        ],
+        [
+          "取り込み・手元道具",
+          "タモ、プライヤー、ラインカッター。取り込み前に置き場を決める。"
+        ]
+      ],
+      "actions": [
+        "根の位置と回収経路を見て、許された場所へ投入する。",
+        "糸ふけを取り、竿を放置せずアタリを待つ。",
+        "魚が掛かったら根へ入られないよう操作し、取り込みを分担する。"
+      ],
+      "setup": [
+        "道糸側を仕掛け上部へ接続。",
+        "枝に対象魚用の針、一番下へ指定の捨て糸とオモリを接続。",
+        "エサの固定、竿受け、周囲の人と回収経路を点検する。"
+      ],
+      "pitfall": "磯の巨大魚用を初心者の気軽な釣りとして扱いません。遊漁船での釣法と岸の釣法も分けます。",
+      "sources": [
+        "fish-ishigakidai",
+        "fish-korodai"
+      ],
+      "diagram": "livebait",
+      "diagramAlt": "ブッコミ・底物釣りの接続順。道糸側を仕掛け上部へ接続。。枝に対象魚用の針、一番下へ指定の捨て糸とオモリを接続。。エサの固定、竿受け、周囲の人と回収経路を点検する。"
+    },
+    "handling": {
+      "title": "混獲時の対応と準備",
+      "context": "採捕・同定・扱いの確認を優先",
+      "intro": "採捕の可否・正確な同定・安全な扱いを先に確認します。この画面では専用仕掛けを案内せず、釣行前や混獲時の準備を示します。",
+      "gear": [
+        [
+          "魚をつかむ道具",
+          "魚体や口・棘に触れず扱えるプライヤー、フックリムーバー等。"
+        ],
+        [
+          "取り込み具",
+          "魚の大きさに合うタモ。扱いを判断できない時は経験者へ相談。"
+        ],
+        [
+          "確認用の情報",
+          "魚体の全体・特徴を記録できる手段。総称だけで同定を決めない。"
+        ],
+        [
+          "取り込み・手元道具",
+          "タモ、プライヤー、ラインカッター。取り込み前に置き場を決める。"
+        ]
+      ],
+      "actions": [
+        "掛かった魚を無理に素手で持たず、周囲と針の位置を確認する。",
+        "魚種を確かめ、扱える人と対応を決める。",
+        "正確な魚種と現地の釣法資料を確認してから、専用タックルを選ぶ。"
+      ],
+      "setup": [
+        "専用仕掛けの接続順・号数は未確認。",
+        "図は情報の確認順で、釣具の組み立て図ではありません。"
+      ],
+      "pitfall": "写真の代表例や地方名から、釣法・道具・食用可否まで自動で決めません。",
+      "sources": [],
+      "diagram": "review",
+      "diagramAlt": "魚種、現地の釣法、適合する道具の順に確かめる確認図。仕掛けの接続図ではありません。"
+    },
+    "octopus": {
+      "title": "タコテンヤ",
+      "context": "船／岸・専用のテンヤ",
+      "intro": "オモリと大きな掛け針を持つテンヤを底で動かし、タコを抱かせる方法です。",
+      "gear": [
+        [
+          "テンヤ",
+          "釣り場に適合するタコ用テンヤ。オモリと針を備えたもの。"
+        ],
+        [
+          "道糸・巻き枠",
+          "船の手釣りなら専用の太糸と巻き枠。竿釣り用の道具とは分ける。"
+        ],
+        [
+          "エサ",
+          "記事で紹介するイシガニなど。取り付け方法はテンヤ製品の指定に合わせる。"
+        ],
+        [
+          "収納具",
+          "タコが逃げないふた付き容器、針が露出しない収納具。"
+        ],
+        [
+          "取り込み・手元道具",
+          "タモ、プライヤー、ラインカッター。取り込み前に置き場を決める。"
+        ]
+      ],
+      "actions": [
+        "着底を確認し、テンヤを底付近で小さく動かす。",
+        "動かす間と止める間を作り、抱き付いた重みを確かめる。",
+        "底から離してからテンションを抜かず取り込む。"
+      ],
+      "setup": [
+        "専用の道糸をテンヤの接続部へつなぐ。",
+        "テンヤの指定位置へエサをしっかり固定する。",
+        "針の向きと周囲を点検。手釣りの糸を手や体に巻き付けない。"
+      ],
+      "pitfall": "タコエギとテンヤは別の道具です。地域の漁業権や採捕ルールを確認し、許された場所・方法だけで行います。",
+      "sources": [
+        "fish-madako"
+      ],
+      "diagram": "octopus",
+      "diagramAlt": "タコテンヤの接続順。専用の道糸をテンヤの接続部へつなぐ。。テンヤの指定位置へエサをしっかり固定する。。針の向きと周囲を点検。手釣りの糸を手や体に巻き付けない。"
+    },
+    "texas": {
+      "title": "テキサスリグ",
+      "context": "ボート／岸・根周りのワーム",
+      "intro": "糸に通したシンカーとオフセットフックを使うリグ。針先をワームへ隠し、根の周りを丁寧に探ります。",
+      "gear": [
+        [
+          "竿・リール",
+          "シンカー重量と対象魚に合うロックフィッシュ用。ボートの長さと岸の遠投用を分ける。"
+        ],
+        [
+          "道糸・リーダー",
+          "ボート実釣記事の例はPE1.5号＋リーダー20lb。荒い根や大型は強度を再検討。"
+        ],
+        [
+          "シンカー・小物",
+          "バレットシンカー、必要に応じストッパーと保護ビーズ。底が分かる重さ。"
+        ],
+        [
+          "フック・ワーム",
+          "オフセットフックと合う太さ・長さのワーム。針先の出る位置を先に合わせる。"
+        ],
+        [
+          "取り込み・手元道具",
+          "タモ、プライヤー、ラインカッター。取り込み前に置き場を決める。"
+        ]
+      ],
+      "actions": [
+        "底の位置を確かめ、根の周りを小さく持ち上げて落とす。",
+        "反応がない時は速く引き続けず、根の位置や通す方向を変える。",
+        "重みが乗ったら掛け、根へ戻られる前に浮かせる。"
+      ],
+      "setup": [
+        "リーダーをつなぎ、必要ならストッパーを通す。",
+        "弾丸形シンカーを細い側が道糸側になるよう通し、保護ビーズを必要に応じ追加。",
+        "先端へオフセットフックを結ぶ。ワームを真っ直ぐ刺し、針先を表面へ軽く隠す。"
+      ],
+      "pitfall": "ジグヘッドはオモリと針が一体、テキサスは別の部品です。針に対して太過ぎるワームは掛かりを妨げます。",
+      "sources": [
+        "texas",
+        "rock-boat"
+      ],
+      "diagram": "texas",
+      "diagramAlt": "テキサスリグの接続順。リーダーをつなぎ、必要ならストッパーを通す。。弾丸形シンカーを細い側が道糸側になるよう通し、保護ビーズを必要に応じ追加。。先端へオフセットフックを結ぶ。ワームを真っ直ぐ刺し、針先を表面へ軽く隠す。"
+    }
+  },
+  "fish": {
+    "0": {
+      "name": "アオリイカ",
+      "summary": "シャクった後の静止中、穂先が戻る・震える変化を見る。船が流れる速さに合わせてエギ重量を見直します。",
+      "methods": [
+        {
+          "profile": "tiprun",
+          "scope": "direct",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "魚種の参考元で確認した釣法を、接続と基本動作に整理。道具の数値は各釣法記事の条件例です。",
+          "sources": [
+            "fish-aoriika"
+          ],
+          "tips": [
+            "シャクった後の静止中、穂先が戻る・震える変化を見る。船が流れる速さに合わせてエギ重量を見直します。"
+          ]
+        }
+      ]
+    },
+    "1": {
+      "name": "コウイカ",
+      "summary": "スミイカとも呼ばれる甲イカ。エギでは底付近を探る。シャコを使う伝統的テンヤ釣りとは分けます。",
+      "methods": [
+        {
+          "profile": "egi",
+          "scope": "direct",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "魚種の参考元で確認した釣法を、接続と基本動作に整理。道具の数値は各釣法記事の条件例です。",
+          "sources": [
+            "honda-sumiika"
+          ],
+          "tips": [
+            "スミイカとも呼ばれる甲イカ。エギでは底付近を探る。シャコを使う伝統的テンヤ釣りとは分けます。"
+          ]
+        }
+      ]
+    },
+    "2": {
+      "name": "ヤリイカ",
+      "summary": "海底付近をプラヅノで探る船釣りの例。針数よりも投入時に仕掛けを絡ませないことを優先します。",
+      "methods": [
+        {
+          "profile": "squidbranch",
+          "scope": "direct",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "魚種の参考元で確認した釣法を、接続と基本動作に整理。道具の数値は各釣法記事の条件例です。",
+          "sources": [
+            "fish-yariika"
+          ],
+          "tips": [
+            "海底付近をプラヅノで探る船釣りの例。針数よりも投入時に仕掛けを絡ませないことを優先します。"
+          ]
+        }
+      ]
+    },
+    "3": {
+      "name": "スルメイカ",
+      "summary": "船のプラヅノ釣り。ヤリイカと同じツノ寸法・誘い幅に固定せず、対象に合う指定仕掛けを選びます。",
+      "methods": [
+        {
+          "profile": "squidbranch",
+          "scope": "direct",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "魚種の参考元で確認した釣法を、接続と基本動作に整理。道具の数値は各釣法記事の条件例です。",
+          "sources": [
+            "fish-surumeika"
+          ],
+          "tips": [
+            "船のプラヅノ釣り。ヤリイカと同じツノ寸法・誘い幅に固定せず、対象に合う指定仕掛けを選びます。"
+          ]
+        }
+      ]
+    },
+    "4": {
+      "name": "マダイ",
+      "summary": "まずは着底から一定巻きまでを連続させる。小さなアタリで巻きを止めず、食い込むまで速さを保ちます。",
+      "methods": [
+        {
+          "profile": "tairaba",
+          "scope": "direct",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "魚種の参考元で確認した釣法を、接続と基本動作に整理。道具の数値は各釣法記事の条件例です。",
+          "sources": [
+            "fish-madai"
+          ],
+          "tips": [
+            "まずは着底から一定巻きまでを連続させる。小さなアタリで巻きを止めず、食い込むまで速さを保ちます。"
+          ]
+        },
+        {
+          "profile": "komase",
+          "scope": "direct",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "魚種の参考元で確認した釣法を、接続と基本動作に整理。道具の数値は各釣法記事の条件例です。",
+          "sources": [
+            "fish-madai"
+          ],
+          "tips": [
+            "コマセ釣りではカゴと吹き流し仕掛けを使う。タイラバのタックルとは必要なオモリ負荷を分けます。"
+          ]
+        }
+      ]
+    },
+    "5": {
+      "name": "カワハギ",
+      "summary": "小さく誘う、少し緩める、ゆっくり聞き上げる、を一組で。エサだけ取られる時はアサリと針先も点検します。",
+      "methods": [
+        {
+          "profile": "kawahagi",
+          "scope": "direct",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "魚種の参考元で確認した釣法を、接続と基本動作に整理。道具の数値は各釣法記事の条件例です。",
+          "sources": [
+            "fish-kawahagi"
+          ],
+          "tips": [
+            "小さく誘う、少し緩める、ゆっくり聞き上げる、を一組で。エサだけ取られる時はアサリと針先も点検します。"
+          ]
+        }
+      ]
+    },
+    "6": {
+      "name": "アマダイ",
+      "summary": "オキアミの天ビン仕掛けで海底付近を探る。底を測り直し、エサが高く浮き過ぎないようにします。",
+      "methods": [
+        {
+          "profile": "tenbin",
+          "scope": "direct",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "魚種の参考元で確認した釣法を、接続と基本動作に整理。道具の数値は各釣法記事の条件例です。",
+          "sources": [
+            "fish-amadai"
+          ],
+          "tips": [
+            "オキアミの天ビン仕掛けで海底付近を探る。底を測り直し、エサが高く浮き過ぎないようにします。"
+          ]
+        }
+      ]
+    },
+    "7": {
+      "name": "シロアマダイ",
+      "summary": "紹介記事ではアマダイの片天ビン・2本針とオキアミが基本。浅い砂地の記述は一般例で、この港の釣り場の保証ではありません。",
+      "methods": [
+        {
+          "profile": "tenbin",
+          "scope": "direct",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "魚種の参考元で確認した釣法を、接続と基本動作に整理。道具の数値は各釣法記事の条件例です。",
+          "sources": [
+            "fish-shiroamadai"
+          ],
+          "tips": [
+            "紹介記事ではアマダイの片天ビン・2本針とオキアミが基本。浅い砂地の記述は一般例で、この港の釣り場の保証ではありません。"
+          ]
+        }
+      ]
+    },
+    "8": {
+      "name": "ワラサ",
+      "summary": "ブリの成長段階の呼称。イナダの小型用セットではなく、成魚の引きとジグ重量に合う強度を選びます。",
+      "methods": [
+        {
+          "profile": "jig",
+          "scope": "direct",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "魚種の参考元で確認した釣法を、接続と基本動作に整理。道具の数値は各釣法記事の条件例です。",
+          "sources": [
+            "fish-buri"
+          ],
+          "tips": [
+            "ブリの成長段階の呼称。イナダの小型用セットではなく、成魚の引きとジグ重量に合う強度を選びます。"
+          ]
+        }
+      ]
+    },
+    "9": {
+      "name": "イナダ",
+      "summary": "ブリの若魚。青物ジギングの操作を使いつつ、回遊する魚の大きさと小魚に道具を合わせます。",
+      "methods": [
+        {
+          "profile": "jig",
+          "scope": "direct",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "魚種の参考元で確認した釣法を、接続と基本動作に整理。道具の数値は各釣法記事の条件例です。",
+          "sources": [
+            "fish-buri"
+          ],
+          "tips": [
+            "ブリの若魚。青物ジギングの操作を使いつつ、回遊する魚の大きさと小魚に道具を合わせます。"
+          ]
+        }
+      ]
+    },
+    "10": {
+      "name": "カンパチ",
+      "summary": "根周りを攻める時はリーダーの傷を確認。幼魚のショゴと大きな成魚で、竿・糸の強度を分けます。",
+      "methods": [
+        {
+          "profile": "jig",
+          "scope": "direct",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "魚種の参考元で確認した釣法を、接続と基本動作に整理。道具の数値は各釣法記事の条件例です。",
+          "sources": [
+            "fish-kanpachi"
+          ],
+          "tips": [
+            "根周りを攻める時はリーダーの傷を確認。幼魚のショゴと大きな成魚で、竿・糸の強度を分けます。"
+          ]
+        },
+        {
+          "profile": "livebait",
+          "scope": "direct",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "魚種の参考元で確認した釣法を、接続と基本動作に整理。道具の数値は各釣法記事の条件例です。",
+          "sources": [
+            "fish-kanpachi"
+          ],
+          "tips": [
+            "大型は強い泳がせ道具を使う。ヒラメ用の軽い仕掛けをそのまま転用しません。"
+          ]
+        }
+      ]
+    },
+    "11": {
+      "name": "ショゴ",
+      "summary": "カンパチの幼魚の呼称。成魚用の極端に重いジグや太い糸を、そのまま標準にしません。",
+      "methods": [
+        {
+          "profile": "jig",
+          "scope": "direct",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "魚種の参考元で確認した釣法を、接続と基本動作に整理。道具の数値は各釣法記事の条件例です。",
+          "sources": [
+            "fish-kanpachi"
+          ],
+          "tips": [
+            "カンパチの幼魚の呼称。成魚用の極端に重いジグや太い糸を、そのまま標準にしません。"
+          ]
+        }
+      ]
+    },
+    "12": {
+      "name": "アジ",
+      "summary": "寄せエサを出した層へ付けエサを入れるのが基本。口が弱いため、強くあおる・船べりで暴れさせる動作を減らします。",
+      "methods": [
+        {
+          "profile": "komase",
+          "scope": "direct",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "魚種の参考元で確認した釣法を、接続と基本動作に整理。道具の数値は各釣法記事の条件例です。",
+          "sources": [
+            "fish-maaji"
+          ],
+          "tips": [
+            "寄せエサを出した層へ付けエサを入れるのが基本。口が弱いため、強くあおる・船べりで暴れさせる動作を減らします。"
+          ]
+        },
+        {
+          "profile": "sabiki",
+          "scope": "direct",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "魚種の参考元で確認した釣法を、接続と基本動作に整理。道具の数値は各釣法記事の条件例です。",
+          "sources": [
+            "fish-maaji"
+          ],
+          "tips": [
+            "群れがいる層にサビキを合わせる釣りの例。堤防と船でカゴ・オモリの重量を分けます。"
+          ]
+        }
+      ]
+    },
+    "13": {
+      "name": "イサキ",
+      "summary": "船ではオキアミの寄せエサと付けエサを同調させる。底基準・水面基準のどちらの指示かを先に確認します。",
+      "methods": [
+        {
+          "profile": "komase",
+          "scope": "direct",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "魚種の参考元で確認した釣法を、接続と基本動作に整理。道具の数値は各釣法記事の条件例です。",
+          "sources": [
+            "fish-isaki"
+          ],
+          "tips": [
+            "船ではオキアミの寄せエサと付けエサを同調させる。底基準・水面基準のどちらの指示かを先に確認します。"
+          ]
+        }
+      ]
+    },
+    "14": {
+      "name": "アカハタ",
+      "summary": "根の周りをテキサスリグで丁寧に探るボート実釣例。オオモンハタの巻く釣りとは狙う層と動かし方を分けます。",
+      "methods": [
+        {
+          "profile": "texas",
+          "scope": "direct",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "油壺のボート実釣記にアカハタのテキサスリグを確認。組み方はつり人の記事を参照。",
+          "sources": [
+            "rock-boat"
+          ],
+          "tips": [
+            "根の周りをテキサスリグで丁寧に探るボート実釣例。オオモンハタの巻く釣りとは狙う層と動かし方を分けます。"
+          ]
+        }
+      ]
+    },
+    "15": {
+      "name": "オオモンハタ",
+      "summary": "小魚を追って底より上へ浮くこともある。ジグヘッドの巻きで底から上の層まで探り、底だけに固執しません。",
+      "methods": [
+        {
+          "profile": "softbait",
+          "scope": "direct",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "魚種の参考元で確認した釣法を、接続と基本動作に整理。道具の数値は各釣法記事の条件例です。",
+          "sources": [
+            "rock-store"
+          ],
+          "tips": [
+            "小魚を追って底より上へ浮くこともある。ジグヘッドの巻きで底から上の層まで探り、底だけに固執しません。"
+          ]
+        }
+      ]
+    },
+    "16": {
+      "name": "カサゴ",
+      "summary": "船の胴突きで障害物周りの底を探る。仕掛けを引きずり続けず、こまめに底を取り直します。",
+      "methods": [
+        {
+          "profile": "bottom",
+          "scope": "direct",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "魚種の参考元で確認した釣法を、接続と基本動作に整理。道具の数値は各釣法記事の条件例です。",
+          "sources": [
+            "kasago-boat"
+          ],
+          "tips": [
+            "船の胴突きで障害物周りの底を探る。仕掛けを引きずり続けず、こまめに底を取り直します。"
+          ]
+        }
+      ]
+    },
+    "17": {
+      "name": "ホウボウ",
+      "summary": "紹介記事ではキスやマダイ釣りに混じる魚。専用の釣果保証ではなく、底を狙う仕掛けの使い方として参照します。",
+      "methods": [
+        {
+          "profile": "tenbin",
+          "scope": "related",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "参考元は混獲・呼称・近い釣法の説明です。本種専用の号数・針寸法・釣果を裏付けるものではありません。",
+          "sources": [
+            "fish-houbou"
+          ],
+          "tips": [
+            "紹介記事ではキスやマダイ釣りに混じる魚。専用の釣果保証ではなく、底を狙う仕掛けの使い方として参照します。"
+          ]
+        }
+      ]
+    },
+    "18": {
+      "name": "イトヨリダイ",
+      "summary": "沖の底付近を狙う魚。下の片天ビンは関連釣法の接続例で、記事で本種専用の長さ・号数まで確認できたわけではありません。",
+      "methods": [
+        {
+          "profile": "tenbin",
+          "scope": "related",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "参考元は混獲・呼称・近い釣法の説明です。本種専用の号数・針寸法・釣果を裏付けるものではありません。",
+          "sources": [
+            "fish-itoyoridai"
+          ],
+          "tips": [
+            "沖の底付近を狙う魚。下の片天ビンは関連釣法の接続例で、記事で本種専用の長さ・号数まで確認できたわけではありません。"
+          ]
+        }
+      ]
+    },
+    "19": {
+      "name": "クロムツ",
+      "summary": "成魚は中深場の船釣り。岸近くの幼魚のルアー釣りとは必要な道具を分けます。",
+      "methods": [
+        {
+          "profile": "deep",
+          "scope": "direct",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "魚種の参考元で確認した釣法を、接続と基本動作に整理。道具の数値は各釣法記事の条件例です。",
+          "sources": [
+            "fish-kuromutsu"
+          ],
+          "tips": [
+            "成魚は中深場の船釣り。岸近くの幼魚のルアー釣りとは必要な道具を分けます。"
+          ]
+        }
+      ]
+    },
+    "20": {
+      "name": "オニカサゴ",
+      "summary": "サバやイカの切り身を付けた片天ビンで底付近を探る。鋭い棘に触れないよう取り込みと針外しを分担します。",
+      "methods": [
+        {
+          "profile": "tenbin",
+          "scope": "direct",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "魚種の参考元で確認した釣法を、接続と基本動作に整理。道具の数値は各釣法記事の条件例です。",
+          "sources": [
+            "fish-onikasago"
+          ],
+          "tips": [
+            "サバやイカの切り身を付けた片天ビンで底付近を探る。鋭い棘に触れないよう取り込みと針外しを分担します。"
+          ]
+        }
+      ],
+      "caution": "棘や針先へ手を近付けず、タモ・プライヤーを準備。魚種を確かめてから扱います。"
+    },
+    "21": {
+      "name": "カイワリ",
+      "summary": "ビシを使ったコマセ釣りの例。アジ用ライト仕掛けと重いビシを使う釣法で、適合竿を取り違えません。",
+      "methods": [
+        {
+          "profile": "komase",
+          "scope": "direct",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "魚種の参考元で確認した釣法を、接続と基本動作に整理。道具の数値は各釣法記事の条件例です。",
+          "sources": [
+            "kaiwari"
+          ],
+          "tips": [
+            "ビシを使ったコマセ釣りの例。アジ用ライト仕掛けと重いビシを使う釣法で、適合竿を取り違えません。"
+          ],
+          "gear": [
+            [
+              "竿・リール",
+              "参照記事は120〜130号ビシ対応の船竿とリール。ライトアジ用をそのまま使わない。"
+            ],
+            [
+              "道糸・仕掛け",
+              "指示に合うPE、カイワリ用吹き流し仕掛け。"
+            ],
+            [
+              "ビシ・天ビン",
+              "記事例は120〜130号。実際には船の指定を確認。"
+            ],
+            [
+              "付けエサ",
+              "オキアミや魚の切り身。真っ直ぐ刺して回転を避ける。"
+            ],
+            [
+              "取り込み・手元道具",
+              "タモ、プライヤー、ラインカッター。取り込み前に置き場を決める。"
+            ]
+          ]
+        }
+      ]
+    },
+    "22": {
+      "name": "チカメキントキ",
+      "summary": "魚の切り身・イカ短冊を使う胴突き釣りが紹介されています。マダイ・ハナダイ釣りに混じる場合もあります。",
+      "methods": [
+        {
+          "profile": "bottom",
+          "scope": "direct",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "魚種の参考元で確認した釣法を、接続と基本動作に整理。道具の数値は各釣法記事の条件例です。",
+          "sources": [
+            "fish-chikamekintoki"
+          ],
+          "tips": [
+            "魚の切り身・イカ短冊を使う胴突き釣りが紹介されています。マダイ・ハナダイ釣りに混じる場合もあります。"
+          ]
+        }
+      ]
+    },
+    "23": {
+      "name": "シイラ",
+      "summary": "船のキャスティング対象。水面付近のやり取りでもルアーの飛び出しに備え、針外しまで周囲と連携します。",
+      "methods": [
+        {
+          "profile": "casting",
+          "scope": "direct",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "魚種の参考元で確認した釣法を、接続と基本動作に整理。道具の数値は各釣法記事の条件例です。",
+          "sources": [
+            "fish-shiira"
+          ],
+          "tips": [
+            "船のキャスティング対象。水面付近のやり取りでもルアーの飛び出しに備え、針外しまで周囲と連携します。"
+          ]
+        }
+      ]
+    },
+    "24": {
+      "name": "マサバ",
+      "summary": "サビキでもルアーでも釣れる魚。下はサビキの準備例で、掛かった群れの層を再現します。",
+      "methods": [
+        {
+          "profile": "sabiki",
+          "scope": "direct",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "魚種の参考元で確認した釣法を、接続と基本動作に整理。道具の数値は各釣法記事の条件例です。",
+          "sources": [
+            "fish-masaba"
+          ],
+          "tips": [
+            "サビキでもルアーでも釣れる魚。下はサビキの準備例で、掛かった群れの層を再現します。"
+          ]
+        }
+      ]
+    },
+    "25": {
+      "name": "ゴマサバ",
+      "summary": "サビキは群れがいる層へ合わせる。マサバとの同定と、使う釣法の選択は別に考えます。",
+      "methods": [
+        {
+          "profile": "sabiki",
+          "scope": "direct",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "魚種の参考元で確認した釣法を、接続と基本動作に整理。道具の数値は各釣法記事の条件例です。",
+          "sources": [
+            "fish-gomasaba"
+          ],
+          "tips": [
+            "サビキは群れがいる層へ合わせる。マサバとの同定と、使う釣法の選択は別に考えます。"
+          ]
+        }
+      ]
+    },
+    "26": {
+      "name": "サワラ",
+      "summary": "ミノーやメタルジグに反応する。歯でラインを切られやすく、先端の傷を投げる前に確かめます。",
+      "methods": [
+        {
+          "profile": "casting",
+          "scope": "direct",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "魚種の参考元で確認した釣法を、接続と基本動作に整理。道具の数値は各釣法記事の条件例です。",
+          "sources": [
+            "fish-sawara"
+          ],
+          "tips": [
+            "ミノーやメタルジグに反応する。歯でラインを切られやすく、先端の傷を投げる前に確かめます。"
+          ]
+        }
+      ]
+    },
+    "27": {
+      "name": "ソウダガツオ",
+      "summary": "マルソウダ・ヒラソウダ等を含む呼称。参考記事はマルソウダの例で、総称を一種と断定しません。",
+      "methods": [
+        {
+          "profile": "casting",
+          "scope": "related",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "参考元は混獲・呼称・近い釣法の説明です。本種専用の号数・針寸法・釣果を裏付けるものではありません。",
+          "sources": [
+            "fish-marusouda"
+          ],
+          "tips": [
+            "マルソウダ・ヒラソウダ等を含む呼称。参考記事はマルソウダの例で、総称を一種と断定しません。"
+          ]
+        }
+      ]
+    },
+    "28": {
+      "name": "カツオ",
+      "summary": "記事ではオキアミの吹き流しも紹介。下のルアーは関連する回遊魚の接続例で、カッタクリの手釣りとは別です。",
+      "methods": [
+        {
+          "profile": "casting",
+          "scope": "related",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "参考元は混獲・呼称・近い釣法の説明です。本種専用の号数・針寸法・釣果を裏付けるものではありません。",
+          "sources": [
+            "fish-katsuo"
+          ],
+          "tips": [
+            "記事ではオキアミの吹き流しも紹介。下のルアーは関連する回遊魚の接続例で、カッタクリの手釣りとは別です。"
+          ]
+        }
+      ]
+    },
+    "29": {
+      "name": "キハダマグロ",
+      "summary": "カツオと釣れる小型と大型成魚で道具が大きく変わる。大型は専用タックルと取り込み体制を持つ船で準備します。",
+      "methods": [
+        {
+          "profile": "casting",
+          "scope": "direct",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "魚種の参考元で確認した釣法を、接続と基本動作に整理。道具の数値は各釣法記事の条件例です。",
+          "sources": [
+            "honda-kihada"
+          ],
+          "tips": [
+            "カツオと釣れる小型と大型成魚で道具が大きく変わる。大型は専用タックルと取り込み体制を持つ船で準備します。"
+          ]
+        }
+      ],
+      "caution": "大型魚・専門装備の対象です。小型魚用タックルの数値を流用せず、対応船・取り込み体制を確認してください。"
+    },
+    "30": {
+      "name": "ツムブリ",
+      "summary": "確認記事の具体例は磯のメジナ釣りでの混獲。青物ジギングを本種の唯一の標準としては示しません。",
+      "methods": [
+        {
+          "profile": "float",
+          "scope": "related",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "参考元は混獲・呼称・近い釣法の説明です。本種専用の号数・針寸法・釣果を裏付けるものではありません。",
+          "sources": [
+            "fish-tsumuburi"
+          ],
+          "tips": [
+            "確認記事の具体例は磯のメジナ釣りでの混獲。青物ジギングを本種の唯一の標準としては示しません。"
+          ]
+        }
+      ]
+    },
+    "31": {
+      "name": "ヒラマサ",
+      "summary": "大きな魚と荒い根では道具の強さが変わる。磯の泳がせと船のジギング・キャスティングを分けて選びます。",
+      "methods": [
+        {
+          "profile": "jig",
+          "scope": "direct",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "魚種の参考元で確認した釣法を、接続と基本動作に整理。道具の数値は各釣法記事の条件例です。",
+          "sources": [
+            "fish-hiramasa"
+          ],
+          "tips": [
+            "大きな魚と荒い根では道具の強さが変わる。磯の泳がせと船のジギング・キャスティングを分けて選びます。"
+          ]
+        }
+      ]
+    },
+    "32": {
+      "name": "ブリ",
+      "summary": "ワカシ・イナダ・ワラサとは成長段階の呼称の関係。魚体に合わせた強度を用意し、若魚の仕様を大型へ転用しません。",
+      "methods": [
+        {
+          "profile": "jig",
+          "scope": "direct",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "魚種の参考元で確認した釣法を、接続と基本動作に整理。道具の数値は各釣法記事の条件例です。",
+          "sources": [
+            "fish-buri"
+          ],
+          "tips": [
+            "ワカシ・イナダ・ワラサとは成長段階の呼称の関係。魚体に合わせた強度を用意し、若魚の仕様を大型へ転用しません。"
+          ]
+        },
+        {
+          "profile": "casting",
+          "scope": "direct",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "魚種の参考元で確認した釣法を、接続と基本動作に整理。道具の数値は各釣法記事の条件例です。",
+          "sources": [
+            "fish-buri"
+          ],
+          "tips": [
+            "回遊する魚の大きさとルアーに合わせてキャスティング用を選びます。"
+          ]
+        }
+      ]
+    },
+    "33": {
+      "name": "ヒラメ",
+      "summary": "活きエサを弱らせず沈める。小さな前アタリだけで急に合わせず、食い込む引き込みを見ます。",
+      "methods": [
+        {
+          "profile": "livebait",
+          "scope": "direct",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "魚種の参考元で確認した釣法を、接続と基本動作に整理。道具の数値は各釣法記事の条件例です。",
+          "sources": [
+            "fish-hirame"
+          ],
+          "tips": [
+            "活きエサを弱らせず沈める。小さな前アタリだけで急に合わせず、食い込む引き込みを見ます。"
+          ]
+        }
+      ]
+    },
+    "34": {
+      "name": "マゴチ",
+      "summary": "小魚の泳がせでは海底近くを維持。船が動いて水深が変わるたび、底を取り直します。",
+      "methods": [
+        {
+          "profile": "livebait",
+          "scope": "direct",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "魚種の参考元で確認した釣法を、接続と基本動作に整理。道具の数値は各釣法記事の条件例です。",
+          "sources": [
+            "fish-magochi"
+          ],
+          "tips": [
+            "小魚の泳がせでは海底近くを維持。船が動いて水深が変わるたび、底を取り直します。"
+          ]
+        }
+      ]
+    },
+    "35": {
+      "name": "タチウオ",
+      "summary": "船のジギングの例。針外しは鋭い歯へ手を近付けず、リーダー切れへの対応は現場の指定に合わせます。",
+      "methods": [
+        {
+          "profile": "jig",
+          "scope": "direct",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "魚種の参考元で確認した釣法を、接続と基本動作に整理。道具の数値は各釣法記事の条件例です。",
+          "sources": [
+            "fish-tachiuo"
+          ],
+          "tips": [
+            "船のジギングの例。針外しは鋭い歯へ手を近付けず、リーダー切れへの対応は現場の指定に合わせます。"
+          ]
+        }
+      ]
+    },
+    "36": {
+      "name": "アオハタ",
+      "summary": "参考記事ではタイラバでの釣獲も紹介。底を取り続けて引きずるより、着底後に巻き始めます。",
+      "methods": [
+        {
+          "profile": "tairaba",
+          "scope": "direct",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "魚種の参考元で確認した釣法を、接続と基本動作に整理。道具の数値は各釣法記事の条件例です。",
+          "sources": [
+            "fish-aohata"
+          ],
+          "tips": [
+            "参考記事ではタイラバでの釣獲も紹介。底を取り続けて引きずるより、着底後に巻き始めます。"
+          ]
+        }
+      ]
+    },
+    "37": {
+      "name": "アカムツ",
+      "summary": "胴突き・片天ビンのエサ釣りで、ホタルイカやサバの切り身を使う例。下は胴突きの準備です。",
+      "methods": [
+        {
+          "profile": "deep",
+          "scope": "direct",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "魚種の参考元で確認した釣法を、接続と基本動作に整理。道具の数値は各釣法記事の条件例です。",
+          "sources": [
+            "fish-akamutsu"
+          ],
+          "tips": [
+            "胴突き・片天ビンのエサ釣りで、ホタルイカやサバの切り身を使う例。下は胴突きの準備です。"
+          ]
+        }
+      ]
+    },
+    "38": {
+      "name": "ハナダイ",
+      "summary": "ウイリーのシャクリ釣りと、活きエビの胴突き釣りが紹介されています。下はコマセ側の参考構造です。",
+      "methods": [
+        {
+          "profile": "komase",
+          "scope": "related",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "参考元は混獲・呼称・近い釣法の説明です。本種専用の号数・針寸法・釣果を裏付けるものではありません。",
+          "sources": [
+            "fish-hanadai"
+          ],
+          "tips": [
+            "ウイリーのシャクリ釣りと、活きエビの胴突き釣りが紹介されています。下はコマセ側の参考構造です。"
+          ]
+        }
+      ]
+    },
+    "39": {
+      "name": "ウマヅラハギ",
+      "summary": "紹介記事はカワハギ・マダイ釣りでの混獲例。下はカワハギ用の準備であり、本種専用の針寸法ではありません。",
+      "methods": [
+        {
+          "profile": "kawahagi",
+          "scope": "related",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "参考元は混獲・呼称・近い釣法の説明です。本種専用の号数・針寸法・釣果を裏付けるものではありません。",
+          "sources": [
+            "fish-umadurahagi"
+          ],
+          "tips": [
+            "紹介記事はカワハギ・マダイ釣りでの混獲例。下はカワハギ用の準備であり、本種専用の針寸法ではありません。"
+          ]
+        }
+      ]
+    },
+    "40": {
+      "name": "メジナ",
+      "summary": "寄せエサを使うウキフカセが基本の例。潮の流れに対してエサとウキを不自然に引っ張り過ぎないようにします。",
+      "methods": [
+        {
+          "profile": "float",
+          "scope": "direct",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "魚種の参考元で確認した釣法を、接続と基本動作に整理。道具の数値は各釣法記事の条件例です。",
+          "sources": [
+            "fish-mejina"
+          ],
+          "tips": [
+            "寄せエサを使うウキフカセが基本の例。潮の流れに対してエサとウキを不自然に引っ張り過ぎないようにします。"
+          ]
+        }
+      ]
+    },
+    "41": {
+      "name": "イラ",
+      "summary": "イラは、登録釣果の名前を手がかりに確認します。専用の針寸法や道具条件を確認できていないため、下記は関連する釣法の参考です。",
+      "methods": [
+        {
+          "profile": "bottom",
+          "scope": "related",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "参考元は混獲・呼称・近い釣法の説明です。本種専用の号数・針寸法・釣果を裏付けるものではありません。",
+          "sources": [],
+          "tips": [
+            "イラは、登録釣果の名前を手がかりに確認します。専用の針寸法や道具条件を確認できていないため、下記は関連する釣法の参考です。"
+          ]
+        }
+      ]
+    },
+    "42": {
+      "name": "スズキ",
+      "summary": "小魚型のルアーで大型を狙う例。港の岸釣りとボートでは、使える足場・距離・竿の長さを分けます。",
+      "methods": [
+        {
+          "profile": "casting",
+          "scope": "direct",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "魚種の参考元で確認した釣法を、接続と基本動作に整理。道具の数値は各釣法記事の条件例です。",
+          "sources": [
+            "fish-suzuki"
+          ],
+          "tips": [
+            "小魚型のルアーで大型を狙う例。港の岸釣りとボートでは、使える足場・距離・竿の長さを分けます。"
+          ]
+        }
+      ]
+    },
+    "43": {
+      "name": "クロダイ",
+      "summary": "複数の釣法がある魚。下はウキフカセの一例で、落とし込みやイカダの仕掛けではありません。",
+      "methods": [
+        {
+          "profile": "float",
+          "scope": "direct",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "魚種の参考元で確認した釣法を、接続と基本動作に整理。道具の数値は各釣法記事の条件例です。",
+          "sources": [
+            "fish-kurodai"
+          ],
+          "tips": [
+            "複数の釣法がある魚。下はウキフカセの一例で、落とし込みやイカダの仕掛けではありません。"
+          ]
+        }
+      ]
+    },
+    "44": {
+      "name": "メバル",
+      "summary": "下は船の胴突きでエビや小魚を使う例。岸の軽量ワームを使うメバリングとは別です。",
+      "methods": [
+        {
+          "profile": "bottom",
+          "scope": "direct",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "魚種の参考元で確認した釣法を、接続と基本動作に整理。道具の数値は各釣法記事の条件例です。",
+          "sources": [
+            "fish-mebaru"
+          ],
+          "tips": [
+            "下は船の胴突きでエビや小魚を使う例。岸の軽量ワームを使うメバリングとは別です。"
+          ]
+        }
+      ]
+    },
+    "45": {
+      "name": "カマス",
+      "summary": "小魚を食う性質に合わせてルアーを通す。下は基本の接続で、サビキの引っ掛け釣りとは分けます。",
+      "methods": [
+        {
+          "profile": "casting",
+          "scope": "direct",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "魚種の参考元で確認した釣法を、接続と基本動作に整理。道具の数値は各釣法記事の条件例です。",
+          "sources": [
+            "fish-kamasu"
+          ],
+          "tips": [
+            "小魚を食う性質に合わせてルアーを通す。下は基本の接続で、サビキの引っ掛け釣りとは分けます。"
+          ]
+        }
+      ]
+    },
+    "46": {
+      "name": "ケンサキイカ",
+      "summary": "下はイカメタルの例。関東の小型を狙うマルイカの多枝仕掛けと、道具・重さを共通化しません。",
+      "methods": [
+        {
+          "profile": "metal",
+          "scope": "direct",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "魚種の参考元で確認した釣法を、接続と基本動作に整理。道具の数値は各釣法記事の条件例です。",
+          "sources": [
+            "honda-kensaki"
+          ],
+          "tips": [
+            "下はイカメタルの例。関東の小型を狙うマルイカの多枝仕掛けと、道具・重さを共通化しません。"
+          ]
+        }
+      ]
+    },
+    "regional-shirogisu": {
+      "name": "シロギス",
+      "summary": "ボートでは砂地をゆっくりサビき、止める間を作る。頭上に振りかぶる投げ方はしません。",
+      "methods": [
+        {
+          "profile": "kisu",
+          "scope": "direct",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "魚種の参考元で確認した釣法を、接続と基本動作に整理。道具の数値は各釣法記事の条件例です。",
+          "sources": [
+            "fish-shirogisu"
+          ],
+          "tips": [
+            "ボートでは砂地をゆっくりサビき、止める間を作る。頭上に振りかぶる投げ方はしません。"
+          ]
+        }
+      ]
+    },
+    "regional-ishimochi": {
+      "name": "イシモチ",
+      "summary": "紹介する図鑑の具体例は岸の投げ釣り。船の専用寸法まで裏付けられないため、胴突きは関連構造の参考です。",
+      "methods": [
+        {
+          "profile": "bottom",
+          "scope": "related",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "参考元は混獲・呼称・近い釣法の説明です。本種専用の号数・針寸法・釣果を裏付けるものではありません。",
+          "sources": [
+            "fish-ishimochi"
+          ],
+          "tips": [
+            "紹介する図鑑の具体例は岸の投げ釣り。船の専用寸法まで裏付けられないため、胴突きは関連構造の参考です。"
+          ]
+        }
+      ]
+    },
+    "regional-gurukun": {
+      "name": "グルクン",
+      "summary": "サビキとコマセの帯を合わせる。上カゴ・下カゴで位置関係が変わり、図は下カゴ式の例です。",
+      "methods": [
+        {
+          "profile": "sabiki",
+          "scope": "direct",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "おきなわ釣王国の道具例と現地船の釣り方を参照。カゴ位置は製品と当日の指定に合わせます。",
+          "sources": [
+            "gurukun",
+            "gurukun-charter"
+          ],
+          "tips": [
+            "サビキとコマセの帯を合わせる。上カゴ・下カゴで位置関係が変わり、図は下カゴ式の例です。"
+          ],
+          "gear": [
+            [
+              "竿",
+              "記事例は1.8〜2.1m、30〜60号負荷の船竿。"
+            ],
+            [
+              "リール・道糸",
+              "記事例は小型カウンター付きとPE2号200m以上。"
+            ],
+            [
+              "サビキ・カゴ",
+              "グルクン用スキンサビキ、アミエビ、コマセカゴ。図は下カゴ式。"
+            ],
+            [
+              "オモリ",
+              "記事例は30〜60号。指定を船へ確認し、予備も用意。"
+            ],
+            [
+              "取り込み・手元道具",
+              "タモ、プライヤー、ラインカッター。取り込み前に置き場を決める。"
+            ]
+          ]
+        }
+      ]
+    },
+    "regional-taman": {
+      "name": "タマン",
+      "summary": "ハマフエフキの呼称。下は岸のブッコミの例で、サンゴ礁の船ルアーとは道具を分けます。",
+      "methods": [
+        {
+          "profile": "shorebottom",
+          "scope": "direct",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "魚種の参考元で確認した釣法を、接続と基本動作に整理。道具の数値は各釣法記事の条件例です。",
+          "sources": [
+            "fish-hamafuefuki"
+          ],
+          "tips": [
+            "ハマフエフキの呼称。下は岸のブッコミの例で、サンゴ礁の船ルアーとは道具を分けます。"
+          ]
+        }
+      ]
+    },
+    "regional-miibai": {
+      "name": "ミーバイ",
+      "summary": "複数のハタ類を含む呼称。マハタの泳がせを参考例にしますが、種・サイズが分からないまま号数を決めません。",
+      "methods": [
+        {
+          "profile": "livebait",
+          "scope": "related",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "参考元は混獲・呼称・近い釣法の説明です。本種専用の号数・針寸法・釣果を裏付けるものではありません。",
+          "sources": [],
+          "tips": [
+            "複数のハタ類を含む呼称。マハタの泳がせを参考例にしますが、種・サイズが分からないまま号数を決めません。"
+          ]
+        }
+      ]
+    },
+    "regional-akajin": {
+      "name": "アカジン",
+      "summary": "スジアラの沖縄名。船の泳がせでは根へ潜られることを想定し、道具・取り込み体制を合わせます。",
+      "methods": [
+        {
+          "profile": "livebait",
+          "scope": "direct",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "魚種の参考元で確認した釣法を、接続と基本動作に整理。道具の数値は各釣法記事の条件例です。",
+          "sources": [
+            "fish-sujiara"
+          ],
+          "tips": [
+            "スジアラの沖縄名。船の泳がせでは根へ潜られることを想定し、道具・取り込み体制を合わせます。"
+          ]
+        }
+      ]
+    },
+    "regional-gara": {
+      "name": "ガーラ",
+      "summary": "アジ類を含む地方名。参考は大型ロウニンアジのキャスティングで、小型メッキ用の道具とは別です。",
+      "methods": [
+        {
+          "profile": "casting",
+          "scope": "related",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "参考元は混獲・呼称・近い釣法の説明です。本種専用の号数・針寸法・釣果を裏付けるものではありません。",
+          "sources": [
+            "fish-rouninaji"
+          ],
+          "tips": [
+            "アジ類を含む地方名。参考は大型ロウニンアジのキャスティングで、小型メッキ用の道具とは別です。"
+          ]
+        }
+      ],
+      "caution": "大型魚・専門装備の対象です。小型魚用タックルの数値を流用せず、対応船・取り込み体制を確認してください。"
+    },
+    "regional-ojisan": {
+      "name": "オジサン",
+      "summary": "ボートではメタルジグで狙う例があります。オキナヒメジ等と混同されることもあるため、地方名や写真だけで同じ魚と決めません。",
+      "methods": [
+        {
+          "profile": "jig",
+          "scope": "direct",
+          "evidence": "魚種と釣法が明記されたヤマリア釣り百科を参照。道具の条件と岸・船の違いを分けて掲載。",
+          "sources": [
+            "yamaria-1"
+          ],
+          "tips": [
+            "ボートではメタルジグで狙う例があります。オキナヒメジ等と混同されることもあるため、地方名や写真だけで同じ魚と決めません。"
+          ]
+        }
+      ]
+    },
+    "regional-fuefuki": {
+      "name": "フエフキ類",
+      "summary": "複数種を含む呼称。参考はタマンの岸釣りで、すべてのフエフキ類に同じ号数・エサを当てはめません。",
+      "methods": [
+        {
+          "profile": "shorebottom",
+          "scope": "related",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "参考元は混獲・呼称・近い釣法の説明です。本種専用の号数・針寸法・釣果を裏付けるものではありません。",
+          "sources": [
+            "fish-hamafuefuki"
+          ],
+          "tips": [
+            "複数種を含む呼称。参考はタマンの岸釣りで、すべてのフエフキ類に同じ号数・エサを当てはめません。"
+          ]
+        }
+      ]
+    },
+    "regional-saba": {
+      "name": "サバ",
+      "summary": "マサバ・ゴマサバ等を含む呼称。下はサビキの一例で、魚種の同定や回遊時期を断定するものではありません。",
+      "methods": [
+        {
+          "profile": "sabiki",
+          "scope": "related",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "参考元は混獲・呼称・近い釣法の説明です。本種専用の号数・針寸法・釣果を裏付けるものではありません。",
+          "sources": [
+            "fish-masaba"
+          ],
+          "tips": [
+            "マサバ・ゴマサバ等を含む呼称。下はサビキの一例で、魚種の同定や回遊時期を断定するものではありません。"
+          ]
+        }
+      ]
+    },
+    "species-33a43ef89e": {
+      "name": "マハタ",
+      "summary": "魚の大きさに応じた泳がせ仕掛けを用意。ヒラメ仕掛けの軽いものから巨大魚用まで幅があり、一つに固定できません。",
+      "methods": [
+        {
+          "profile": "livebait",
+          "scope": "direct",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "魚種の参考元で確認した釣法を、接続と基本動作に整理。道具の数値は各釣法記事の条件例です。",
+          "sources": [
+            "fish-mahata"
+          ],
+          "tips": [
+            "魚の大きさに応じた泳がせ仕掛けを用意。ヒラメ仕掛けの軽いものから巨大魚用まで幅があり、一つに固定できません。"
+          ]
+        }
+      ]
+    },
+    "species-7493bac338": {
+      "name": "ソコイトヨリ",
+      "summary": "ソコイトヨリは、登録釣果の名前を手がかりに確認します。専用の針寸法や道具条件を確認できていないため、下記は関連する釣法の参考です。",
+      "methods": [
+        {
+          "profile": "tenbin",
+          "scope": "related",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "参考元は混獲・呼称・近い釣法の説明です。本種専用の号数・針寸法・釣果を裏付けるものではありません。",
+          "sources": [],
+          "tips": [
+            "ソコイトヨリは、登録釣果の名前を手がかりに確認します。専用の針寸法や道具条件を確認できていないため、下記は関連する釣法の参考です。"
+          ]
+        }
+      ]
+    },
+    "species-e0e78d64f8": {
+      "name": "キジハタ",
+      "summary": "確認記事は探り釣りのほかタイラバへの反応も紹介。下はタイラバの例で、穴釣りの仕掛けとは別です。",
+      "methods": [
+        {
+          "profile": "tairaba",
+          "scope": "direct",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "魚種の参考元で確認した釣法を、接続と基本動作に整理。道具の数値は各釣法記事の条件例です。",
+          "sources": [
+            "fish-kijihata"
+          ],
+          "tips": [
+            "確認記事は探り釣りのほかタイラバへの反応も紹介。下はタイラバの例で、穴釣りの仕掛けとは別です。"
+          ]
+        }
+      ]
+    },
+    "species-54e26d546a": {
+      "name": "ウッカリカサゴ",
+      "summary": "ウッカリカサゴは、登録釣果の名前を手がかりに確認します。専用の針寸法や道具条件を確認できていないため、下記は関連する釣法の参考です。",
+      "methods": [
+        {
+          "profile": "bottom",
+          "scope": "related",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "参考元は混獲・呼称・近い釣法の説明です。本種専用の号数・針寸法・釣果を裏付けるものではありません。",
+          "sources": [],
+          "tips": [
+            "ウッカリカサゴは、登録釣果の名前を手がかりに確認します。専用の針寸法や道具条件を確認できていないため、下記は関連する釣法の参考です。"
+          ]
+        }
+      ],
+      "caution": "棘や針先へ手を近付けず、タモ・プライヤーを準備。魚種を確かめてから扱います。"
+    },
+    "species-cfba75be0d": {
+      "name": "サゴシ",
+      "summary": "サワラの若魚の呼称。小型でも歯への注意と先端のライン点検は省きません。",
+      "methods": [
+        {
+          "profile": "casting",
+          "scope": "direct",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "魚種の参考元で確認した釣法を、接続と基本動作に整理。道具の数値は各釣法記事の条件例です。",
+          "sources": [
+            "fish-sawara"
+          ],
+          "tips": [
+            "サワラの若魚の呼称。小型でも歯への注意と先端のライン点検は省きません。"
+          ]
+        }
+      ]
+    },
+    "species-9a3ae21028": {
+      "name": "アラ",
+      "summary": "中深場の底付近を狙う船釣り。確認記事では少数針の胴突きや片天ビンを使うため、多針の深海仕掛けに固定しません。",
+      "methods": [
+        {
+          "profile": "deep",
+          "scope": "direct",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "魚種の参考元で確認した釣法を、接続と基本動作に整理。道具の数値は各釣法記事の条件例です。",
+          "sources": [
+            "fish-ara"
+          ],
+          "tips": [
+            "中深場の底付近を狙う船釣り。確認記事では少数針の胴突きや片天ビンを使うため、多針の深海仕掛けに固定しません。"
+          ],
+          "gear": [
+            [
+              "竿・リール",
+              "中深場で使う指定オモリに合う船竿とリール。"
+            ],
+            [
+              "道糸・先糸",
+              "水深に余裕のある糸巻量と対象サイズに合う強度。"
+            ],
+            [
+              "仕掛け",
+              "記事例は3〜4本針の胴突き、または片天ビン。下は胴突きの接続図。"
+            ],
+            [
+              "オモリ・エサ",
+              "船指定のオモリ、対象魚に合う身エサなど。"
+            ],
+            [
+              "取り込み・手元道具",
+              "タモ、プライヤー、ラインカッター。取り込み前に置き場を決める。"
+            ]
+          ]
+        }
+      ]
+    },
+    "species-c32c007b94": {
+      "name": "イネゴチ",
+      "summary": "イネゴチは、登録釣果の名前を手がかりに確認します。専用の針寸法や道具条件を確認できていないため、下記は関連する釣法の参考です。",
+      "methods": [
+        {
+          "profile": "livebait",
+          "scope": "related",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "参考元は混獲・呼称・近い釣法の説明です。本種専用の号数・針寸法・釣果を裏付けるものではありません。",
+          "sources": [],
+          "tips": [
+            "イネゴチは、登録釣果の名前を手がかりに確認します。専用の針寸法や道具条件を確認できていないため、下記は関連する釣法の参考です。"
+          ]
+        }
+      ]
+    },
+    "species-37dac69741": {
+      "name": "アヤメカサゴ",
+      "summary": "アヤメカサゴは、登録釣果の名前を手がかりに確認します。専用の針寸法や道具条件を確認できていないため、下記は関連する釣法の参考です。",
+      "methods": [
+        {
+          "profile": "tenbin",
+          "scope": "related",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "参考元は混獲・呼称・近い釣法の説明です。本種専用の号数・針寸法・釣果を裏付けるものではありません。",
+          "sources": [],
+          "tips": [
+            "アヤメカサゴは、登録釣果の名前を手がかりに確認します。専用の針寸法や道具条件を確認できていないため、下記は関連する釣法の参考です。"
+          ]
+        }
+      ],
+      "caution": "棘や針先へ手を近付けず、タモ・プライヤーを準備。魚種を確かめてから扱います。"
+    },
+    "species-60c33c4e6b": {
+      "name": "ムシガレイ",
+      "summary": "ムシガレイは、登録釣果の名前を手がかりに確認します。専用の針寸法や道具条件を確認できていないため、下記は関連する釣法の参考です。",
+      "methods": [
+        {
+          "profile": "tenbin",
+          "scope": "related",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "参考元は混獲・呼称・近い釣法の説明です。本種専用の号数・針寸法・釣果を裏付けるものではありません。",
+          "sources": [],
+          "tips": [
+            "ムシガレイは、登録釣果の名前を手がかりに確認します。専用の針寸法や道具条件を確認できていないため、下記は関連する釣法の参考です。"
+          ]
+        }
+      ]
+    },
+    "species-ed7d27230f": {
+      "name": "シロムツ",
+      "summary": "シロムツは、登録釣果の名前を手がかりに確認します。専用の針寸法や道具条件を確認できていないため、下記は関連する釣法の参考です。",
+      "methods": [
+        {
+          "profile": "bottom",
+          "scope": "related",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "参考元は混獲・呼称・近い釣法の説明です。本種専用の号数・針寸法・釣果を裏付けるものではありません。",
+          "sources": [],
+          "tips": [
+            "シロムツは、登録釣果の名前を手がかりに確認します。専用の針寸法や道具条件を確認できていないため、下記は関連する釣法の参考です。"
+          ]
+        }
+      ]
+    },
+    "species-c7ea313b25": {
+      "name": "ユメカサゴ",
+      "summary": "片天ビンと胴突きの両方が紹介されます。下は胴突きの例で、イカやサバの身エサを底付近へ見せます。",
+      "methods": [
+        {
+          "profile": "bottom",
+          "scope": "direct",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "魚種の参考元で確認した釣法を、接続と基本動作に整理。道具の数値は各釣法記事の条件例です。",
+          "sources": [
+            "fish-yumekasago"
+          ],
+          "tips": [
+            "片天ビンと胴突きの両方が紹介されます。下は胴突きの例で、イカやサバの身エサを底付近へ見せます。"
+          ]
+        }
+      ]
+    },
+    "species-a921a6101f": {
+      "name": "クラカケトラギス",
+      "summary": "クラカケトラギスは、登録釣果の名前を手がかりに確認します。専用の針寸法や道具条件を確認できていないため、下記は関連する釣法の参考です。",
+      "methods": [
+        {
+          "profile": "tenbin",
+          "scope": "related",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "参考元は混獲・呼称・近い釣法の説明です。本種専用の号数・針寸法・釣果を裏付けるものではありません。",
+          "sources": [
+            "fish-kurakaketoragisu"
+          ],
+          "tips": [
+            "クラカケトラギスは、登録釣果の名前を手がかりに確認します。専用の針寸法や道具条件を確認できていないため、下記は関連する釣法の参考です。"
+          ]
+        }
+      ]
+    },
+    "species-3738a316d0": {
+      "name": "キンメダイ",
+      "summary": "深海の多針仕掛けを使う専門船の釣り。投入順、十分な糸巻量、巻き上げの合図を事前に確認します。",
+      "methods": [
+        {
+          "profile": "deep",
+          "scope": "direct",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "魚種の参考元で確認した釣法を、接続と基本動作に整理。道具の数値は各釣法記事の条件例です。",
+          "sources": [
+            "fish-kinmedai"
+          ],
+          "tips": [
+            "深海の多針仕掛けを使う専門船の釣り。投入順、十分な糸巻量、巻き上げの合図を事前に確認します。"
+          ]
+        }
+      ]
+    },
+    "species-33f2b19705": {
+      "name": "メダイ",
+      "summary": "胴突きや片天ビンで狙う例があります。下はオキアミのコマセ釣り側の構造で、マダイ用をそのまま流用せず強度を見直します。",
+      "methods": [
+        {
+          "profile": "komase",
+          "scope": "direct",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "魚種の参考元で確認した釣法を、接続と基本動作に整理。道具の数値は各釣法記事の条件例です。",
+          "sources": [
+            "fish-medai"
+          ],
+          "tips": [
+            "胴突きや片天ビンで狙う例があります。下はオキアミのコマセ釣り側の構造で、マダイ用をそのまま流用せず強度を見直します。"
+          ]
+        }
+      ]
+    },
+    "species-4fef83314d": {
+      "name": "タマガシラ",
+      "summary": "タマガシラは、登録釣果の名前を手がかりに確認します。専用の針寸法や道具条件を確認できていないため、下記は関連する釣法の参考です。",
+      "methods": [
+        {
+          "profile": "tenbin",
+          "scope": "related",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "参考元は混獲・呼称・近い釣法の説明です。本種専用の号数・針寸法・釣果を裏付けるものではありません。",
+          "sources": [],
+          "tips": [
+            "タマガシラは、登録釣果の名前を手がかりに確認します。専用の針寸法や道具条件を確認できていないため、下記は関連する釣法の参考です。"
+          ]
+        }
+      ]
+    },
+    "species-133137adfd": {
+      "name": "カナガシラ",
+      "summary": "カナガシラは、登録釣果の名前を手がかりに確認します。専用の針寸法や道具条件を確認できていないため、下記は関連する釣法の参考です。",
+      "methods": [
+        {
+          "profile": "tenbin",
+          "scope": "related",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "参考元は混獲・呼称・近い釣法の説明です。本種専用の号数・針寸法・釣果を裏付けるものではありません。",
+          "sources": [
+            "fish-kanagashira"
+          ],
+          "tips": [
+            "カナガシラは、登録釣果の名前を手がかりに確認します。専用の針寸法や道具条件を確認できていないため、下記は関連する釣法の参考です。"
+          ]
+        }
+      ]
+    },
+    "species-b98df808ec": {
+      "name": "ギンメダイ",
+      "summary": "ギンメダイは、登録釣果の名前を手がかりに確認します。専用の針寸法や道具条件を確認できていないため、下記は関連する釣法の参考です。",
+      "methods": [
+        {
+          "profile": "bottom",
+          "scope": "related",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "参考元は混獲・呼称・近い釣法の説明です。本種専用の号数・針寸法・釣果を裏付けるものではありません。",
+          "sources": [],
+          "tips": [
+            "ギンメダイは、登録釣果の名前を手がかりに確認します。専用の針寸法や道具条件を確認できていないため、下記は関連する釣法の参考です。"
+          ]
+        }
+      ]
+    },
+    "species-9c083045b8": {
+      "name": "イトヒキアジ",
+      "summary": "イトヒキアジは、登録釣果の名前を手がかりに確認します。専用の針寸法や道具条件を確認できていないため、下記は関連する釣法の参考です。",
+      "methods": [
+        {
+          "profile": "casting",
+          "scope": "related",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "参考元は混獲・呼称・近い釣法の説明です。本種専用の号数・針寸法・釣果を裏付けるものではありません。",
+          "sources": [],
+          "tips": [
+            "イトヒキアジは、登録釣果の名前を手がかりに確認します。専用の針寸法や道具条件を確認できていないため、下記は関連する釣法の参考です。"
+          ]
+        }
+      ]
+    },
+    "species-149bd0b60b": {
+      "name": "アカヤガラ",
+      "summary": "底魚・青物釣りのゲストとして紹介。下は泳がせの基本形で、専用の釣果を約束するものではありません。",
+      "methods": [
+        {
+          "profile": "livebait",
+          "scope": "direct",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "魚種の参考元で確認した釣法を、接続と基本動作に整理。道具の数値は各釣法記事の条件例です。",
+          "sources": [
+            "fish-akayagara"
+          ],
+          "tips": [
+            "底魚・青物釣りのゲストとして紹介。下は泳がせの基本形で、専用の釣果を約束するものではありません。"
+          ]
+        }
+      ]
+    },
+    "species-0711ce801b": {
+      "name": "ワニゴチ",
+      "summary": "ワニゴチは、登録釣果の名前を手がかりに確認します。専用の針寸法や道具条件を確認できていないため、下記は関連する釣法の参考です。",
+      "methods": [
+        {
+          "profile": "livebait",
+          "scope": "related",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "参考元は混獲・呼称・近い釣法の説明です。本種専用の号数・針寸法・釣果を裏付けるものではありません。",
+          "sources": [],
+          "tips": [
+            "ワニゴチは、登録釣果の名前を手がかりに確認します。専用の針寸法や道具条件を確認できていないため、下記は関連する釣法の参考です。"
+          ]
+        }
+      ]
+    },
+    "species-a0b2f130a0": {
+      "name": "クエ",
+      "summary": "確認記事は船の1本針泳がせも紹介。巨大魚は専用装備を要し、気軽な初心者釣りとしては扱いません。",
+      "methods": [
+        {
+          "profile": "livebait",
+          "scope": "direct",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "魚種の参考元で確認した釣法を、接続と基本動作に整理。道具の数値は各釣法記事の条件例です。",
+          "sources": [
+            "fish-kue"
+          ],
+          "tips": [
+            "確認記事は船の1本針泳がせも紹介。巨大魚は専用装備を要し、気軽な初心者釣りとしては扱いません。"
+          ]
+        }
+      ],
+      "caution": "大型魚・専門装備の対象です。小型魚用タックルの数値を流用せず、対応船・取り込み体制を確認してください。"
+    },
+    "species-78c5850e34": {
+      "name": "ギス",
+      "summary": "ギスは、登録釣果の名前を手がかりに確認します。専用の針寸法や道具条件を確認できていないため、下記は関連する釣法の参考です。",
+      "methods": [
+        {
+          "profile": "deep",
+          "scope": "related",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "参考元は混獲・呼称・近い釣法の説明です。本種専用の号数・針寸法・釣果を裏付けるものではありません。",
+          "sources": [],
+          "tips": [
+            "ギスは、登録釣果の名前を手がかりに確認します。専用の針寸法や道具条件を確認できていないため、下記は関連する釣法の参考です。"
+          ]
+        }
+      ]
+    },
+    "species-e08f8e1cb2": {
+      "name": "ホウキハタ",
+      "summary": "ホウキハタは、登録釣果の名前を手がかりに確認します。専用の針寸法や道具条件を確認できていないため、下記は関連する釣法の参考です。",
+      "methods": [
+        {
+          "profile": "livebait",
+          "scope": "related",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "参考元は混獲・呼称・近い釣法の説明です。本種専用の号数・針寸法・釣果を裏付けるものではありません。",
+          "sources": [],
+          "tips": [
+            "ホウキハタは、登録釣果の名前を手がかりに確認します。専用の針寸法や道具条件を確認できていないため、下記は関連する釣法の参考です。"
+          ]
+        }
+      ]
+    },
+    "species-fc047e50ac": {
+      "name": "シマアジ",
+      "summary": "船では片天ビンと寄せエサカゴを使う例。オキアミと魚皮の疑似針で仕掛けの違いがあるため、当日の案内に合わせます。",
+      "methods": [
+        {
+          "profile": "komase",
+          "scope": "direct",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "魚種の参考元で確認した釣法を、接続と基本動作に整理。道具の数値は各釣法記事の条件例です。",
+          "sources": [
+            "fish-shimaaji"
+          ],
+          "tips": [
+            "船では片天ビンと寄せエサカゴを使う例。オキアミと魚皮の疑似針で仕掛けの違いがあるため、当日の案内に合わせます。"
+          ]
+        }
+      ]
+    },
+    "species-529b1aa53d": {
+      "name": "ウツボ",
+      "summary": "噛みつきと仕掛けへの絡みを想定し、素手で扱わない。積極的に狙う仕様ではなく混獲時の準備を示します。",
+      "methods": [
+        {
+          "profile": "handling",
+          "scope": "unverified",
+          "scopeLabel": "専用仕掛けの案内を保留",
+          "evidence": "資料が不足する魚、扱いに注意が必要な魚、採捕規制のある魚は、専用仕掛けを示さず確認事項を掲載します。",
+          "sources": [
+            "fish-utsubo"
+          ],
+          "tips": [
+            "噛みつきと仕掛けへの絡みを想定し、素手で扱わない。積極的に狙う仕様ではなく混獲時の準備を示します。"
+          ]
+        }
+      ],
+      "caution": "食用・無毒との判断はしません。素手で口や棘をつかまず、不明な魚は経験者と確認します。"
+    },
+    "species-03fa62be33": {
+      "name": "オキナヒメジ",
+      "summary": "オキナヒメジは、登録釣果の名前を手がかりに確認します。専用の針寸法や道具条件を確認できていないため、下記は関連する釣法の参考です。",
+      "methods": [
+        {
+          "profile": "tenbin",
+          "scope": "related",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "参考元は混獲・呼称・近い釣法の説明です。本種専用の号数・針寸法・釣果を裏付けるものではありません。",
+          "sources": [],
+          "tips": [
+            "オキナヒメジは、登録釣果の名前を手がかりに確認します。専用の針寸法や道具条件を確認できていないため、下記は関連する釣法の参考です。"
+          ]
+        }
+      ]
+    },
+    "species-ce2d5e226a": {
+      "name": "サクラダイ",
+      "summary": "紹介記事では小アジ用サビキやテンビンを使う例。小さな口に対して針・エサを大きくし過ぎないことが要点です。",
+      "methods": [
+        {
+          "profile": "komase",
+          "scope": "related",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "参考元は混獲・呼称・近い釣法の説明です。本種専用の号数・針寸法・釣果を裏付けるものではありません。",
+          "sources": [
+            "fish-sakuradai"
+          ],
+          "tips": [
+            "紹介記事では小アジ用サビキやテンビンを使う例。小さな口に対して針・エサを大きくし過ぎないことが要点です。"
+          ]
+        }
+      ]
+    },
+    "species-997ab06bc7": {
+      "name": "シロサバフグ",
+      "summary": "フグ類は外見の似た魚が多く、食用判断はこのガイドの対象外。自分で処理せず、針外しも噛みつきに注意します。",
+      "methods": [
+        {
+          "profile": "handling",
+          "scope": "unverified",
+          "scopeLabel": "専用仕掛けの案内を保留",
+          "evidence": "資料が不足する魚、扱いに注意が必要な魚、採捕規制のある魚は、専用仕掛けを示さず確認事項を掲載します。",
+          "sources": [
+            "fugu-safety"
+          ],
+          "tips": [
+            "フグ類は外見の似た魚が多く、食用判断はこのガイドの対象外。自分で処理せず、針外しも噛みつきに注意します。"
+          ]
+        }
+      ],
+      "caution": "食用・無毒との判断はしません。素手で口や棘をつかまず、不明な魚は経験者と確認します。"
+    },
+    "species-aba43d6bbf": {
+      "name": "カガミダイ",
+      "summary": "カガミダイは、登録釣果の名前を手がかりに確認します。専用の針寸法や道具条件を確認できていないため、下記は関連する釣法の参考です。",
+      "methods": [
+        {
+          "profile": "deep",
+          "scope": "related",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "参考元は混獲・呼称・近い釣法の説明です。本種専用の号数・針寸法・釣果を裏付けるものではありません。",
+          "sources": [],
+          "tips": [
+            "カガミダイは、登録釣果の名前を手がかりに確認します。専用の針寸法や道具条件を確認できていないため、下記は関連する釣法の参考です。"
+          ]
+        }
+      ]
+    },
+    "species-a04ce6d775": {
+      "name": "シリヤケイカ",
+      "summary": "岸ではエギや胴突き、船では中オモリ式の例があります。下はエギ直結の基本形で、中オモリ式の接続図ではありません。",
+      "methods": [
+        {
+          "profile": "egi",
+          "scope": "direct",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "魚種の参考元で確認した釣法を、接続と基本動作に整理。道具の数値は各釣法記事の条件例です。",
+          "sources": [
+            "fish-shiriyakeika"
+          ],
+          "tips": [
+            "岸ではエギや胴突き、船では中オモリ式の例があります。下はエギ直結の基本形で、中オモリ式の接続図ではありません。"
+          ]
+        }
+      ]
+    },
+    "species-031f8c4016": {
+      "name": "アコウダイ",
+      "summary": "深海の長い多針仕掛けを順に投入する釣り。糸巻量や重いオモリを扱う体制を専門船と合わせて準備します。",
+      "methods": [
+        {
+          "profile": "deep",
+          "scope": "direct",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "魚種の参考元で確認した釣法を、接続と基本動作に整理。道具の数値は各釣法記事の条件例です。",
+          "sources": [
+            "fish-akoudai"
+          ],
+          "tips": [
+            "深海の長い多針仕掛けを順に投入する釣り。糸巻量や重いオモリを扱う体制を専門船と合わせて準備します。"
+          ]
+        }
+      ]
+    },
+    "species-0bda82758d": {
+      "name": "メイチダイ",
+      "summary": "メイチダイは、登録釣果の名前を手がかりに確認します。専用の針寸法や道具条件を確認できていないため、下記は関連する釣法の参考です。",
+      "methods": [
+        {
+          "profile": "bottom",
+          "scope": "related",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "参考元は混獲・呼称・近い釣法の説明です。本種専用の号数・針寸法・釣果を裏付けるものではありません。",
+          "sources": [],
+          "tips": [
+            "メイチダイは、登録釣果の名前を手がかりに確認します。専用の針寸法や道具条件を確認できていないため、下記は関連する釣法の参考です。"
+          ]
+        }
+      ]
+    },
+    "species-1e66a26d6a": {
+      "name": "ウメイロ",
+      "summary": "吹き流しやスキン・ウイリー仕掛けで、アミエビの寄せエサとオキアミを使う例。付けエサを群れの層へ合わせます。",
+      "methods": [
+        {
+          "profile": "komase",
+          "scope": "direct",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "魚種の参考元で確認した釣法を、接続と基本動作に整理。道具の数値は各釣法記事の条件例です。",
+          "sources": [
+            "fish-umeiro"
+          ],
+          "tips": [
+            "吹き流しやスキン・ウイリー仕掛けで、アミエビの寄せエサとオキアミを使う例。付けエサを群れの層へ合わせます。"
+          ]
+        }
+      ]
+    },
+    "species-90ddf0f387": {
+      "name": "レンコダイ",
+      "summary": "レンコダイは、登録釣果の名前を手がかりに確認します。専用の針寸法や道具条件を確認できていないため、下記は関連する釣法の参考です。",
+      "methods": [
+        {
+          "profile": "tenbin",
+          "scope": "related",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "参考元は混獲・呼称・近い釣法の説明です。本種専用の号数・針寸法・釣果を裏付けるものではありません。",
+          "sources": [],
+          "tips": [
+            "レンコダイは、登録釣果の名前を手がかりに確認します。専用の針寸法や道具条件を確認できていないため、下記は関連する釣法の参考です。"
+          ]
+        }
+      ]
+    },
+    "species-2016ee4598": {
+      "name": "イシガキダイ",
+      "summary": "貝やウニなどを使う磯の底物釣りが紹介されています。下は捨てオモリの構造例で、太い糸・専用竿の要否を現場で確認します。",
+      "methods": [
+        {
+          "profile": "shorebottom",
+          "scope": "direct",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "魚種の参考元で確認した釣法を、接続と基本動作に整理。道具の数値は各釣法記事の条件例です。",
+          "sources": [
+            "fish-ishigakidai"
+          ],
+          "tips": [
+            "貝やウニなどを使う磯の底物釣りが紹介されています。下は捨てオモリの構造例で、太い糸・専用竿の要否を現場で確認します。"
+          ]
+        }
+      ]
+    },
+    "species-421f7f5aec": {
+      "name": "アイブリ",
+      "summary": "アイブリは、登録釣果の名前を手がかりに確認します。専用の針寸法や道具条件を確認できていないため、下記は関連する釣法の参考です。",
+      "methods": [
+        {
+          "profile": "casting",
+          "scope": "related",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "参考元は混獲・呼称・近い釣法の説明です。本種専用の号数・針寸法・釣果を裏付けるものではありません。",
+          "sources": [],
+          "tips": [
+            "アイブリは、登録釣果の名前を手がかりに確認します。専用の針寸法や道具条件を確認できていないため、下記は関連する釣法の参考です。"
+          ]
+        }
+      ]
+    },
+    "species-759dcc8df2": {
+      "name": "スマ",
+      "summary": "カツオ類の釣りに混じる例が多く、ルアーでも釣れる魚。単独の群れが常にいると考えず、その時の回遊情報を確認します。",
+      "methods": [
+        {
+          "profile": "casting",
+          "scope": "direct",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "魚種の参考元で確認した釣法を、接続と基本動作に整理。道具の数値は各釣法記事の条件例です。",
+          "sources": [
+            "fish-suma"
+          ],
+          "tips": [
+            "カツオ類の釣りに混じる例が多く、ルアーでも釣れる魚。単独の群れが常にいると考えず、その時の回遊情報を確認します。"
+          ]
+        }
+      ]
+    },
+    "species-fe569ce9fb": {
+      "name": "ヒレコダイ",
+      "summary": "ヒレコダイは、登録釣果の名前を手がかりに確認します。専用の針寸法や道具条件を確認できていないため、下記は関連する釣法の参考です。",
+      "methods": [
+        {
+          "profile": "tenbin",
+          "scope": "related",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "参考元は混獲・呼称・近い釣法の説明です。本種専用の号数・針寸法・釣果を裏付けるものではありません。",
+          "sources": [],
+          "tips": [
+            "ヒレコダイは、登録釣果の名前を手がかりに確認します。専用の針寸法や道具条件を確認できていないため、下記は関連する釣法の参考です。"
+          ]
+        }
+      ]
+    },
+    "species-7581cd89e4": {
+      "name": "ホシザメ",
+      "summary": "ホシザメは、登録釣果の名前を手がかりに確認します。専用の針寸法や道具条件を確認できていないため、下記は関連する釣法の参考です。",
+      "methods": [
+        {
+          "profile": "handling",
+          "scope": "unverified",
+          "scopeLabel": "専用仕掛けの案内を保留",
+          "evidence": "資料が不足する魚、扱いに注意が必要な魚、採捕規制のある魚は、専用仕掛けを示さず確認事項を掲載します。",
+          "sources": [],
+          "tips": [
+            "ホシザメは、登録釣果の名前を手がかりに確認します。専用の針寸法や道具条件を確認できていないため、下記は関連する釣法の参考です。"
+          ]
+        }
+      ],
+      "caution": "食用・無毒との判断はしません。素手で口や棘をつかまず、不明な魚は経験者と確認します。"
+    },
+    "species-b3b1d212dc": {
+      "name": "キビレ",
+      "summary": "キビレは、登録釣果の名前を手がかりに確認します。専用の針寸法や道具条件を確認できていないため、下記は関連する釣法の参考です。",
+      "methods": [
+        {
+          "profile": "float",
+          "scope": "related",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "参考元は混獲・呼称・近い釣法の説明です。本種専用の号数・針寸法・釣果を裏付けるものではありません。",
+          "sources": [],
+          "tips": [
+            "キビレは、登録釣果の名前を手がかりに確認します。専用の針寸法や道具条件を確認できていないため、下記は関連する釣法の参考です。"
+          ]
+        }
+      ]
+    },
+    "species-30ee1d1c2d": {
+      "name": "ダツ",
+      "summary": "鋭い口先を持つ魚。釣り上げた魚やルアーを人へ向けず、取り込みと針外しの位置を確保します。",
+      "methods": [
+        {
+          "profile": "handling",
+          "scope": "unverified",
+          "scopeLabel": "専用仕掛けの案内を保留",
+          "evidence": "資料が不足する魚、扱いに注意が必要な魚、採捕規制のある魚は、専用仕掛けを示さず確認事項を掲載します。",
+          "sources": [
+            "fish-datsu"
+          ],
+          "tips": [
+            "鋭い口先を持つ魚。釣り上げた魚やルアーを人へ向けず、取り込みと針外しの位置を確保します。"
+          ]
+        }
+      ]
+    },
+    "species-07c9cdad7b": {
+      "name": "タカベ",
+      "summary": "ウキフカセやサビキで狙う例。下はサビキの準備で、群れのいる層へコマセと針を合わせます。",
+      "methods": [
+        {
+          "profile": "sabiki",
+          "scope": "direct",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "魚種の参考元で確認した釣法を、接続と基本動作に整理。道具の数値は各釣法記事の条件例です。",
+          "sources": [
+            "fish-takabe"
+          ],
+          "tips": [
+            "ウキフカセやサビキで狙う例。下はサビキの準備で、群れのいる層へコマセと針を合わせます。"
+          ]
+        }
+      ]
+    },
+    "species-c975006019": {
+      "name": "トゴットメバル",
+      "summary": "トゴットメバルは、登録釣果の名前を手がかりに確認します。専用の針寸法や道具条件を確認できていないため、下記は関連する釣法の参考です。",
+      "methods": [
+        {
+          "profile": "bottom",
+          "scope": "related",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "参考元は混獲・呼称・近い釣法の説明です。本種専用の号数・針寸法・釣果を裏付けるものではありません。",
+          "sources": [],
+          "tips": [
+            "トゴットメバルは、登録釣果の名前を手がかりに確認します。専用の針寸法や道具条件を確認できていないため、下記は関連する釣法の参考です。"
+          ]
+        }
+      ]
+    },
+    "species-a742296d61": {
+      "name": "ニベ",
+      "summary": "紹介記事は岸からの胴突き投げ釣りと虫エサの例。岸用の釣法として扱い、船の底釣りと混同しません。",
+      "methods": [
+        {
+          "profile": "shorebottom",
+          "scope": "direct",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "魚種の参考元で確認した釣法を、接続と基本動作に整理。道具の数値は各釣法記事の条件例です。",
+          "sources": [
+            "fish-nibe"
+          ],
+          "tips": [
+            "紹介記事は岸からの胴突き投げ釣りと虫エサの例。岸用の釣法として扱い、船の底釣りと混同しません。"
+          ]
+        }
+      ]
+    },
+    "species-60fb6b2e3f": {
+      "name": "クロマグロ",
+      "summary": "採捕制限がある魚。出漁直前に水産庁の最新情報を確認し、過去の記事だけで釣行可否を決めません。",
+      "methods": [
+        {
+          "profile": "handling",
+          "scope": "unverified",
+          "scopeLabel": "採捕規制と釣行前の確認",
+          "evidence": "資料が不足する魚、扱いに注意が必要な魚、採捕規制のある魚は、専用仕掛けを示さず確認事項を掲載します。",
+          "sources": [
+            "maguro-rules",
+            "fish-kuromaguro"
+          ],
+          "tips": [
+            "採捕制限がある魚。出漁直前に水産庁の最新情報を確認し、過去の記事だけで釣行可否を決めません。"
+          ]
+        }
+      ],
+      "caution": "クロマグロには採捕規制があります。釣行直前に水産庁の最新公表を確認。ここでは釣行可能との判断や専用仕掛けの推奨はしません。"
+    },
+    "species-ba18249cdb": {
+      "name": "マトウダイ",
+      "summary": "ヒラメの泳がせ釣りのゲストとして紹介されます。下はヒラメの仕掛けの参考で、専用の釣り場や寸法の裏付けではありません。",
+      "methods": [
+        {
+          "profile": "livebait",
+          "scope": "related",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "魚種の参考元で確認した釣法を、接続と基本動作に整理。道具の数値は各釣法記事の条件例です。",
+          "sources": [
+            "fish-matoudai"
+          ],
+          "tips": [
+            "ヒラメの泳がせ釣りのゲストとして紹介されます。下はヒラメの仕掛けの参考で、専用の釣り場や寸法の裏付けではありません。"
+          ]
+        }
+      ]
+    },
+    "species-0a6fe69233": {
+      "name": "イシダイ",
+      "summary": "磯の底物釣り。太い道糸やワイヤーのハリスなどを使う専門的な釣りで、図の糸の見た目がナイロンの指定を意味するわけではありません。",
+      "methods": [
+        {
+          "profile": "shorebottom",
+          "scope": "direct",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "魚種の参考元で確認した釣法を、接続と基本動作に整理。道具の数値は各釣法記事の条件例です。",
+          "sources": [
+            "fish-ishidai"
+          ],
+          "tips": [
+            "磯の底物釣り。太い道糸やワイヤーのハリスなどを使う専門的な釣りで、図の糸の見た目がナイロンの指定を意味するわけではありません。"
+          ]
+        }
+      ]
+    },
+    "species-cbf00744c3": {
+      "name": "ミシマオコゼ",
+      "summary": "ミシマオコゼは、登録釣果の名前を手がかりに確認します。専用の針寸法や道具条件を確認できていないため、下記は関連する釣法の参考です。",
+      "methods": [
+        {
+          "profile": "bottom",
+          "scope": "related",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "参考元は混獲・呼称・近い釣法の説明です。本種専用の号数・針寸法・釣果を裏付けるものではありません。",
+          "sources": [],
+          "tips": [
+            "ミシマオコゼは、登録釣果の名前を手がかりに確認します。専用の針寸法や道具条件を確認できていないため、下記は関連する釣法の参考です。"
+          ]
+        }
+      ],
+      "caution": "棘や針先へ手を近付けず、タモ・プライヤーを準備。魚種を確かめてから扱います。"
+    },
+    "species-ef218f0e53": {
+      "name": "ヒラソウダ",
+      "summary": "回遊を狙うルアーやカゴ釣りの対象。下はルアーの接続例で、マルソウダと見分ける情報も別に確認します。",
+      "methods": [
+        {
+          "profile": "casting",
+          "scope": "direct",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "魚種の参考元で確認した釣法を、接続と基本動作に整理。道具の数値は各釣法記事の条件例です。",
+          "sources": [
+            "fish-hirasouda"
+          ],
+          "tips": [
+            "回遊を狙うルアーやカゴ釣りの対象。下はルアーの接続例で、マルソウダと見分ける情報も別に確認します。"
+          ]
+        }
+      ]
+    },
+    "species-a37b408891": {
+      "name": "ダイナンウミヘビ",
+      "summary": "ダイナンウミヘビは、登録釣果の名前を手がかりに確認します。専用の針寸法や道具条件を確認できていないため、下記は関連する釣法の参考です。",
+      "methods": [
+        {
+          "profile": "handling",
+          "scope": "unverified",
+          "scopeLabel": "専用仕掛けの案内を保留",
+          "evidence": "資料が不足する魚、扱いに注意が必要な魚、採捕規制のある魚は、専用仕掛けを示さず確認事項を掲載します。",
+          "sources": [],
+          "tips": [
+            "ダイナンウミヘビは、登録釣果の名前を手がかりに確認します。専用の針寸法や道具条件を確認できていないため、下記は関連する釣法の参考です。"
+          ]
+        }
+      ],
+      "caution": "食用・無毒との判断はしません。素手で口や棘をつかまず、不明な魚は経験者と確認します。"
+    },
+    "species-2e280943bc": {
+      "name": "クロシビカマス",
+      "summary": "深場の胴突きで混じる魚。歯でハリスを切られるため、先端補強を含めた仕掛けは船へ確認します。",
+      "methods": [
+        {
+          "profile": "deep",
+          "scope": "direct",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "魚種の参考元で確認した釣法を、接続と基本動作に整理。道具の数値は各釣法記事の条件例です。",
+          "sources": [
+            "fish-kuroshibikamasu"
+          ],
+          "tips": [
+            "深場の胴突きで混じる魚。歯でハリスを切られるため、先端補強を含めた仕掛けは船へ確認します。"
+          ]
+        }
+      ]
+    },
+    "species-ea418d43e6": {
+      "name": "アカエソ",
+      "summary": "確認記事は小型ジグやワームへの反応を紹介。下のジギングの操作を参考にしつつ、大型青物用の重量・糸を標準にしません。",
+      "methods": [
+        {
+          "profile": "jig",
+          "scope": "direct",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "魚種の参考元で確認した釣法を、接続と基本動作に整理。道具の数値は各釣法記事の条件例です。",
+          "sources": [
+            "fish-akaeso"
+          ],
+          "tips": [
+            "確認記事は小型ジグやワームへの反応を紹介。下のジギングの操作を参考にしつつ、大型青物用の重量・糸を標準にしません。"
+          ]
+        }
+      ]
+    },
+    "species-d8a5cce9b3": {
+      "name": "マルアジ",
+      "summary": "船ではコマセやサビキで狙う例。マアジとの違いは写真も見て確認し、名前だけで識別しません。",
+      "methods": [
+        {
+          "profile": "sabiki",
+          "scope": "direct",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "魚種の参考元で確認した釣法を、接続と基本動作に整理。道具の数値は各釣法記事の条件例です。",
+          "sources": [
+            "fish-maruaji"
+          ],
+          "tips": [
+            "船ではコマセやサビキで狙う例。マアジとの違いは写真も見て確認し、名前だけで識別しません。"
+          ]
+        }
+      ]
+    },
+    "species-e3e9a2b7ac": {
+      "name": "コショウダイ",
+      "summary": "紹介記事には岸のウキ釣りや投げ釣りの例があります。下は岸のウキフカセの接続例で、船用の胴突きではありません。",
+      "methods": [
+        {
+          "profile": "float",
+          "scope": "direct",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "魚種の参考元で確認した釣法を、接続と基本動作に整理。道具の数値は各釣法記事の条件例です。",
+          "sources": [
+            "fish-kosyoudai"
+          ],
+          "tips": [
+            "紹介記事には岸のウキ釣りや投げ釣りの例があります。下は岸のウキフカセの接続例で、船用の胴突きではありません。"
+          ]
+        }
+      ]
+    },
+    "species-0ee81b8cff": {
+      "name": "コブダイ",
+      "summary": "カンダイとも呼ばれる魚。貝・甲殻類を使う岸の釣りが紹介され、太い道具と回収経路の確保が重要です。",
+      "methods": [
+        {
+          "profile": "shorebottom",
+          "scope": "direct",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "魚種の参考元で確認した釣法を、接続と基本動作に整理。道具の数値は各釣法記事の条件例です。",
+          "sources": [
+            "honda-kandai-feature"
+          ],
+          "tips": [
+            "カンダイとも呼ばれる魚。貝・甲殻類を使う岸の釣りが紹介され、太い道具と回収経路の確保が重要です。"
+          ]
+        }
+      ]
+    },
+    "species-482da9a41e": {
+      "name": "ヒメジ",
+      "summary": "ヒメジは、登録釣果の名前を手がかりに確認します。専用の針寸法や道具条件を確認できていないため、下記は関連する釣法の参考です。",
+      "methods": [
+        {
+          "profile": "tenbin",
+          "scope": "related",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "参考元は混獲・呼称・近い釣法の説明です。本種専用の号数・針寸法・釣果を裏付けるものではありません。",
+          "sources": [
+            "fish-himeji"
+          ],
+          "tips": [
+            "ヒメジは、登録釣果の名前を手がかりに確認します。専用の針寸法や道具条件を確認できていないため、下記は関連する釣法の参考です。"
+          ]
+        }
+      ]
+    },
+    "species-516374a89c": {
+      "name": "シマガツオ",
+      "summary": "船の中深場で胴突きやディープジギングの対象。下は胴突きの準備で、引きの強さに対応した道具を確認します。",
+      "methods": [
+        {
+          "profile": "deep",
+          "scope": "direct",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "魚種の参考元で確認した釣法を、接続と基本動作に整理。道具の数値は各釣法記事の条件例です。",
+          "sources": [
+            "fish-shimagatsuo"
+          ],
+          "tips": [
+            "船の中深場で胴突きやディープジギングの対象。下は胴突きの準備で、引きの強さに対応した道具を確認します。"
+          ]
+        }
+      ]
+    },
+    "species-3f46f17ef0": {
+      "name": "クログチ",
+      "summary": "専用の胴突きと切り身エサで底付近を狙う船釣り。エサを細身にし、回転による枝糸のヨレを抑えます。",
+      "methods": [
+        {
+          "profile": "bottom",
+          "scope": "direct",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "魚種の参考元で確認した釣法を、接続と基本動作に整理。道具の数値は各釣法記事の条件例です。",
+          "sources": [
+            "kuroguchi"
+          ],
+          "tips": [
+            "専用の胴突きと切り身エサで底付近を狙う船釣り。エサを細身にし、回転による枝糸のヨレを抑えます。"
+          ],
+          "gear": [
+            [
+              "竿・リール",
+              "記事例は80号負荷の船竿と電動。深場用の適合を確認。"
+            ],
+            [
+              "道糸",
+              "記事例はPE2号300m以上が巻けるもの。"
+            ],
+            [
+              "仕掛け・オモリ",
+              "専用胴突き2〜4本針。80号指定が多いとの記事例で、当日の指定を優先。"
+            ],
+            [
+              "エサ",
+              "サバの切り身やイカ短冊。細身にして回転を抑える。"
+            ],
+            [
+              "取り込み・手元道具",
+              "タモ、プライヤー、ラインカッター。取り込み前に置き場を決める。"
+            ]
+          ]
+        }
+      ]
+    },
+    "species-6e90ab73be": {
+      "name": "カタクチイワシ",
+      "summary": "回遊があればサビキで狙える魚。下のカゴ式と、針へ直接アミを付けるトリック仕掛けは別です。",
+      "methods": [
+        {
+          "profile": "sabiki",
+          "scope": "direct",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "魚種の参考元で確認した釣法を、接続と基本動作に整理。道具の数値は各釣法記事の条件例です。",
+          "sources": [
+            "fish-katakuchiiwashi"
+          ],
+          "tips": [
+            "回遊があればサビキで狙える魚。下のカゴ式と、針へ直接アミを付けるトリック仕掛けは別です。"
+          ]
+        }
+      ]
+    },
+    "species-a9f38f620f": {
+      "name": "クルマダイ",
+      "summary": "クルマダイは、登録釣果の名前を手がかりに確認します。専用の針寸法や道具条件を確認できていないため、下記は関連する釣法の参考です。",
+      "methods": [
+        {
+          "profile": "bottom",
+          "scope": "related",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "参考元は混獲・呼称・近い釣法の説明です。本種専用の号数・針寸法・釣果を裏付けるものではありません。",
+          "sources": [],
+          "tips": [
+            "クルマダイは、登録釣果の名前を手がかりに確認します。専用の針寸法や道具条件を確認できていないため、下記は関連する釣法の参考です。"
+          ]
+        }
+      ]
+    },
+    "species-1110dd49e7": {
+      "name": "テンス",
+      "summary": "テンスは、登録釣果の名前を手がかりに確認します。専用の針寸法や道具条件を確認できていないため、下記は関連する釣法の参考です。",
+      "methods": [
+        {
+          "profile": "bottom",
+          "scope": "related",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "参考元は混獲・呼称・近い釣法の説明です。本種専用の号数・針寸法・釣果を裏付けるものではありません。",
+          "sources": [],
+          "tips": [
+            "テンスは、登録釣果の名前を手がかりに確認します。専用の針寸法や道具条件を確認できていないため、下記は関連する釣法の参考です。"
+          ]
+        }
+      ]
+    },
+    "species-a6ddc45ed5": {
+      "name": "ワカシ",
+      "summary": "ブリの小型段階。成魚のジギング用重量・太さをそのまま当てはめず、小魚と魚体に合わせます。",
+      "methods": [
+        {
+          "profile": "jig",
+          "scope": "direct",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "魚種の参考元で確認した釣法を、接続と基本動作に整理。道具の数値は各釣法記事の条件例です。",
+          "sources": [
+            "fish-buri"
+          ],
+          "tips": [
+            "ブリの小型段階。成魚のジギング用重量・太さをそのまま当てはめず、小魚と魚体に合わせます。"
+          ]
+        }
+      ]
+    },
+    "species-c0e99f138a": {
+      "name": "ハガツオ",
+      "summary": "船のルアー・泳がせ対象。記事のジギング例はPE3号前後、リーダー30〜60lb、ジグ100〜200gで、水深や対象に合わせて変更します。",
+      "methods": [
+        {
+          "profile": "jig",
+          "scope": "direct",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "魚種の参考元で確認した釣法を、接続と基本動作に整理。道具の数値は各釣法記事の条件例です。",
+          "sources": [
+            "fish-hagatsuo"
+          ],
+          "tips": [
+            "船のルアー・泳がせ対象。記事のジギング例はPE3号前後、リーダー30〜60lb、ジグ100〜200gで、水深や対象に合わせて変更します。"
+          ],
+          "gear": [
+            [
+              "竿・リール",
+              "記事例は青物用スピニングまたは両軸。ジグの適合重量を確認。"
+            ],
+            [
+              "道糸・リーダー",
+              "記事例はPE3号前後＋リーダー30〜60lb。"
+            ],
+            [
+              "ジグ",
+              "記事例は100〜200gを水深で使い分け。底が分かる重さに調整。"
+            ],
+            [
+              "接続部・針",
+              "適合するリングとフック。強度をそろえて金具の閉じを点検。"
+            ],
+            [
+              "取り込み・手元道具",
+              "タモ、プライヤー、ラインカッター。取り込み前に置き場を決める。"
+            ]
+          ]
+        }
+      ]
+    },
+    "species-610301974f": {
+      "name": "オナガメジナ",
+      "summary": "オナガメジナは、登録釣果の名前を手がかりに確認します。専用の針寸法や道具条件を確認できていないため、下記は関連する釣法の参考です。",
+      "methods": [
+        {
+          "profile": "float",
+          "scope": "related",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "参考元は混獲・呼称・近い釣法の説明です。本種専用の号数・針寸法・釣果を裏付けるものではありません。",
+          "sources": [],
+          "tips": [
+            "オナガメジナは、登録釣果の名前を手がかりに確認します。専用の針寸法や道具条件を確認できていないため、下記は関連する釣法の参考です。"
+          ]
+        }
+      ]
+    },
+    "species-692b573850": {
+      "name": "コロダイ",
+      "summary": "紹介記事は岸の投げ釣りの大型対象。根を避ける仕掛けや回収経路を考え、足場と道具を整えて狙います。",
+      "methods": [
+        {
+          "profile": "shorebottom",
+          "scope": "direct",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "魚種の参考元で確認した釣法を、接続と基本動作に整理。道具の数値は各釣法記事の条件例です。",
+          "sources": [
+            "fish-korodai"
+          ],
+          "tips": [
+            "紹介記事は岸の投げ釣りの大型対象。根を避ける仕掛けや回収経路を考え、足場と道具を整えて狙います。"
+          ]
+        }
+      ]
+    },
+    "species-4b3ad73b89": {
+      "name": "セミホウボウ",
+      "summary": "セミホウボウは、登録釣果の名前を手がかりに確認します。専用の針寸法や道具条件を確認できていないため、下記は関連する釣法の参考です。",
+      "methods": [
+        {
+          "profile": "tenbin",
+          "scope": "related",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "参考元は混獲・呼称・近い釣法の説明です。本種専用の号数・針寸法・釣果を裏付けるものではありません。",
+          "sources": [],
+          "tips": [
+            "セミホウボウは、登録釣果の名前を手がかりに確認します。専用の針寸法や道具条件を確認できていないため、下記は関連する釣法の参考です。"
+          ]
+        }
+      ]
+    },
+    "species-4d6be4e555": {
+      "name": "イトフエフキ",
+      "summary": "イトフエフキは、登録釣果の名前を手がかりに確認します。専用の針寸法や道具条件を確認できていないため、下記は関連する釣法の参考です。",
+      "methods": [
+        {
+          "profile": "bottom",
+          "scope": "related",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "参考元は混獲・呼称・近い釣法の説明です。本種専用の号数・針寸法・釣果を裏付けるものではありません。",
+          "sources": [],
+          "tips": [
+            "イトフエフキは、登録釣果の名前を手がかりに確認します。専用の針寸法や道具条件を確認できていないため、下記は関連する釣法の参考です。"
+          ]
+        }
+      ]
+    },
+    "species-3f9a275340": {
+      "name": "ハマダイ",
+      "summary": "ハマダイは、登録釣果の名前を手がかりに確認します。専用の針寸法や道具条件を確認できていないため、下記は関連する釣法の参考です。",
+      "methods": [
+        {
+          "profile": "deep",
+          "scope": "related",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "参考元は混獲・呼称・近い釣法の説明です。本種専用の号数・針寸法・釣果を裏付けるものではありません。",
+          "sources": [],
+          "tips": [
+            "ハマダイは、登録釣果の名前を手がかりに確認します。専用の針寸法や道具条件を確認できていないため、下記は関連する釣法の参考です。"
+          ]
+        }
+      ]
+    },
+    "species-932590449b": {
+      "name": "ツボダイ",
+      "summary": "ツボダイは、登録釣果の名前を手がかりに確認します。専用の針寸法や道具条件を確認できていないため、下記は関連する釣法の参考です。",
+      "methods": [
+        {
+          "profile": "deep",
+          "scope": "related",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "参考元は混獲・呼称・近い釣法の説明です。本種専用の号数・針寸法・釣果を裏付けるものではありません。",
+          "sources": [],
+          "tips": [
+            "ツボダイは、登録釣果の名前を手がかりに確認します。専用の針寸法や道具条件を確認できていないため、下記は関連する釣法の参考です。"
+          ]
+        }
+      ]
+    },
+    "species-69afd310ea": {
+      "name": "キアンコウ",
+      "summary": "キアンコウは、登録釣果の名前を手がかりに確認します。専用の針寸法や道具条件を確認できていないため、下記は関連する釣法の参考です。",
+      "methods": [
+        {
+          "profile": "handling",
+          "scope": "unverified",
+          "scopeLabel": "専用仕掛けの案内を保留",
+          "evidence": "資料が不足する魚、扱いに注意が必要な魚、採捕規制のある魚は、専用仕掛けを示さず確認事項を掲載します。",
+          "sources": [],
+          "tips": [
+            "キアンコウは、登録釣果の名前を手がかりに確認します。専用の針寸法や道具条件を確認できていないため、下記は関連する釣法の参考です。"
+          ]
+        }
+      ]
+    },
+    "species-3e22241197": {
+      "name": "マダコ",
+      "summary": "下は伝統的なテンヤ釣りの例。タコエギのセットとは別で、採捕可能な場所・方法を先に確認します。",
+      "methods": [
+        {
+          "profile": "octopus",
+          "scope": "direct",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "魚種の参考元で確認した釣法を、接続と基本動作に整理。道具の数値は各釣法記事の条件例です。",
+          "sources": [
+            "fish-madako"
+          ],
+          "tips": [
+            "下は伝統的なテンヤ釣りの例。タコエギのセットとは別で、採捕可能な場所・方法を先に確認します。"
+          ]
+        }
+      ]
+    },
+    "species-cc896fcdc2": {
+      "name": "カスミアジ",
+      "summary": "成魚とメッキと呼ぶ幼魚では道具が大きく違う。下は成魚側のキャスティングの接続例です。",
+      "methods": [
+        {
+          "profile": "casting",
+          "scope": "direct",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "魚種の参考元で確認した釣法を、接続と基本動作に整理。道具の数値は各釣法記事の条件例です。",
+          "sources": [
+            "fish-kasumiaji"
+          ],
+          "tips": [
+            "成魚とメッキと呼ぶ幼魚では道具が大きく違う。下は成魚側のキャスティングの接続例です。"
+          ]
+        }
+      ]
+    },
+    "species-e24578dd75": {
+      "name": "オニヒラアジ",
+      "summary": "オニヒラアジは、登録釣果の名前を手がかりに確認します。専用の針寸法や道具条件を確認できていないため、下記は関連する釣法の参考です。",
+      "methods": [
+        {
+          "profile": "casting",
+          "scope": "related",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "参考元は混獲・呼称・近い釣法の説明です。本種専用の号数・針寸法・釣果を裏付けるものではありません。",
+          "sources": [],
+          "tips": [
+            "オニヒラアジは、登録釣果の名前を手がかりに確認します。専用の針寸法や道具条件を確認できていないため、下記は関連する釣法の参考です。"
+          ]
+        }
+      ]
+    },
+    "species-3ac0427c63": {
+      "name": "イソマグロ",
+      "summary": "船ではキャスティングやジギング、泳がせの例があります。下は泳がせの基本構造で、ヒラメ用の軽い仕掛けを推奨するものではありません。",
+      "methods": [
+        {
+          "profile": "livebait",
+          "scope": "direct",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "魚種の参考元で確認した釣法を、接続と基本動作に整理。道具の数値は各釣法記事の条件例です。",
+          "sources": [
+            "fish-isomaguro"
+          ],
+          "tips": [
+            "船ではキャスティングやジギング、泳がせの例があります。下は泳がせの基本構造で、ヒラメ用の軽い仕掛けを推奨するものではありません。"
+          ]
+        }
+      ],
+      "caution": "大型魚・専門装備の対象です。小型魚用タックルの数値を流用せず、対応船・取り込み体制を確認してください。"
+    },
+    "species-c52a7b7eb0": {
+      "name": "コブシメ",
+      "summary": "堤防・リーフのエギング例。根掛かりを減らせる岩礁混じりの砂地を探る考え方で、立入・採捕の可否とは別です。",
+      "methods": [
+        {
+          "profile": "egi",
+          "scope": "direct",
+          "evidence": "魚種と釣法が明記されたヤマリア釣り百科を参照。道具の条件と岸・船の違いを分けて掲載。",
+          "sources": [
+            "yamaria-34"
+          ],
+          "tips": [
+            "堤防・リーフのエギング例。根掛かりを減らせる岩礁混じりの砂地を探る考え方で、立入・採捕の可否とは別です。"
+          ],
+          "gear": [
+            [
+              "竿・リール",
+              "記事例はアオリイカを狙うエギングタックル。岸の釣りの例です。"
+            ],
+            [
+              "道糸",
+              "記事例はPE0.8号程度。魚体・根ずれに合わせて再検討。"
+            ],
+            [
+              "リーダー・エギ",
+              "フロロリーダー、エギ用スナップ、4号までを用意する記事例。竿の適合を確認。"
+            ],
+            [
+              "取り込み・手元道具",
+              "タモ、プライヤー、ラインカッター。取り込み前に置き場を決める。"
+            ]
+          ]
+        }
+      ]
+    },
+    "species-2099da888c": {
+      "name": "アオチビキ",
+      "summary": "船の泳がせでは1本針と活きエサの例。岸の強い投げ釣り・GT級ルアーとは道具を分け、大型に備えた体制を確認します。",
+      "methods": [
+        {
+          "profile": "livebait",
+          "scope": "direct",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "魚種の参考元で確認した釣法を、接続と基本動作に整理。道具の数値は各釣法記事の条件例です。",
+          "sources": [
+            "fish-aochibiki"
+          ],
+          "tips": [
+            "船の泳がせでは1本針と活きエサの例。岸の強い投げ釣り・GT級ルアーとは道具を分け、大型に備えた体制を確認します。"
+          ]
+        }
+      ]
+    },
+    "species-24f7372df1": {
+      "name": "シロダイ",
+      "summary": "シロダイは、登録釣果の名前を手がかりに確認します。専用の針寸法や道具条件を確認できていないため、下記は関連する釣法の参考です。",
+      "methods": [
+        {
+          "profile": "bottom",
+          "scope": "related",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "参考元は混獲・呼称・近い釣法の説明です。本種専用の号数・針寸法・釣果を裏付けるものではありません。",
+          "sources": [],
+          "tips": [
+            "シロダイは、登録釣果の名前を手がかりに確認します。専用の針寸法や道具条件を確認できていないため、下記は関連する釣法の参考です。"
+          ]
+        }
+      ]
+    },
+    "species-5ddf62fbf8": {
+      "name": "ヒトスジタマガシラ",
+      "summary": "ヒトスジタマガシラは、登録釣果の名前を手がかりに確認します。専用の針寸法や道具条件を確認できていないため、下記は関連する釣法の参考です。",
+      "methods": [
+        {
+          "profile": "tenbin",
+          "scope": "related",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "参考元は混獲・呼称・近い釣法の説明です。本種専用の号数・針寸法・釣果を裏付けるものではありません。",
+          "sources": [],
+          "tips": [
+            "ヒトスジタマガシラは、登録釣果の名前を手がかりに確認します。専用の針寸法や道具条件を確認できていないため、下記は関連する釣法の参考です。"
+          ]
+        }
+      ]
+    },
+    "species-049d6add86": {
+      "name": "マルクチヒメジ",
+      "summary": "マルクチヒメジは、登録釣果の名前を手がかりに確認します。専用の針寸法や道具条件を確認できていないため、下記は関連する釣法の参考です。",
+      "methods": [
+        {
+          "profile": "tenbin",
+          "scope": "related",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "参考元は混獲・呼称・近い釣法の説明です。本種専用の号数・針寸法・釣果を裏付けるものではありません。",
+          "sources": [],
+          "tips": [
+            "マルクチヒメジは、登録釣果の名前を手がかりに確認します。専用の針寸法や道具条件を確認できていないため、下記は関連する釣法の参考です。"
+          ]
+        }
+      ]
+    },
+    "species-901339c889": {
+      "name": "イシガキハタ",
+      "summary": "イシガキハタは、登録釣果の名前を手がかりに確認します。専用の針寸法や道具条件を確認できていないため、下記は関連する釣法の参考です。",
+      "methods": [
+        {
+          "profile": "livebait",
+          "scope": "related",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "参考元は混獲・呼称・近い釣法の説明です。本種専用の号数・針寸法・釣果を裏付けるものではありません。",
+          "sources": [],
+          "tips": [
+            "イシガキハタは、登録釣果の名前を手がかりに確認します。専用の針寸法や道具条件を確認できていないため、下記は関連する釣法の参考です。"
+          ]
+        }
+      ]
+    },
+    "species-f90521ba10": {
+      "name": "オグロトラギス",
+      "summary": "オグロトラギスは、登録釣果の名前を手がかりに確認します。専用の針寸法や道具条件を確認できていないため、下記は関連する釣法の参考です。",
+      "methods": [
+        {
+          "profile": "tenbin",
+          "scope": "related",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "参考元は混獲・呼称・近い釣法の説明です。本種専用の号数・針寸法・釣果を裏付けるものではありません。",
+          "sources": [],
+          "tips": [
+            "オグロトラギスは、登録釣果の名前を手がかりに確認します。専用の針寸法や道具条件を確認できていないため、下記は関連する釣法の参考です。"
+          ]
+        }
+      ]
+    },
+    "species-96fcf52d0a": {
+      "name": "キツネウオ",
+      "summary": "キツネウオは、登録釣果の名前を手がかりに確認します。専用の針寸法や道具条件を確認できていないため、下記は関連する釣法の参考です。",
+      "methods": [
+        {
+          "profile": "handling",
+          "scope": "unverified",
+          "scopeLabel": "専用仕掛けの案内を保留",
+          "evidence": "資料が不足する魚、扱いに注意が必要な魚、採捕規制のある魚は、専用仕掛けを示さず確認事項を掲載します。",
+          "sources": [],
+          "tips": [
+            "キツネウオは、登録釣果の名前を手がかりに確認します。専用の針寸法や道具条件を確認できていないため、下記は関連する釣法の参考です。"
+          ]
+        }
+      ]
+    },
+    "species-247d40f9f6": {
+      "name": "スギ",
+      "summary": "スギは、登録釣果の名前を手がかりに確認します。専用の針寸法や道具条件を確認できていないため、下記は関連する釣法の参考です。",
+      "methods": [
+        {
+          "profile": "casting",
+          "scope": "related",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "参考元は混獲・呼称・近い釣法の説明です。本種専用の号数・針寸法・釣果を裏付けるものではありません。",
+          "sources": [],
+          "tips": [
+            "スギは、登録釣果の名前を手がかりに確認します。専用の針寸法や道具条件を確認できていないため、下記は関連する釣法の参考です。"
+          ]
+        }
+      ]
+    },
+    "species-af29810e25": {
+      "name": "マクブ",
+      "summary": "マクブは、登録釣果の名前を手がかりに確認します。専用の針寸法や道具条件を確認できていないため、下記は関連する釣法の参考です。",
+      "methods": [
+        {
+          "profile": "bottom",
+          "scope": "related",
+          "scopeLabel": "関連釣法の参考",
+          "evidence": "参考元は混獲・呼称・近い釣法の説明です。本種専用の号数・針寸法・釣果を裏付けるものではありません。",
+          "sources": [],
+          "tips": [
+            "マクブは、登録釣果の名前を手がかりに確認します。専用の針寸法や道具条件を確認できていないため、下記は関連する釣法の参考です。"
+          ]
+        }
+      ]
+    }
+  }
+}
