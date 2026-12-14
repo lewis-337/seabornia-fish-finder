@@ -20,6 +20,7 @@
         "catch-68ca3a91b7630f93680a",
         "catch-986f5e0f02d6ada0f5e1",
         "catch-a4baea74203931fc55cb",
+        "catch-ae25ba6d3872388b5dc4",
         "catch-b6e18763e2937a946513",
         "catch-b812032f50a7ce34097e",
         "catch-b93793ef1f8ecc4560cb",
@@ -49,6 +50,7 @@
         "https://www.ssm-uraga.jp/fishing?pagecount=59#fishing-12476",
         "https://www.ssm-uraga.jp/fishing?pagecount=62#fishing-12359",
         "https://www.ssm-uraga.jp/fishing?pagecount=64#fishing-12269",
+        "https://www.sunnyside.co.jp/fishing/#fishing-22349",
         "https://www.sunnyside.co.jp/fishing/?pagecount=18#fishing-20176"
       ]
     },
@@ -165,6 +167,7 @@
         "catch-1609660e656e86a1b7a8",
         "catch-19045c259b29f015aa80",
         "catch-1e49e8e50b0ea274eb9c",
+        "catch-215cd9d30ac36d54a057",
         "catch-2922edbfdbea790ba78e",
         "catch-3017be89fc68aa1b76cf",
         "catch-3e7fe3f93ec874400c03",
@@ -254,7 +257,8 @@
         "https://www.ssm-uraga.jp/fishing?pagecount=97#fishing-10926",
         "https://www.ssm-uraga.jp/fishing?pagecount=97#fishing-10932",
         "https://www.ssm-uraga.jp/fishing?pagecount=98#fishing-10818",
-        "https://www.ssm-uraga.jp/fishing?pagecount=99#fishing-10777"
+        "https://www.ssm-uraga.jp/fishing?pagecount=99#fishing-10777",
+        "https://www.sunnyside.co.jp/fishing/?pagecount=2#fishing-22289"
       ]
     },
     {
@@ -973,11 +977,13 @@
     {
       "name": "ヤガラ",
       "recordIds": [
+        "catch-1b329432ba0a8ac4131d",
         "catch-85bdd02e6b22ace1ffba"
       ],
       "sources": [
         "https://www.sunnyside.co.jp/fishing/#fishing-21821",
-        "https://www.sunnyside.co.jp/fishing/?pagecount=2#fishing-21821"
+        "https://www.sunnyside.co.jp/fishing/?pagecount=2#fishing-21821",
+        "https://www.sunnyside.co.jp/fishing/?pagecount=2#fishing-22299"
       ]
     },
     {
