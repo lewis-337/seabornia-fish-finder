@@ -194,6 +194,40 @@
   ],
   "reports": [
     {
+      "id": "auto_74b571bafa787d",
+      "date": "2026-12-19",
+      "date_label": "2026/12/19",
+      "fish": "カワハギ",
+      "size": "21～27cm",
+      "amount": "0～9匹",
+      "depth": "非公開",
+      "method": "釣法詳細は出典で確認",
+      "detail": "船宿の公開釣果ページから抽出。出船港と実際の釣り場は異なり、GPS地点は未公開です。詳細は出典で確認してください。",
+      "source": "https://www.chowari.jp/ship/00872/catch/",
+      "source_name": "孝漁丸（長井港 / 相模湾側）",
+      "area_id": null,
+      "location_note": "非公開。出船港と釣り場は異なります。",
+      "kind": "current",
+      "auto": true
+    },
+    {
+      "id": "auto_2b45895937c3e1",
+      "date": "2026-12-19",
+      "date_label": "2026/12/19",
+      "fish": "カワハギ",
+      "size": "",
+      "amount": "5～12匹",
+      "depth": "非公開",
+      "method": "釣法詳細は出典で確認",
+      "detail": "船宿の公開釣果ページから抽出。出船港と実際の釣り場は異なり、GPS地点は未公開です。詳細は出典で確認してください。",
+      "source": "https://www.chowari.jp/ship/01219/catch/",
+      "source_name": "金重丸（金田漁港 / 東京湾側）",
+      "area_id": null,
+      "location_note": "非公開。出船港と釣り場は異なります。",
+      "kind": "current",
+      "auto": true
+    },
+    {
       "id": "auto_eb76b55bd46e91",
       "date": "2026-12-18",
       "date_label": "2026/12/18",
@@ -7728,8 +7762,8 @@
     }
   ],
   "verified_as_of": "2026-10-22",
-  "last_collected": "2026-12-19T05:17:20+00:00",
-  "last_success": "2026-12-19T05:17:20+00:00",
+  "last_collected": "2026-12-19T12:15:33+00:00",
+  "last_success": "2026-12-19T12:15:33+00:00",
   "source_status": [
     {
       "name": "光二丸",
@@ -7754,7 +7788,7 @@
     {
       "name": "金重丸",
       "result": "ok",
-      "count": 22
+      "count": 15
     }
   ],
   "schema_version": 2,
