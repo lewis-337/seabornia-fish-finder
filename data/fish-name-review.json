@@ -910,6 +910,7 @@
     {
       "name": "フエフキダイ",
       "recordIds": [
+        "catch-0d939b6479fb953c6bbe",
         "catch-543c869fae23562d9c17",
         "catch-56ae9cc510303a4f312e",
         "catch-669b2aed378b7cfe4c32",
@@ -918,6 +919,7 @@
       "sources": [
         "https://www.ssm-uraga.jp/fishing?pagecount=16#fishing-14194",
         "https://www.ssm-uraga.jp/fishing?pagecount=71#fishing-12011",
+        "https://www.sunnyside.co.jp/fishing/#fishing-22388",
         "https://www.sunnyside.co.jp/fishing/?pagecount=7#fishing-21218",
         "https://www.sunnyside.co.jp/fishing/?pagecount=8#fishing-21119"
       ]
